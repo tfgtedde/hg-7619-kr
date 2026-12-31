@@ -1,9 +1,72 @@
 (() => {
-  const STORAGE_KEY = 'hangul_quest_state_v2';
+  const STORAGE_KEY = 'hangul_quest_state_v3';
+  const LEGACY_KEY = 'hangul_quest_state_v2';
+
   const PACES = {
     casual: { key: 'casual', label: 'Casual', desc: '10/ch', nouns: 5, verbs: 3, adjs: 2 },
     standard: { key: 'standard', label: 'Standard', desc: '20/ch', nouns: 10, verbs: 6, adjs: 4 },
     intensive: { key: 'intensive', label: 'Intensive', desc: '30/ch', nouns: 15, verbs: 9, adjs: 6 }
+  };
+
+  const LANGS = {
+    ko: {
+      code: 'ko',
+      name: 'Korean',
+      native: '한국어',
+      flag: '🇰🇷',
+      appTitle: 'Hangul Quest',
+      badge: '한',
+      badgeCls: '',
+      heroCls: '',
+      speechLang: 'ko-KR',
+      voiceRegex: /yuna|sora|google|apple/i,
+      testPhrase: '안녕하세요',
+      toggleOn: 'ROM ON',
+      toggleOff: 'ROM OFF',
+      heroKicker: '5:3:2 Korean Study Path',
+      lvl1Name: 'Study & Conjugate',
+      lvl1Sub: 'Cards + rules',
+      lvl3Sub: 'SOV sentences',
+      drillConjTitle: 'Conjugation Trainer',
+      drillConjDesc: 'Drill -아/어요 and -(스)ㅂ니다 / -(스)ㅂ니까? forms',
+      searchPlaceholder: 'Search Hangul, English, or romanization...',
+      importHint: 'Paste one word per line using Hangul | English | type (noun, verb, or adj).',
+      importExample: '고양이 | cat | noun<br>수영하다 | to swim | verb<br>행복하다 | to be happy | adj',
+      files: {
+        nouns: './vocab/nouns.json',
+        verbs: './vocab/verbs.json',
+        adjs: './vocab/adjectives.json'
+      }
+    },
+    sv: {
+      code: 'sv',
+      name: 'Swedish',
+      native: 'Svenska',
+      flag: '🇸🇪',
+      appTitle: 'Svenska Quest',
+      badge: 'SV',
+      badgeCls: 'sv',
+      heroCls: 'sv',
+      speechLang: 'sv-SE',
+      voiceRegex: /alva|oskar|klara|google|apple/i,
+      testPhrase: 'Hej, hur mår du idag?',
+      toggleOn: 'HINTS ON',
+      toggleOff: 'HINTS OFF',
+      heroKicker: '5:3:2 Swedish Study Path',
+      lvl1Name: 'Study & Inflect',
+      lvl1Sub: 'Cards + forms',
+      lvl3Sub: 'Word order',
+      drillConjTitle: 'Grammar & Verb Trainer',
+      drillConjDesc: 'Drill verb tenses, en/ett noun forms & adjective agreement',
+      searchPlaceholder: 'Search Swedish, English, or forms...',
+      importHint: 'Paste one word per line using Swedish | English | type (noun, verb, or adj).',
+      importExample: 'katt | cat | noun<br>simma | to swim | verb<br>lycklig | happy | adj',
+      files: {
+        nouns: './vocab/sv-nouns.json',
+        verbs: './vocab/sv-verbs.json',
+        adjs: './vocab/sv-adjectives.json'
+      }
+    }
   };
 
   const CHO_ROM = ['g','kk','n','d','tt','r','m','b','pp','s','ss','','j','jj','ch','k','t','p','h'];
@@ -11,32 +74,51 @@
   const JONG_ROM = ['','k','k','k','n','n','n','t','l','k','m','l','l','l','l','l','m','p','p','t','t','ng','t','t','k','t','p','t'];
   const LIAISON = { 1: 'g', 4: 'n', 7: 'd', 8: 'r', 16: 'm', 17: 'b', 19: 's', 21: 'ng' };
 
+  function emptyLangBucket() {
+    return {
+      pace: 'standard',
+      xp: 0,
+      mastery: {},
+      completedLevels: {},
+      customWords: [],
+      chapterPage: 0
+    };
+  }
+
   const state = {
+    lang: 'ko',
     tab: 'learn',
-    pace: 'standard',
     showRom: true,
     speechRate: 0.92,
-    xp: 0,
     streak: 1,
     lastStudyDate: '',
-    mastery: {},
-    completedLevels: {},
-    customWords: [],
+    langData: {
+      ko: emptyLangBucket(),
+      sv: emptyLangBucket()
+    },
     vaultFilter: 'all',
     vaultSearch: '',
     vaultLimit: 60,
-    chapterPage: 0,
     allWords: [],
     nouns: [],
     verbs: [],
     adjs: [],
     wordMap: new Map(),
     session: null,
-    koVoice: null,
+    voices: { ko: null, sv: null },
     recognition: null
   };
 
-  let cachedBaseData = { nouns: [], verbs: [], adjs: [] };
+  const vocabCache = { ko: null, sv: null };
+
+  function curLangCfg() {
+    return LANGS[state.lang] || LANGS.ko;
+  }
+
+  function curBucket() {
+    if (!state.langData[state.lang]) state.langData[state.lang] = emptyLangBucket();
+    return state.langData[state.lang];
+  }
 
   function decompose(ch) {
     const code = ch.charCodeAt(0) - 0xAC00;
@@ -184,41 +266,134 @@
     return { yo, nida, nikka, yoRule, nidaRule };
   }
 
-  function enrichWord(raw, pos) {
-    const ko = (raw.ko || '').trim();
+  function enrichWord(raw, pos, lang) {
+    const word = (raw.word || raw.ko || '').trim();
     const en = (raw.en || '').trim();
-    const rom = raw.rom || romanizeKo(ko);
-    const irr = raw.irr || '';
-    const conj = (pos === 'verb' || pos === 'adj') ? conjugateKorean(ko, irr) : null;
-    const b = hasBatchim(ko);
 
-    let usage = raw.usage || '';
-    if (!usage) {
-      if (pos === 'noun') {
-        usage = `Noun (${b ? 'ends in consonant' : 'ends in vowel'}): pairs with ${b ? '은' : '는'} (topic), ${b ? '이' : '가'} (subject), and ${b ? '을' : '를'} (object).`;
-      } else if (pos === 'verb') {
-        usage = `Action verb: ${conj.yoRule}.`;
-      } else {
-        usage = `Descriptive verb (adjective): conjugates like a verb and pairs with 이/가. ${conj.yoRule}.`;
+    if (lang === 'ko') {
+      const rom = raw.rom || romanizeKo(word);
+      const irr = raw.irr || '';
+      const conj = (pos === 'verb' || pos === 'adj') ? conjugateKorean(word, irr) : null;
+      const b = hasBatchim(word);
+
+      let usage = raw.usage || '';
+      if (!usage) {
+        if (pos === 'noun') {
+          usage = `Noun (${b ? 'ends in consonant' : 'ends in vowel'}): pairs with ${b ? '은' : '는'} (topic), ${b ? '이' : '가'} (subject), and ${b ? '을' : '를'} (object).`;
+        } else if (pos === 'verb') {
+          usage = `Action verb: ${conj.yoRule}.`;
+        } else {
+          usage = `Descriptive verb (adjective): conjugates like a verb and pairs with 이/가. ${conj.yoRule}.`;
+        }
       }
+
+      let ex = raw.ex || '';
+      let exEn = raw.exEn || '';
+      if (!ex) {
+        if (pos === 'noun') {
+          ex = `여기에 ${word}${b ? '이' : '가'} 있어요.`;
+          exEn = `There is ${en.split(',')[0].trim()} here.`;
+        } else if (pos === 'verb') {
+          ex = `저는 오늘 ${conj.yo}.`;
+          exEn = `Today I ${en.split(',')[0].replace(/^to\s+/i, '').trim()}.`;
+        } else {
+          ex = `이것이 정말 ${conj.yo}.`;
+          exEn = `This is really ${en.split(',')[0].replace(/^to be\s+/i, '').trim()}.`;
+        }
+      }
+
+      return {
+        id: `${pos}_${word}`,
+        lang: 'ko',
+        word,
+        ko: word,
+        rom,
+        hint: rom,
+        en,
+        pos,
+        irr,
+        usage,
+        ex,
+        exEn,
+        conj
+      };
     }
 
-    let ex = raw.ex || '';
-    let exEn = raw.exEn || '';
-    if (!ex) {
-      if (pos === 'noun') {
-        ex = `여기에 ${ko}${b ? '이' : '가'} 있어요.`;
-        exEn = `There is ${en.split(',')[0].trim()} here.`;
-      } else if (pos === 'verb') {
-        ex = `저는 오늘 ${conj.yo}.`;
-        exEn = `Today I ${en.split(',')[0].replace(/^to\s+/i, '').trim()}.`;
-      } else {
-        ex = `이것이 정말 ${conj.yo}.`;
-        exEn = `This is really ${en.split(',')[0].replace(/^to be\s+/i, '').trim()}.`;
-      }
+    if (pos === 'noun') {
+      const art = raw.art || 'en';
+      const def = raw.def || (art === 'ett' ? (word.endsWith('e') ? word + 't' : word + 'et') : (word.endsWith('a') ? word + 'n' : word + 'en'));
+      const pl = raw.pl || (word.endsWith('a') ? word.slice(0, -1) + 'or' : word + 'ar');
+      const plDef = raw.plDef || (pl === '-' ? '-' : pl + 'na');
+      const isPluralOnly = pl === word && def === plDef;
+      const hint = isPluralOnly ? `plural · ${def}` : `${art} ${word} · ${def}`;
+      const usage = raw.usage || `${art.toUpperCase()}-word: ${art} ${word} → ${def}${pl !== '-' ? `, ${pl}, ${plDef}` : ''}.`;
+      const ex = raw.ex || `Det finns ${art} ${word} här.`;
+      const exEn = raw.exEn || `There is a ${en.split(',')[0].trim()} here.`;
+      return {
+        id: `${pos}_${word}`,
+        lang: 'sv',
+        word,
+        ko: word,
+        rom: '',
+        hint,
+        en,
+        pos,
+        sv: { art, def, pl, plDef, isPluralOnly },
+        usage,
+        ex,
+        exEn,
+        conj: null
+      };
     }
 
-    return { id: `${pos}_${ko}`, ko, rom, en, pos, irr, usage, ex, exEn, conj };
+    if (pos === 'verb') {
+      const group = raw.group || 'Group 1 (-ar)';
+      const pres = raw.pres || (word.endsWith('a') ? word + 'r' : word + 'er');
+      const past = raw.past || (word.endsWith('a') ? word + 'de' : word + 'de');
+      const sup = raw.sup || (word.endsWith('a') ? word + 't' : word + 't');
+      const imp = raw.imp || (word + '!');
+      const hint = `${pres} · ${past} · ${sup}`;
+      const usage = raw.usage || `${group}: att ${word} → ${pres} (present), ${past} (past), har ${sup} (supine).`;
+      const ex = raw.ex || `Jag ${pres} varje dag.`;
+      const exEn = raw.exEn || `I ${en.split(',')[0].replace(/^to\s+/i, '').trim()} every day.`;
+      return {
+        id: `${pos}_${word}`,
+        lang: 'sv',
+        word,
+        ko: word,
+        rom: '',
+        hint,
+        en,
+        pos,
+        sv: { group, pres, past, sup, imp },
+        usage,
+        ex,
+        exEn,
+        conj: null
+      };
+    }
+
+    const ett = raw.ett || (word.endsWith('t') ? word : word + 't');
+    const pl = raw.pl || (word.endsWith('a') ? word : word + 'a');
+    const hint = (word === ett && word === pl) ? 'indeclinable' : `${word} / ${ett} / ${pl}`;
+    const usage = raw.usage || `Adjective agreement: ${word} (en), ${ett} (ett), ${pl} (plural/definite).`;
+    const ex = raw.ex || `Det här är väldigt ${ett}.`;
+    const exEn = raw.exEn || `This is very ${en.split(',')[0].trim()}.`;
+    return {
+      id: `${pos}_${word}`,
+      lang: 'sv',
+      word,
+      ko: word,
+      rom: '',
+      hint,
+      en,
+      pos,
+      sv: { ett, pl },
+      usage,
+      ex,
+      exEn,
+      conj: null
+    };
   }
 
   function escapeHtml(str) {
@@ -228,6 +403,10 @@
       .replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;')
       .replace(/'/g, '&#39;');
+  }
+
+  function escapeRegex(str) {
+    return String(str || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   }
 
   function shuffle(arr) {
@@ -249,15 +428,37 @@
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) {
         const parsed = JSON.parse(raw);
-        if (parsed.pace && PACES[parsed.pace]) state.pace = parsed.pace;
+        if (parsed.lang && LANGS[parsed.lang]) state.lang = parsed.lang;
         if (typeof parsed.showRom === 'boolean') state.showRom = parsed.showRom;
         if (typeof parsed.speechRate === 'number') state.speechRate = parsed.speechRate;
-        if (typeof parsed.xp === 'number') state.xp = parsed.xp;
         if (typeof parsed.streak === 'number') state.streak = parsed.streak;
         if (typeof parsed.lastStudyDate === 'string') state.lastStudyDate = parsed.lastStudyDate;
-        if (parsed.mastery && typeof parsed.mastery === 'object') state.mastery = parsed.mastery;
-        if (parsed.completedLevels && typeof parsed.completedLevels === 'object') state.completedLevels = parsed.completedLevels;
-        if (Array.isArray(parsed.customWords)) state.customWords = parsed.customWords;
+        if (parsed.langData && typeof parsed.langData === 'object') {
+          ['ko', 'sv'].forEach(code => {
+            if (parsed.langData[code]) {
+              state.langData[code] = { ...emptyLangBucket(), ...parsed.langData[code] };
+            }
+          });
+        }
+        return;
+      }
+
+      const legacy = localStorage.getItem(LEGACY_KEY);
+      if (legacy) {
+        const p = JSON.parse(legacy);
+        if (typeof p.showRom === 'boolean') state.showRom = p.showRom;
+        if (typeof p.speechRate === 'number') state.speechRate = p.speechRate;
+        if (typeof p.streak === 'number') state.streak = p.streak;
+        if (typeof p.lastStudyDate === 'string') state.lastStudyDate = p.lastStudyDate;
+        state.langData.ko = {
+          pace: (p.pace && PACES[p.pace]) ? p.pace : 'standard',
+          xp: typeof p.xp === 'number' ? p.xp : 0,
+          mastery: (p.mastery && typeof p.mastery === 'object') ? p.mastery : {},
+          completedLevels: (p.completedLevels && typeof p.completedLevels === 'object') ? p.completedLevels : {},
+          customWords: Array.isArray(p.customWords) ? p.customWords : [],
+          chapterPage: 0
+        };
+        saveState();
       }
     } catch (e) {}
   }
@@ -265,15 +466,12 @@
   function saveState() {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify({
-        pace: state.pace,
+        lang: state.lang,
         showRom: state.showRom,
         speechRate: state.speechRate,
-        xp: state.xp,
         streak: state.streak,
         lastStudyDate: state.lastStudyDate,
-        mastery: state.mastery,
-        completedLevels: state.completedLevels,
-        customWords: state.customWords
+        langData: state.langData
       }));
     } catch (e) {}
   }
@@ -293,7 +491,8 @@
   }
 
   function getMastery(word) {
-    return state.mastery[word.ko] || { level: 0, correct: 0, wrong: 0, lastSeen: 0 };
+    const b = curBucket();
+    return b.mastery[word.id] || b.mastery[word.word] || { level: 0, correct: 0, wrong: 0, lastSeen: 0 };
   }
 
   function getMasteryLabel(word) {
@@ -304,17 +503,18 @@
   }
 
   function recordWordResult(word, ok, promoteMin = 1) {
-    const m = getMastery(word);
+    const b = curBucket();
+    const m = { ...getMastery(word) };
     m.lastSeen = Date.now();
     if (ok) {
       m.correct += 1;
       m.level = Math.min(4, Math.max(m.level + 1, promoteMin));
-      state.xp += 10;
+      b.xp += 10;
     } else {
       m.wrong += 1;
       m.level = Math.max(1, m.level - 1);
     }
-    state.mastery[word.ko] = m;
+    b.mastery[word.id] = m;
     touchStreak();
     saveState();
     updateTopbar();
@@ -332,40 +532,47 @@
     if (!('speechSynthesis' in window)) return;
     const pick = () => {
       const voices = window.speechSynthesis.getVoices() || [];
-      state.koVoice =
-        voices.find(v => v.lang === 'ko-KR' && /yuna|sora|google|apple/i.test(v.name)) ||
-        voices.find(v => v.lang && v.lang.toLowerCase().startsWith('ko')) ||
-        null;
+      ['ko', 'sv'].forEach(code => {
+        const cfg = LANGS[code];
+        const prefix = cfg.speechLang.slice(0, 2);
+        state.voices[code] =
+          voices.find(v => v.lang === cfg.speechLang && cfg.voiceRegex.test(v.name)) ||
+          voices.find(v => v.lang && v.lang.toLowerCase().startsWith(prefix)) ||
+          null;
+      });
     };
     pick();
     window.speechSynthesis.onvoiceschanged = pick;
   }
 
-  function speakKo(text, slow = false) {
+  function speakText(text, slow = false) {
     if (!('speechSynthesis' in window)) {
       showToast('Speech audio not supported in this browser');
       return;
     }
+    const cfg = curLangCfg();
     try {
       window.speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
-      u.lang = 'ko-KR';
-      u.rate = slow ? 0.62 : state.speechRate;
-      if (state.koVoice) u.voice = state.koVoice;
+      u.lang = cfg.speechLang;
+      u.rate = slow ? 0.64 : state.speechRate;
+      if (state.voices[state.lang]) u.voice = state.voices[state.lang];
       window.speechSynthesis.speak(u);
     } catch (e) {}
   }
 
   function rebuildWordLists(baseNouns, baseVerbs, baseAdjs) {
+    const lang = state.lang;
     const seen = new Set();
     const nouns = [];
     const verbs = [];
     const adjs = [];
 
     const addItem = (item, pos) => {
-      if (!item || !item.ko || seen.has(`${pos}_${item.ko}`)) return;
-      seen.add(`${pos}_${item.ko}`);
-      const enriched = enrichWord(item, pos);
+      const w = (item && (item.word || item.ko) || '').trim();
+      if (!w || seen.has(`${pos}_${w}`)) return;
+      seen.add(`${pos}_${w}`);
+      const enriched = enrichWord(item, pos, lang);
       if (pos === 'noun') nouns.push(enriched);
       else if (pos === 'verb') verbs.push(enriched);
       else adjs.push(enriched);
@@ -374,7 +581,7 @@
     baseNouns.forEach(w => addItem(w, 'noun'));
     baseVerbs.forEach(w => addItem(w, 'verb'));
     baseAdjs.forEach(w => addItem(w, 'adj'));
-    state.customWords.forEach(w => addItem(w, w.pos || 'noun'));
+    curBucket().customWords.forEach(w => addItem(w, w.pos || 'noun'));
 
     state.nouns = nouns;
     state.verbs = verbs;
@@ -384,7 +591,8 @@
   }
 
   function buildChapters() {
-    const cfg = PACES[state.pace];
+    const b = curBucket();
+    const cfg = PACES[b.pace] || PACES.standard;
     const totalCh = Math.max(
       Math.ceil(state.nouns.length / cfg.nouns),
       Math.ceil(state.verbs.length / cfg.verbs),
@@ -404,7 +612,7 @@
       items.push({
         type: 'chapter',
         num: chNum,
-        id: `${state.pace}_ch_${chNum}`,
+        id: `${b.pace}_ch_${chNum}`,
         words,
         counts: { n: chNouns.length, v: chVerbs.length, a: chAdjs.length }
       });
@@ -415,7 +623,7 @@
           type: 'checkpoint',
           num: chNum / 3,
           afterChapter: chNum,
-          id: `${state.pace}_cp_${chNum / 3}`,
+          id: `${b.pace}_cp_${chNum / 3}`,
           words: recentPool.slice()
         });
         recentPool = [];
@@ -425,11 +633,19 @@
   }
 
   function updateTopbar() {
+    const cfg = curLangCfg();
+    const b = curBucket();
+    const badgeEl = document.getElementById('brandBadge');
+    const nameEl = document.getElementById('brandName');
+    badgeEl.textContent = cfg.badge;
+    badgeEl.className = `brand-badge ${cfg.badgeCls}`.trim();
+    nameEl.textContent = cfg.appTitle;
+
     const romBtn = document.getElementById('romToggleBtn');
-    romBtn.textContent = state.showRom ? 'ROM ON' : 'ROM OFF';
+    romBtn.textContent = state.showRom ? cfg.toggleOn : cfg.toggleOff;
     romBtn.classList.toggle('active', state.showRom);
     document.getElementById('streakCount').textContent = state.streak;
-    document.getElementById('xpCount').textContent = state.xp;
+    document.getElementById('xpCount').textContent = b.xp;
   }
 
   function render() {
@@ -445,6 +661,8 @@
   }
 
   function renderLearn(container) {
+    const cfgLang = curLangCfg();
+    const b = curBucket();
     const items = buildChapters();
     const masteredCount = state.allWords.filter(w => getMastery(w).level >= 3).length;
     const learningCount = state.allWords.filter(w => {
@@ -455,24 +673,24 @@
 
     const perPage = 12;
     const totalPages = Math.max(1, Math.ceil(items.length / perPage));
-    if (state.chapterPage >= totalPages) state.chapterPage = totalPages - 1;
-    const slice = items.slice(state.chapterPage * perPage, (state.chapterPage + 1) * perPage);
-    const cfg = PACES[state.pace];
+    if (b.chapterPage >= totalPages) b.chapterPage = totalPages - 1;
+    const slice = items.slice(b.chapterPage * perPage, (b.chapterPage + 1) * perPage);
+    const paceCfg = PACES[b.pace] || PACES.standard;
 
     container.innerHTML = `
-      <div class="hero-card">
+      <div class="hero-card ${cfgLang.heroCls}">
         <div class="hero-top">
           <div>
-            <div class="hero-kicker">5:3:2 Korean Study Path</div>
+            <div class="hero-kicker">${cfgLang.flag} ${cfgLang.heroKicker}</div>
             <h1 class="hero-title">${state.allWords.length.toLocaleString()} Everyday Words</h1>
-            <p class="hero-sub">${masteredCount} mastered · ${learningCount} learning · ${cfg.nouns}N / ${cfg.verbs}V / ${cfg.adjs}A per chapter</p>
+            <p class="hero-sub">${masteredCount} mastered · ${learningCount} learning · ${paceCfg.nouns}N / ${paceCfg.verbs}V / ${paceCfg.adjs}A per chapter</p>
           </div>
           <div style="font-size:24px;font-weight:900;">${pct}%</div>
         </div>
         <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
         <div class="pace-switcher">
           ${Object.values(PACES).map(p => `
-            <button class="pace-btn ${state.pace === p.key ? 'active' : ''}" data-pace="${p.key}" type="button">
+            <button class="pace-btn ${b.pace === p.key ? 'active' : ''}" data-pace="${p.key}" type="button">
               ${p.label}<br><span style="font-size:10px;opacity:0.85;">${p.desc}</span>
             </button>
           `).join('')}
@@ -480,15 +698,15 @@
       </div>
 
       <div class="chapter-pager">
-        <button class="btn btn-outline btn-sm" id="prevPageBtn" type="button" ${state.chapterPage === 0 ? 'disabled style="opacity:0.45;"' : ''}>← Prev</button>
-        <span style="font-size:13px;font-weight:800;color:var(--text-muted);">Section ${state.chapterPage + 1} / ${totalPages}</span>
-        <button class="btn btn-outline btn-sm" id="nextPageBtn" type="button" ${state.chapterPage >= totalPages - 1 ? 'disabled style="opacity:0.45;"' : ''}>Next →</button>
+        <button class="btn btn-outline btn-sm" id="prevPageBtn" type="button" ${b.chapterPage === 0 ? 'disabled style="opacity:0.45;"' : ''}>← Prev</button>
+        <span style="font-size:13px;font-weight:800;color:var(--text-muted);">Section ${b.chapterPage + 1} / ${totalPages}</span>
+        <button class="btn btn-outline btn-sm" id="nextPageBtn" type="button" ${b.chapterPage >= totalPages - 1 ? 'disabled style="opacity:0.45;"' : ''}>Next →</button>
       </div>
 
       <div class="chapter-list">
         ${slice.map(item => {
           if (item.type === 'checkpoint') {
-            const done = !!state.completedLevels[item.id];
+            const done = !!b.completedLevels[item.id];
             return `
               <div class="chapter-card checkpoint">
                 <div class="chapter-head">
@@ -505,7 +723,7 @@
             `;
           }
 
-          const lvlDone = [1, 2, 3, 4].map(n => !!state.completedLevels[`${item.id}_l${n}`]);
+          const lvlDone = [1, 2, 3, 4].map(n => !!b.completedLevels[`${item.id}_l${n}`]);
           const doneCount = lvlDone.filter(Boolean).length;
           const preview = item.words.slice(0, 6);
 
@@ -519,13 +737,13 @@
                 <span class="chapter-badge ${doneCount === 4 ? 'done' : ''}">${doneCount}/4 Levels</span>
               </div>
               <div class="preview-chips">
-                ${preview.map(w => `<span class="preview-chip">${escapeHtml(w.ko)}</span>`).join('')}
+                ${preview.map(w => `<span class="preview-chip">${escapeHtml(w.word)}</span>`).join('')}
                 ${item.words.length > 6 ? `<span class="preview-chip">+${item.words.length - 6} more</span>` : ''}
               </div>
               <div class="level-grid">
                 <button class="level-btn ${lvlDone[0] ? 'done' : ''}" data-ch="${item.id}" data-lvl="1" type="button">
                   <div class="level-num">${lvlDone[0] ? '✓' : '1'}</div>
-                  <div class="level-info"><div class="level-name">Study & Conjugate</div><div class="level-sub">Cards + rules</div></div>
+                  <div class="level-info"><div class="level-name">${cfgLang.lvl1Name}</div><div class="level-sub">${cfgLang.lvl1Sub}</div></div>
                 </button>
                 <button class="level-btn ${lvlDone[1] ? 'done' : ''}" data-ch="${item.id}" data-lvl="2" type="button">
                   <div class="level-num">${lvlDone[1] ? '✓' : '2'}</div>
@@ -533,7 +751,7 @@
                 </button>
                 <button class="level-btn ${lvlDone[2] ? 'done' : ''}" data-ch="${item.id}" data-lvl="3" type="button">
                   <div class="level-num">${lvlDone[2] ? '✓' : '3'}</div>
-                  <div class="level-info"><div class="level-name">Blanks & Build</div><div class="level-sub">SOV sentences</div></div>
+                  <div class="level-info"><div class="level-name">Blanks & Build</div><div class="level-sub">${cfgLang.lvl3Sub}</div></div>
                 </button>
                 <button class="level-btn ${lvlDone[3] ? 'done' : ''}" data-ch="${item.id}" data-lvl="4" type="button">
                   <div class="level-num">${lvlDone[3] ? '✓' : '4'}</div>
@@ -548,18 +766,18 @@
 
     container.querySelectorAll('[data-pace]').forEach(btn => {
       btn.addEventListener('click', () => {
-        state.pace = btn.dataset.pace;
-        state.chapterPage = 0;
+        b.pace = btn.dataset.pace;
+        b.chapterPage = 0;
         saveState();
         render();
-        showToast(`Pace set to ${PACES[state.pace].label}`);
+        showToast(`Pace set to ${PACES[b.pace].label}`);
       });
     });
 
     const prevBtn = container.querySelector('#prevPageBtn');
     const nextBtn = container.querySelector('#nextPageBtn');
-    if (prevBtn) prevBtn.addEventListener('click', () => { if (state.chapterPage > 0) { state.chapterPage--; render(); window.scrollTo(0, 0); } });
-    if (nextBtn) nextBtn.addEventListener('click', () => { if (state.chapterPage < totalPages - 1) { state.chapterPage++; render(); window.scrollTo(0, 0); } });
+    if (prevBtn) prevBtn.addEventListener('click', () => { if (b.chapterPage > 0) { b.chapterPage--; saveState(); render(); window.scrollTo(0, 0); } });
+    if (nextBtn) nextBtn.addEventListener('click', () => { if (b.chapterPage < totalPages - 1) { b.chapterPage++; saveState(); render(); window.scrollTo(0, 0); } });
 
     const itemMap = new Map(items.map(x => [x.id, x]));
     container.querySelectorAll('[data-ch]').forEach(btn => {
@@ -578,6 +796,7 @@
   }
 
   function renderReview(container) {
+    const cfgLang = curLangCfg();
     const learning = state.allWords.filter(w => {
       const l = getMastery(w).level;
       return l >= 1 && l < 3;
@@ -589,8 +808,12 @@
     });
     const activePool = [...weak, ...learning, ...mastered];
     const fallbackPool = activePool.length >= 8 ? activePool : state.allWords.slice(0, 30);
-    const conjPool = fallbackPool.filter(w => w.pos !== 'noun');
-    const conjFinal = conjPool.length >= 6 ? conjPool : [...state.verbs.slice(0, 15), ...state.adjs.slice(0, 10)];
+    const grammarPool = state.lang === 'ko'
+      ? fallbackPool.filter(w => w.pos !== 'noun')
+      : fallbackPool;
+    const grammarFinal = grammarPool.length >= 6
+      ? grammarPool
+      : [...state.verbs.slice(0, 15), ...state.adjs.slice(0, 10)];
 
     container.innerHTML = `
       <div class="section-header">
@@ -607,7 +830,7 @@
         <button class="drill-card" id="drillSmart" type="button">
           <div style="display:flex;align-items:center;gap:12px;">
             <div class="drill-icon">🧠</div>
-            <div><div class="drill-title">Smart Spaced Review</div><div class="drill-desc">Prioritizes weak & learning words across all exercise types</div></div>
+            <div><div class="drill-title">Smart Spaced Review</div><div class="drill-desc">Prioritizes weak & learning ${cfgLang.name} words across all exercises</div></div>
           </div>
           <span style="font-weight:800;color:var(--primary);">Start →</span>
         </button>
@@ -615,7 +838,7 @@
         <button class="drill-card" id="drillConj" type="button">
           <div style="display:flex;align-items:center;gap:12px;">
             <div class="drill-icon">⚡</div>
-            <div><div class="drill-title">Conjugation Trainer</div><div class="drill-desc">Drill -아/어요 and -(스)ㅂ니다 / -(스)ㅂ니까? forms</div></div>
+            <div><div class="drill-title">${cfgLang.drillConjTitle}</div><div class="drill-desc">${cfgLang.drillConjDesc}</div></div>
           </div>
           <span style="font-weight:800;color:var(--primary);">Start →</span>
         </button>
@@ -623,7 +846,7 @@
         <button class="drill-card" id="drillListen" type="button">
           <div style="display:flex;align-items:center;gap:12px;">
             <div class="drill-icon">🎧</div>
-            <div><div class="drill-title">Listening Sprint</div><div class="drill-desc">Hear Korean audio and match the right meaning</div></div>
+            <div><div class="drill-title">Listening Sprint</div><div class="drill-desc">Hear ${cfgLang.name} audio and match the right meaning</div></div>
           </div>
           <span style="font-weight:800;color:var(--primary);">Start →</span>
         </button>
@@ -631,7 +854,7 @@
         <button class="drill-card" id="drillBuild" type="button">
           <div style="display:flex;align-items:center;gap:12px;">
             <div class="drill-icon">🧩</div>
-            <div><div class="drill-title">Sentence Builder & Blanks</div><div class="drill-desc">Fill missing words and assemble Korean SOV sentences</div></div>
+            <div><div class="drill-title">Sentence Builder & Blanks</div><div class="drill-desc">Fill missing words and assemble natural ${cfgLang.name} sentences</div></div>
           </div>
           <span style="font-weight:800;color:var(--primary);">Start →</span>
         </button>
@@ -639,7 +862,7 @@
         <button class="drill-card" id="drillSpeak" type="button">
           <div style="display:flex;align-items:center;gap:12px;">
             <div class="drill-icon">🎙️</div>
-            <div><div class="drill-title">Speaking Practice</div><div class="drill-desc">Pronounce words & sentences aloud with voice check</div></div>
+            <div><div class="drill-title">Speaking Practice</div><div class="drill-desc">Pronounce ${cfgLang.name} words & sentences aloud with voice check</div></div>
           </div>
           <span style="font-weight:800;color:var(--primary);">Start →</span>
         </button>
@@ -647,13 +870,14 @@
     `;
 
     container.querySelector('#drillSmart').addEventListener('click', () => startMixedDrill('Smart Review', fallbackPool, null, 12, 'mixed'));
-    container.querySelector('#drillConj').addEventListener('click', () => startMixedDrill('Conjugation Trainer', conjFinal, null, 12, 'conjugate'));
+    container.querySelector('#drillConj').addEventListener('click', () => startMixedDrill(cfgLang.drillConjTitle, grammarFinal, null, 12, 'conjugate'));
     container.querySelector('#drillListen').addEventListener('click', () => startMixedDrill('Listening Sprint', fallbackPool, null, 10, 'listen'));
     container.querySelector('#drillBuild').addEventListener('click', () => startMixedDrill('Sentence Builder', fallbackPool, null, 10, 'sentence'));
     container.querySelector('#drillSpeak').addEventListener('click', () => startMixedDrill('Speaking Practice', fallbackPool, null, 8, 'speak'));
   }
 
   function renderVault(container) {
+    const cfgLang = curLangCfg();
     const q = state.vaultSearch.trim().toLowerCase();
     const filtered = state.allWords.filter(w => {
       if (state.vaultFilter === 'noun' && w.pos !== 'noun') return false;
@@ -662,7 +886,7 @@
       if (state.vaultFilter === 'learning' && !(getMastery(w).level >= 1 && getMastery(w).level < 3)) return false;
       if (state.vaultFilter === 'mastered' && !(getMastery(w).level >= 3)) return false;
       if (!q) return true;
-      return w.ko.includes(q) || w.en.toLowerCase().includes(q) || w.rom.toLowerCase().includes(q);
+      return w.word.toLowerCase().includes(q) || w.en.toLowerCase().includes(q) || (w.hint || '').toLowerCase().includes(q);
     });
 
     const visible = filtered.slice(0, state.vaultLimit);
@@ -673,7 +897,7 @@
         <button class="btn btn-primary btn-sm" id="openImportBtn" type="button">+ Import Words</button>
       </div>
 
-      <input id="vaultSearchInput" class="search-input" type="search" placeholder="Search Hangul, English, or romanization..." value="${escapeHtml(state.vaultSearch)}" />
+      <input id="vaultSearchInput" class="search-input" type="search" placeholder="${escapeHtml(cfgLang.searchPlaceholder)}" value="${escapeHtml(state.vaultSearch)}" />
 
       <div class="filter-row">
         <button class="filter-pill ${state.vaultFilter === 'all' ? 'active' : ''}" data-filter="all" type="button">All (${state.allWords.length})</button>
@@ -691,14 +915,14 @@
             <div class="word-row" data-word-id="${escapeHtml(w.id)}">
               <div class="word-row-main">
                 <div class="word-row-top">
-                  <span class="word-ko">${escapeHtml(w.ko)}</span>
-                  ${state.showRom ? `<span class="word-rom">${escapeHtml(w.rom)}</span>` : ''}
+                  <span class="word-ko">${escapeHtml(w.word)}</span>
+                  ${state.showRom && w.hint ? `<span class="word-rom">${escapeHtml(w.hint)}</span>` : ''}
                 </div>
                 <div class="word-en">${escapeHtml(w.en)}</div>
               </div>
               <div class="word-row-right">
                 <span class="status-pill ${st.cls}">${st.text}</span>
-                <button class="audio-btn" data-speak="${escapeHtml(w.ko)}" type="button" aria-label="Listen">🔊</button>
+                <button class="audio-btn" data-speak="${escapeHtml(w.word)}" type="button" aria-label="Listen">🔊</button>
               </div>
             </div>
           `;
@@ -738,7 +962,7 @@
     container.querySelectorAll('[data-speak]').forEach(btn => {
       btn.addEventListener('click', e => {
         e.stopPropagation();
-        speakKo(btn.dataset.speak, false);
+        speakText(btn.dataset.speak, false);
       });
     });
 
@@ -759,26 +983,45 @@
   }
 
   function renderProfile(container) {
+    const cfgLang = curLangCfg();
+    const b = curBucket();
     const nMastered = state.nouns.filter(w => getMastery(w).level >= 3).length;
     const vMastered = state.verbs.filter(w => getMastery(w).level >= 3).length;
     const aMastered = state.adjs.filter(w => getMastery(w).level >= 3).length;
     const nPct = state.nouns.length ? Math.round((nMastered / state.nouns.length) * 100) : 0;
     const vPct = state.verbs.length ? Math.round((vMastered / state.verbs.length) * 100) : 0;
     const aPct = state.adjs.length ? Math.round((aMastered / state.adjs.length) * 100) : 0;
+    const fileLabel = state.lang === 'ko'
+      ? 'vocab/nouns.json, vocab/verbs.json, vocab/adjectives.json'
+      : 'vocab/sv-nouns.json, vocab/sv-verbs.json, vocab/sv-adjectives.json';
 
     container.innerHTML = `
       <div class="section-header">
         <h1 class="section-title">Profile & Settings</h1>
       </div>
 
+      <div class="card" style="margin-bottom:14px;">
+        <div style="font-size:15px;font-weight:800;margin-bottom:4px;">Learning Language</div>
+        <p style="margin:0 0 12px;font-size:13px;color:var(--text-muted);">Progress, XP, and mastered words are saved separately for each language.</p>
+        <div class="lang-grid">
+          ${Object.values(LANGS).map(l => `
+            <button class="lang-card ${state.lang === l.code ? 'active' : ''}" data-switch-lang="${l.code}" type="button">
+              <div class="lang-flag">${l.flag}</div>
+              <div class="lang-title">${l.name} (${l.native})</div>
+              <div class="lang-sub">1,000 words · ⚡ ${state.langData[l.code].xp} XP</div>
+            </button>
+          `).join('')}
+        </div>
+      </div>
+
       <div class="stats-grid">
         <div class="stat-box"><div class="stat-num">🔥 ${state.streak}</div><div class="stat-lbl">Day Streak</div></div>
-        <div class="stat-box"><div class="stat-num">⚡ ${state.xp}</div><div class="stat-lbl">Total XP</div></div>
+        <div class="stat-box"><div class="stat-num">⚡ ${b.xp}</div><div class="stat-lbl">${cfgLang.name} XP</div></div>
         <div class="stat-box"><div class="stat-num">${nMastered + vMastered + aMastered}</div><div class="stat-lbl">Mastered</div></div>
       </div>
 
       <div class="card" style="margin-bottom:14px;">
-        <div style="font-size:15px;font-weight:800;margin-bottom:12px;">Mastery Breakdown</div>
+        <div style="font-size:15px;font-weight:800;margin-bottom:12px;">${cfgLang.flag} ${cfgLang.name} Mastery</div>
         <div style="margin-bottom:10px;">
           <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:4px;"><span>Nouns</span><span>${nMastered} / ${state.nouns.length}</span></div>
           <div class="progress-track"><div class="progress-fill" style="width:${nPct}%"></div></div>
@@ -794,7 +1037,7 @@
       </div>
 
       <div class="card" style="margin-bottom:14px;">
-        <div style="font-size:15px;font-weight:800;margin-bottom:10px;">Korean Speech Speed</div>
+        <div style="font-size:15px;font-weight:800;margin-bottom:10px;">${cfgLang.name} Speech Speed</div>
         <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;">
           <button class="btn ${state.speechRate === 0.78 ? 'btn-primary' : 'btn-outline'} btn-sm" data-rate="0.78" type="button">Slow</button>
           <button class="btn ${state.speechRate === 0.92 ? 'btn-primary' : 'btn-outline'} btn-sm" data-rate="0.92" type="button">Natural</button>
@@ -805,21 +1048,30 @@
       <div class="card" style="margin-bottom:14px;">
         <div style="font-size:15px;font-weight:800;margin-bottom:6px;">Vocabulary Source</div>
         <p style="margin:0 0 12px;font-size:13px;color:var(--text-muted);line-height:1.45;">
-          Loaded from <strong>vocab/nouns.json</strong> (${state.nouns.length}), <strong>vocab/verbs.json</strong> (${state.verbs.length}), and <strong>vocab/adjectives.json</strong> (${state.adjs.length}).
+          Active files: <strong>${fileLabel}</strong> (${state.nouns.length}N / ${state.verbs.length}V / ${state.adjs.length}A).
         </p>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           <button class="btn btn-soft btn-sm" id="exportBackupBtn" type="button">Copy Progress Backup</button>
-          <button class="btn btn-danger btn-sm" id="resetProgressBtn" type="button">Reset Progress</button>
+          <button class="btn btn-danger btn-sm" id="resetProgressBtn" type="button">Reset ${cfgLang.name} Progress</button>
         </div>
       </div>
     `;
+
+    container.querySelectorAll('[data-switch-lang]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const nextLang = btn.dataset.switchLang;
+        if (nextLang && nextLang !== state.lang) {
+          switchLanguage(nextLang);
+        }
+      });
+    });
 
     container.querySelectorAll('[data-rate]').forEach(btn => {
       btn.addEventListener('click', () => {
         state.speechRate = Number(btn.dataset.rate);
         saveState();
         render();
-        speakKo('안녕하세요', false);
+        speakText(cfgLang.testPhrase, false);
       });
     });
 
@@ -834,53 +1086,180 @@
     });
 
     container.querySelector('#resetProgressBtn').addEventListener('click', () => {
-      if (confirm('Reset all XP, streaks, and word mastery?')) {
-        state.xp = 0;
-        state.streak = 1;
-        state.mastery = {};
-        state.completedLevels = {};
+      if (confirm(`Reset all ${cfgLang.name} XP and word mastery?`)) {
+        state.langData[state.lang] = {
+          ...emptyLangBucket(),
+          pace: b.pace,
+          customWords: b.customWords
+        };
         saveState();
         render();
-        showToast('Progress reset');
+        showToast(`${cfgLang.name} progress reset`);
       }
     });
   }
 
-  function renderConjugationBlock(word) {
-    if (!word.conj) return '';
-    return `
-      <div class="info-box">
-        <div class="info-label">Conjugations (-아/어요 & -(스)ㅂ니다/까?)</div>
-        <div class="conj-grid">
-          <div class="conj-row">
-            <div>
-              <div class="conj-tag">Polite Informal (-아/어요)</div>
-              <div class="conj-val">${escapeHtml(word.conj.yo)}</div>
-              ${state.showRom ? `<div class="conj-sub">${escapeHtml(romanizeKo(word.conj.yo))}</div>` : ''}
-              <div class="conj-sub">${escapeHtml(word.conj.yoRule)}</div>
+  function renderFormsBlock(word) {
+    if (word.lang === 'ko') {
+      if (!word.conj) return '';
+      return `
+        <div class="info-box">
+          <div class="info-label">Conjugations (-아/어요 & -(스)ㅂ니다/까?)</div>
+          <div class="conj-grid">
+            <div class="conj-row">
+              <div>
+                <div class="conj-tag">Polite Informal (-아/어요)</div>
+                <div class="conj-val">${escapeHtml(word.conj.yo)}</div>
+                ${state.showRom ? `<div class="conj-sub">${escapeHtml(romanizeKo(word.conj.yo))}</div>` : ''}
+                <div class="conj-sub">${escapeHtml(word.conj.yoRule)}</div>
+              </div>
+              <button class="audio-btn" data-say="${escapeHtml(word.conj.yo)}" type="button">🔊</button>
             </div>
-            <button class="audio-btn" data-say="${escapeHtml(word.conj.yo)}" type="button">🔊</button>
-          </div>
-          <div class="conj-row">
-            <div>
-              <div class="conj-tag">Formal Polite (-(스)ㅂ니다)</div>
-              <div class="conj-val">${escapeHtml(word.conj.nida)}</div>
-              ${state.showRom ? `<div class="conj-sub">${escapeHtml(romanizeKo(word.conj.nida))}</div>` : ''}
-              <div class="conj-sub">${escapeHtml(word.conj.nidaRule)}</div>
+            <div class="conj-row">
+              <div>
+                <div class="conj-tag">Formal Polite (-(스)ㅂ니다)</div>
+                <div class="conj-val">${escapeHtml(word.conj.nida)}</div>
+                ${state.showRom ? `<div class="conj-sub">${escapeHtml(romanizeKo(word.conj.nida))}</div>` : ''}
+                <div class="conj-sub">${escapeHtml(word.conj.nidaRule)}</div>
+              </div>
+              <button class="audio-btn" data-say="${escapeHtml(word.conj.nida)}" type="button">🔊</button>
             </div>
-            <button class="audio-btn" data-say="${escapeHtml(word.conj.nida)}" type="button">🔊</button>
-          </div>
-          <div class="conj-row">
-            <div>
-              <div class="conj-tag">Formal Question (-(스)ㅂ니까?)</div>
-              <div class="conj-val">${escapeHtml(word.conj.nikka)}</div>
-              ${state.showRom ? `<div class="conj-sub">${escapeHtml(romanizeKo(word.conj.nikka))}</div>` : ''}
+            <div class="conj-row">
+              <div>
+                <div class="conj-tag">Formal Question (-(스)ㅂ니까?)</div>
+                <div class="conj-val">${escapeHtml(word.conj.nikka)}</div>
+                ${state.showRom ? `<div class="conj-sub">${escapeHtml(romanizeKo(word.conj.nikka))}</div>` : ''}
+              </div>
+              <button class="audio-btn" data-say="${escapeHtml(word.conj.nikka)}" type="button">🔊</button>
             </div>
-            <button class="audio-btn" data-say="${escapeHtml(word.conj.nikka)}" type="button">🔊</button>
           </div>
         </div>
-      </div>
-    `;
+      `;
+    }
+
+    if (word.pos === 'noun' && word.sv) {
+      const sv = word.sv;
+      const indLabel = sv.isPluralOnly ? word.word : `${sv.art} ${word.word}`;
+      return `
+        <div class="info-box">
+          <div class="info-label">Swedish Noun Forms (${sv.isPluralOnly ? 'Plural-only' : `${sv.art}-word`})</div>
+          <div class="conj-grid">
+            <div class="conj-row">
+              <div>
+                <div class="conj-tag">${sv.isPluralOnly ? 'Indefinite Plural' : 'Indefinite Singular'}</div>
+                <div class="conj-val">${escapeHtml(indLabel)}</div>
+              </div>
+              <button class="audio-btn" data-say="${escapeHtml(indLabel)}" type="button">🔊</button>
+            </div>
+            <div class="conj-row">
+              <div>
+                <div class="conj-tag">${sv.isPluralOnly ? 'Definite Plural' : 'Definite Singular'}</div>
+                <div class="conj-val">${escapeHtml(sv.def)}</div>
+              </div>
+              <button class="audio-btn" data-say="${escapeHtml(sv.def)}" type="button">🔊</button>
+            </div>
+            ${!sv.isPluralOnly && sv.pl !== '-' ? `
+              <div class="conj-row">
+                <div>
+                  <div class="conj-tag">Indefinite Plural</div>
+                  <div class="conj-val">${escapeHtml(sv.pl)}</div>
+                </div>
+                <button class="audio-btn" data-say="${escapeHtml(sv.pl)}" type="button">🔊</button>
+              </div>
+              <div class="conj-row">
+                <div>
+                  <div class="conj-tag">Definite Plural</div>
+                  <div class="conj-val">${escapeHtml(sv.plDef)}</div>
+                </div>
+                <button class="audio-btn" data-say="${escapeHtml(sv.plDef)}" type="button">🔊</button>
+              </div>
+            ` : ''}
+          </div>
+        </div>
+      `;
+    }
+
+    if (word.pos === 'verb' && word.sv) {
+      const sv = word.sv;
+      return `
+        <div class="info-box">
+          <div class="info-label">Swedish Verb Forms (${escapeHtml(sv.group)})</div>
+          <div class="conj-grid">
+            <div class="conj-row">
+              <div>
+                <div class="conj-tag">Infinitive (Infinitiv)</div>
+                <div class="conj-val">att ${escapeHtml(word.word)}</div>
+              </div>
+              <button class="audio-btn" data-say="att ${escapeHtml(word.word)}" type="button">🔊</button>
+            </div>
+            <div class="conj-row">
+              <div>
+                <div class="conj-tag">Present (Presens)</div>
+                <div class="conj-val">${escapeHtml(sv.pres)}</div>
+              </div>
+              <button class="audio-btn" data-say="${escapeHtml(sv.pres)}" type="button">🔊</button>
+            </div>
+            <div class="conj-row">
+              <div>
+                <div class="conj-tag">Past (Preteritum)</div>
+                <div class="conj-val">${escapeHtml(sv.past)}</div>
+              </div>
+              <button class="audio-btn" data-say="${escapeHtml(sv.past)}" type="button">🔊</button>
+            </div>
+            <div class="conj-row">
+              <div>
+                <div class="conj-tag">Supine (Supinum)</div>
+                <div class="conj-val">har ${escapeHtml(sv.sup)}</div>
+              </div>
+              <button class="audio-btn" data-say="har ${escapeHtml(sv.sup)}" type="button">🔊</button>
+            </div>
+            ${sv.imp && sv.imp !== '-' ? `
+              <div class="conj-row">
+                <div>
+                  <div class="conj-tag">Imperative (Imperativ)</div>
+                  <div class="conj-val">${escapeHtml(sv.imp)}</div>
+                </div>
+                <button class="audio-btn" data-say="${escapeHtml(sv.imp)}" type="button">🔊</button>
+              </div>
+            ` : ''}
+          </div>
+        </div>
+      `;
+    }
+
+    if (word.pos === 'adj' && word.sv) {
+      const sv = word.sv;
+      return `
+        <div class="info-box">
+          <div class="info-label">Swedish Adjective Agreement</div>
+          <div class="conj-grid">
+            <div class="conj-row">
+              <div>
+                <div class="conj-tag">En-word (Common Singular)</div>
+                <div class="conj-val">${escapeHtml(word.word)}</div>
+              </div>
+              <button class="audio-btn" data-say="${escapeHtml(word.word)}" type="button">🔊</button>
+            </div>
+            <div class="conj-row">
+              <div>
+                <div class="conj-tag">Ett-word (Neuter Singular)</div>
+                <div class="conj-val">${escapeHtml(sv.ett)}</div>
+              </div>
+              <button class="audio-btn" data-say="${escapeHtml(sv.ett)}" type="button">🔊</button>
+            </div>
+            <div class="conj-row">
+              <div>
+                <div class="conj-tag">Plural & Definite</div>
+                <div class="conj-val">${escapeHtml(sv.pl)}</div>
+              </div>
+              <button class="audio-btn" data-say="${escapeHtml(sv.pl)}" type="button">🔊</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    return '';
   }
 
   function openWordDetailModal(word) {
@@ -896,13 +1275,13 @@
           <button class="close-btn" id="closeModalBtn" type="button">✕</button>
         </div>
 
-        <div class="flash-ko">${escapeHtml(word.ko)}</div>
-        ${state.showRom ? `<div class="flash-rom">${escapeHtml(word.rom)}</div>` : ''}
+        <div class="flash-ko">${escapeHtml(word.word)}</div>
+        ${state.showRom && word.hint ? `<div class="flash-rom">${escapeHtml(word.hint)}</div>` : ''}
         <div class="flash-en">${escapeHtml(word.en)}</div>
 
         <div class="audio-bar">
-          <button class="btn btn-soft btn-sm" data-say="${escapeHtml(word.ko)}" type="button">🔊 Normal</button>
-          <button class="btn btn-outline btn-sm" data-say-slow="${escapeHtml(word.ko)}" type="button">🐢 Slow</button>
+          <button class="btn btn-soft btn-sm" data-say="${escapeHtml(word.word)}" type="button">🔊 Normal</button>
+          <button class="btn btn-outline btn-sm" data-say-slow="${escapeHtml(word.word)}" type="button">🐢 Slow</button>
           <button class="btn btn-outline btn-sm" id="toggleMasteryBtn" type="button">${st.text}</button>
         </div>
 
@@ -916,14 +1295,14 @@
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
             <div>
               <div style="font-size:17px;font-weight:800;">${escapeHtml(word.ex)}</div>
-              ${state.showRom ? `<div class="conj-sub">${escapeHtml(romanizeKo(word.ex))}</div>` : ''}
+              ${word.lang === 'ko' && state.showRom ? `<div class="conj-sub">${escapeHtml(romanizeKo(word.ex))}</div>` : ''}
               <div style="font-size:13px;color:var(--text-muted);margin-top:4px;">${escapeHtml(word.exEn)}</div>
             </div>
             <button class="audio-btn" data-say="${escapeHtml(word.ex)}" type="button">🔊</button>
           </div>
         </div>
 
-        ${renderConjugationBlock(word)}
+        ${renderFormsBlock(word)}
       </div>
     `;
 
@@ -937,12 +1316,13 @@
     modal.querySelector('#closeModalBtn').addEventListener('click', close);
     modal.addEventListener('click', e => { if (e.target === modal) close(); });
 
-    modal.querySelectorAll('[data-say]').forEach(b => b.addEventListener('click', () => speakKo(b.dataset.say, false)));
-    modal.querySelectorAll('[data-say-slow]').forEach(b => b.addEventListener('click', () => speakKo(b.dataset.saySlow, true)));
+    modal.querySelectorAll('[data-say]').forEach(b => b.addEventListener('click', () => speakText(b.dataset.say, false)));
+    modal.querySelectorAll('[data-say-slow]').forEach(b => b.addEventListener('click', () => speakText(b.dataset.saySlow, true)));
     modal.querySelector('#toggleMasteryBtn').addEventListener('click', () => {
-      const m = getMastery(word);
+      const b = curBucket();
+      const m = { ...getMastery(word) };
       m.level = m.level >= 3 ? 0 : 3;
-      state.mastery[word.ko] = m;
+      b.mastery[word.id] = m;
       saveState();
       openWordDetailModal(word);
       render();
@@ -950,23 +1330,22 @@
   }
 
   function openImportModal() {
+    const cfgLang = curLangCfg();
     const modal = document.getElementById('modalOverlay');
     modal.innerHTML = `
       <div class="modal-sheet">
         <div class="modal-head">
-          <h2 class="modal-title">Import Extra Words</h2>
+          <h2 class="modal-title">Import ${cfgLang.name} Words</h2>
           <button class="close-btn" id="closeModalBtn" type="button">✕</button>
         </div>
         <p style="margin:0 0 8px;font-size:13px;color:var(--text-muted);line-height:1.45;">
-          Paste one word per line using <strong>Hangul | English | type</strong> (noun, verb, or adj).
+          ${cfgLang.importHint}
         </p>
         <div style="font-size:12px;background:var(--surface-soft);padding:10px;border-radius:10px;font-family:monospace;">
-          고양이 | cat | noun<br>
-          수영하다 | to swim | verb<br>
-          행복하다 | to be happy | adj
+          ${cfgLang.importExample}
         </div>
-        <textarea id="importArea" class="textarea-box" placeholder="Hangul | English | noun/verb/adj"></textarea>
-        <button class="btn btn-primary btn-block" id="runImportBtn" type="button">Add to Word Vault</button>
+        <textarea id="importArea" class="textarea-box" placeholder="Word | English | noun/verb/adj"></textarea>
+        <button class="btn btn-primary btn-block" id="runImportBtn" type="button">Add to ${cfgLang.name} Vault</button>
       </div>
     `;
     modal.classList.remove('hidden');
@@ -981,25 +1360,27 @@
 
     modal.querySelector('#runImportBtn').addEventListener('click', () => {
       const lines = (modal.querySelector('#importArea').value || '').split(/\r?\n/);
+      const b = curBucket();
       let added = 0;
       lines.forEach(line => {
         const parts = line.split('|').map(s => s.trim()).filter(Boolean);
         if (parts.length < 2) return;
-        const ko = parts[0];
+        const word = parts[0];
         const en = parts[1];
         let pos = (parts[2] || '').toLowerCase();
         if (pos.startsWith('v')) pos = 'verb';
         else if (pos.startsWith('a')) pos = 'adj';
         else if (pos.startsWith('n')) pos = 'noun';
-        else pos = ko.endsWith('다') ? 'verb' : 'noun';
-        if (!state.wordMap.has(`${pos}_${ko}`)) {
-          state.customWords.push({ ko, en, pos });
+        else pos = (state.lang === 'ko' && word.endsWith('다')) || en.toLowerCase().startsWith('to ') ? 'verb' : 'noun';
+        if (!state.wordMap.has(`${pos}_${word}`)) {
+          b.customWords.push({ word, en, pos });
           added++;
         }
       });
       if (added > 0) {
         saveState();
-        rebuildWordLists(cachedBaseData.nouns, cachedBaseData.verbs, cachedBaseData.adjs);
+        const cached = vocabCache[state.lang];
+        if (cached) rebuildWordLists(cached.nouns, cached.verbs, cached.adjs);
         render();
         showToast(`Added ${added} word${added > 1 ? 's' : ''}!`);
         close();
@@ -1018,7 +1399,7 @@
     const seen = new Set([targetVal]);
     for (const item of source) {
       const val = keyFn(item);
-      if (!seen.has(val)) {
+      if (val && !seen.has(val)) {
         seen.add(val);
         picked.push(val);
         if (picked.length === count) break;
@@ -1027,75 +1408,248 @@
     return shuffle([targetVal, ...picked]);
   }
 
-  function makeConjugationQuestion(word) {
-    const askFormal = Math.random() < 0.45;
-    const askQuestionForm = askFormal && Math.random() < 0.5;
-    const targetForm = askFormal ? (askQuestionForm ? word.conj.nikka : word.conj.nida) : word.conj.yo;
-    const label = askFormal
-      ? (askQuestionForm ? 'Formal Question (-(스)ㅂ니까?)' : 'Formal Polite (-(스)ㅂ니다)')
-      : 'Polite Informal (-아/어요)';
+  function makeGrammarQuestion(word, pool) {
+    if (word.lang === 'ko') {
+      if (!word.conj) {
+        return {
+          kind: 'mcq',
+          badge: 'Choose Korean',
+          word,
+          promptBig: word.en,
+          promptSub: 'Select the matching Korean word',
+          answer: word.word,
+          options: makeDistractors(word, pool, x => x.word, 3),
+          explain: `${word.word} (${word.rom}) = ${word.en}`,
+          speakAfter: word.word
+        };
+      }
+      const askFormal = Math.random() < 0.45;
+      const askQuestionForm = askFormal && Math.random() < 0.5;
+      const targetForm = askFormal ? (askQuestionForm ? word.conj.nikka : word.conj.nida) : word.conj.yo;
+      const label = askFormal
+        ? (askQuestionForm ? 'Formal Question (-(스)ㅂ니까?)' : 'Formal Polite (-(스)ㅂ니다)')
+        : 'Polite Informal (-아/어요)';
 
-    const stem = word.ko.slice(0, -1);
-    const wrongs = new Set();
-    if (!askFormal) {
-      wrongs.add(stem + '아요');
-      wrongs.add(stem + '어요');
-      wrongs.add(stem + '해요');
-      wrongs.add(stem + '워요');
-    } else if (askQuestionForm) {
-      wrongs.add(stem + '습니까?');
-      wrongs.add(stem + 'ㅂ니까?');
-      wrongs.add(word.conj.yo.replace(/요$/, '니까?'));
-    } else {
-      wrongs.add(stem + '습니다');
-      wrongs.add(stem + '니다');
-      wrongs.add(word.conj.yo.replace(/요$/, '니다'));
+      const stem = word.word.slice(0, -1);
+      const wrongs = new Set();
+      if (!askFormal) {
+        wrongs.add(stem + '아요');
+        wrongs.add(stem + '어요');
+        wrongs.add(stem + '해요');
+        wrongs.add(stem + '워요');
+      } else if (askQuestionForm) {
+        wrongs.add(stem + '습니까?');
+        wrongs.add(stem + 'ㅂ니까?');
+        wrongs.add(word.conj.yo.replace(/요$/, '니까?'));
+      } else {
+        wrongs.add(stem + '습니다');
+        wrongs.add(stem + '니다');
+        wrongs.add(word.conj.yo.replace(/요$/, '니다'));
+      }
+      wrongs.delete(targetForm);
+      const extraPool = shuffle(state.allWords.filter(w => w.conj && w.word !== word.word));
+      for (const e of extraPool) {
+        if (wrongs.size >= 3) break;
+        const cand = askFormal ? (askQuestionForm ? e.conj.nikka : e.conj.nida) : e.conj.yo;
+        if (cand !== targetForm) wrongs.add(cand);
+      }
+
+      return {
+        kind: 'mcq',
+        badge: 'Conjugation Drill',
+        word,
+        promptBig: word.word,
+        promptSub: `${word.en} → Choose ${label}`,
+        answer: targetForm,
+        options: shuffle([targetForm, ...Array.from(wrongs).slice(0, 3)]),
+        explain: askFormal ? word.conj.nidaRule : word.conj.yoRule,
+        speakAfter: targetForm
+      };
     }
-    wrongs.delete(targetForm);
-    const extraPool = shuffle(state.allWords.filter(w => w.conj && w.ko !== word.ko));
-    for (const e of extraPool) {
-      if (wrongs.size >= 3) break;
-      const cand = askFormal ? (askQuestionForm ? e.conj.nikka : e.conj.nida) : e.conj.yo;
-      if (cand !== targetForm) wrongs.add(cand);
+
+    if (word.pos === 'verb' && word.sv) {
+      const sv = word.sv;
+      const r = Math.random();
+      const tense = r < 0.34 ? 'pres' : (r < 0.68 ? 'past' : 'sup');
+      const target = tense === 'pres' ? sv.pres : (tense === 'past' ? sv.past : `har ${sv.sup}`);
+      const label = tense === 'pres' ? 'Present tense (Presens)' : (tense === 'past' ? 'Past tense (Preteritum)' : 'Supine (har + Supinum)');
+      const stem = word.word.endsWith('a') ? word.word.slice(0, -1) : word.word;
+      const wrongs = new Set();
+      if (tense === 'pres') {
+        wrongs.add(stem + 'ar');
+        wrongs.add(stem + 'er');
+        wrongs.add(word.word + 'r');
+        wrongs.add(sv.past);
+      } else if (tense === 'past') {
+        wrongs.add(stem + 'ade');
+        wrongs.add(stem + 'de');
+        wrongs.add(stem + 'te');
+        wrongs.add(sv.pres);
+      } else {
+        wrongs.add(`har ${stem}at`);
+        wrongs.add(`har ${stem}t`);
+        wrongs.add(`har ${stem}it`);
+        wrongs.add(`har ${sv.past}`);
+      }
+      wrongs.delete(target);
+      for (const other of shuffle(state.verbs)) {
+        if (wrongs.size >= 3) break;
+        if (other.word === word.word || !other.sv) continue;
+        const cand = tense === 'pres' ? other.sv.pres : (tense === 'past' ? other.sv.past : `har ${other.sv.sup}`);
+        if (cand !== target) wrongs.add(cand);
+      }
+      return {
+        kind: 'mcq',
+        badge: 'Verb Conjugation',
+        word,
+        promptBig: `att ${word.word}`,
+        promptSub: `${word.en} → Choose ${label}`,
+        answer: target,
+        options: shuffle([target, ...Array.from(wrongs).slice(0, 3)]),
+        explain: `${word.sv.group}: ${sv.pres} / ${sv.past} / har ${sv.sup}`,
+        speakAfter: target
+      };
+    }
+
+    if (word.pos === 'noun' && word.sv && !word.sv.isPluralOnly) {
+      const sv = word.sv;
+      const askPlural = sv.pl !== '-' && Math.random() < 0.4;
+      if (askPlural) {
+        const target = sv.pl;
+        const wrongs = new Set([word.word + 'ar', word.word + 'er', word.word + 'or', word.word + 'n', sv.def]);
+        wrongs.delete(target);
+        return {
+          kind: 'mcq',
+          badge: 'Noun Plural',
+          word,
+          promptBig: `${sv.art} ${word.word}`,
+          promptSub: `${word.en} → Choose the indefinite plural`,
+          answer: target,
+          options: shuffle([target, ...Array.from(wrongs).slice(0, 3)]),
+          explain: `${sv.art} ${word.word} → ${sv.def} → ${sv.pl} → ${sv.plDef}`,
+          speakAfter: target
+        };
+      }
+      const target = sv.def;
+      const wrongs = new Set([
+        word.word + 'en',
+        word.word + 'et',
+        word.word + 'n',
+        word.word + 't',
+        word.word + 'ar'
+      ]);
+      wrongs.delete(target);
+      return {
+        kind: 'mcq',
+        badge: 'Definite Form',
+        word,
+        promptBig: `${sv.art} ${word.word}`,
+        promptSub: `${word.en} → Choose the definite singular ("the ${word.en.split(',')[0].trim()}")`,
+        answer: target,
+        options: shuffle([target, ...Array.from(wrongs).slice(0, 3)]),
+        explain: `${sv.art} ${word.word} → ${sv.def}`,
+        speakAfter: target
+      };
+    }
+
+    if (word.pos === 'adj' && word.sv && !(word.word === word.sv.ett && word.word === word.sv.pl)) {
+      const sv = word.sv;
+      const askEtt = Math.random() < 0.55;
+      const target = askEtt ? sv.ett : sv.pl;
+      const label = askEtt ? 'ett-word form (neuter singular)' : 'plural / definite form';
+      const wrongs = new Set([word.word + 't', word.word + 'tt', word.word + 'a', word.word + 'e', word.word + 'na', word.word]);
+      wrongs.delete(target);
+      return {
+        kind: 'mcq',
+        badge: 'Adjective Agreement',
+        word,
+        promptBig: word.word,
+        promptSub: `${word.en} → Choose the ${label}`,
+        answer: target,
+        options: shuffle([target, ...Array.from(wrongs).slice(0, 3)]),
+        explain: `en ${word.word} · ett ${sv.ett} · plural ${sv.pl}`,
+        speakAfter: target
+      };
     }
 
     return {
       kind: 'mcq',
-      badge: 'Conjugation Drill',
+      badge: 'Choose Swedish',
       word,
-      promptBig: word.ko,
-      promptSub: `${word.en} → Choose ${label}`,
-      answer: targetForm,
-      options: shuffle([targetForm, ...Array.from(wrongs).slice(0, 3)]),
-      explain: askFormal ? word.conj.nidaRule : word.conj.yoRule,
-      speakAfter: targetForm
+      promptBig: word.en,
+      promptSub: 'Select the matching Swedish word',
+      answer: word.word,
+      options: makeDistractors(word, pool, x => x.word, 3),
+      explain: `${word.word} = ${word.en}`,
+      speakAfter: word.word
     };
   }
 
   function makeFillBlankQuestion(word, pool) {
-    const targetToken = word.conj ? word.conj.yo : word.ko;
     const sentence = word.ex || '';
-    let blanked = sentence;
-    if (sentence.includes(targetToken)) {
-      blanked = sentence.replace(targetToken, '_____');
-    } else if (sentence.includes(word.ko)) {
-      blanked = sentence.replace(word.ko, '_____');
+    const candidates = [];
+    if (word.lang === 'ko') {
+      if (word.conj) candidates.push(word.conj.yo);
+      candidates.push(word.word);
+    } else if (word.sv) {
+      if (word.pos === 'verb') candidates.push(word.sv.pres, word.sv.past, word.sv.sup, word.word);
+      else if (word.pos === 'noun') candidates.push(word.sv.def, word.sv.plDef, word.sv.pl, word.word);
+      else candidates.push(word.sv.ett, word.sv.pl, word.word);
     } else {
+      candidates.push(word.word);
+    }
+
+    let matchedForm = null;
+    let blanked = sentence;
+    for (const c of candidates) {
+      if (!c || c === '-') continue;
+      if (word.lang === 'ko') {
+        if (sentence.includes(c)) {
+          matchedForm = c;
+          blanked = sentence.replace(c, '_____');
+          break;
+        }
+      } else {
+        const re = new RegExp(`(?<![A-Za-zÅÄÖåäö])${escapeRegex(c)}(?![A-Za-zÅÄÖåäö])`, 'i');
+        const m = sentence.match(re);
+        if (m) {
+          matchedForm = m[0];
+          blanked = sentence.replace(re, '_____');
+          break;
+        }
+      }
+    }
+
+    if (!matchedForm) {
       return {
         kind: 'mcq',
-        badge: 'Choose Korean',
+        badge: `Choose ${curLangCfg().name}`,
         word,
         promptBig: word.en,
-        promptSub: 'Pick the matching Korean word',
-        answer: word.ko,
-        options: makeDistractors(word, pool, w => w.ko, 3),
-        explain: `${word.ko} (${word.rom}) = ${word.en}`,
-        speakAfter: word.ko
+        promptSub: `Pick the matching ${curLangCfg().name} word`,
+        answer: word.word,
+        options: makeDistractors(word, pool, w => w.word, 3),
+        explain: `${word.word} = ${word.en}`,
+        speakAfter: word.word
       };
     }
 
-    const answer = sentence.includes(targetToken) ? targetToken : word.ko;
-    const options = makeDistractors(word, pool, w => (answer === targetToken && w.conj ? w.conj.yo : w.ko), 3);
+    const answer = matchedForm;
+    const isCap = word.lang === 'sv' && /^[A-ZÅÄÖ]/.test(answer);
+    const fmt = s => (isCap && s ? s[0].toUpperCase() + s.slice(1) : s);
+
+    const distractorKey = w => {
+      if (word.lang === 'ko') return (w.conj && matchedForm === (word.conj && word.conj.yo)) ? w.conj.yo : w.word;
+      if (w.pos === 'verb' && w.sv) return fmt(w.sv.pres);
+      if (w.pos === 'noun' && w.sv) return fmt(matchedForm.toLowerCase() === (word.sv && word.sv.def) ? w.sv.def : w.word);
+      if (w.pos === 'adj' && w.sv) {
+        if (matchedForm.toLowerCase() === (word.sv && word.sv.ett)) return fmt(w.sv.ett);
+        if (matchedForm.toLowerCase() === (word.sv && word.sv.pl)) return fmt(w.sv.pl);
+      }
+      return fmt(w.word);
+    };
+
+    const options = makeDistractors(word, pool, distractorKey, 3);
     if (!options.includes(answer)) options[0] = answer;
 
     return {
@@ -1114,7 +1668,7 @@
   function makeSentenceBuilderQuestion(word) {
     const clean = (word.ex || '').replace(/[.?!]+$/, '').trim();
     const tokens = clean.split(/\s+/).filter(Boolean);
-    if (tokens.length < 3 || tokens.length > 7) return null;
+    if (tokens.length < 3 || tokens.length > 8) return null;
     return {
       kind: 'builder',
       badge: 'Sentence Builder',
@@ -1128,27 +1682,38 @@
   }
 
   function makeSpeakQuestion(word) {
-    const useSentence = Math.random() < 0.35 && word.ex && word.ex.length <= 22;
-    const phrase = useSentence ? word.ex : (word.conj ? word.conj.yo : word.ko);
-    const meaning = useSentence ? word.exEn : `${word.en}${word.conj ? ` (${word.ko})` : ''}`;
+    const maxLen = word.lang === 'ko' ? 22 : 34;
+    const useSentence = Math.random() < 0.35 && word.ex && word.ex.length <= maxLen;
+    let phrase = word.word;
+    if (useSentence) {
+      phrase = word.ex;
+    } else if (word.lang === 'ko' && word.conj) {
+      phrase = word.conj.yo;
+    } else if (word.lang === 'sv' && word.pos === 'noun' && word.sv && !word.sv.isPluralOnly) {
+      phrase = `${word.sv.art} ${word.word}`;
+    } else if (word.lang === 'sv' && word.pos === 'verb') {
+      phrase = `att ${word.word}`;
+    }
+    const meaning = useSentence ? word.exEn : `${word.en}${word.lang === 'ko' && word.conj ? ` (${word.word})` : ''}`;
     return {
       kind: 'speak',
-      badge: 'Speak Korean',
+      badge: `Speak ${curLangCfg().name}`,
       word,
       phrase,
-      rom: romanizeKo(phrase),
+      rom: word.lang === 'ko' ? romanizeKo(phrase) : '',
       meaning,
       transcript: ''
     };
   }
 
   function startChapterLevel(chapter, levelNum) {
+    const cfgLang = curLangCfg();
     const words = chapter.words;
     const completeKey = `${chapter.id}_l${levelNum}`;
 
     if (levelNum === 1) {
       openSession({
-        title: `Ch ${chapter.num} · Level 1: Study & Conjugate`,
+        title: `Ch ${chapter.num} · Level 1: ${cfgLang.lvl1Name}`,
         completeKey,
         mode: 'study',
         steps: words.map(w => ({ kind: 'study', word: w })),
@@ -1162,18 +1727,18 @@
     const steps = [];
     if (levelNum === 2) {
       shuffle(words).forEach((w, idx) => {
-        if (w.conj && idx % 3 === 0) {
-          steps.push(makeConjugationQuestion(w));
+        if ((w.conj || state.lang === 'sv') && idx % 3 === 0) {
+          steps.push(makeGrammarQuestion(w, words));
         } else if (idx % 2 === 0) {
           steps.push({
             kind: 'listen',
             badge: 'Listen & Choose',
             word: w,
-            audioText: w.ko,
+            audioText: w.word,
             answer: w.en,
             options: makeDistractors(w, words, x => x.en, 3),
-            explain: `${w.ko} (${w.rom}) = ${w.en}`,
-            speakAfter: w.ko
+            explain: `${w.word}${w.rom ? ` (${w.rom})` : ''} = ${w.en}`,
+            speakAfter: w.word
           });
         } else {
           steps.push({
@@ -1181,11 +1746,11 @@
             badge: 'Choose Word',
             word: w,
             promptBig: w.en,
-            promptSub: 'Select the matching Korean word',
-            answer: w.ko,
-            options: makeDistractors(w, words, x => x.ko, 3),
-            explain: `${w.ko} (${w.rom}) = ${w.en}`,
-            speakAfter: w.ko
+            promptSub: `Select the matching ${cfgLang.name} word`,
+            answer: w.word,
+            options: makeDistractors(w, words, x => x.word, 3),
+            explain: `${w.word}${w.rom ? ` (${w.rom})` : ''} = ${w.en}`,
+            speakAfter: w.word
           });
         }
       });
@@ -1221,7 +1786,7 @@
     const sample = shuffle(words);
     sample.slice(0, 4).forEach(w => steps.push(makeSpeakQuestion(w)));
     sample.slice(4, 10).forEach((w, idx) => {
-      if (w.conj && idx % 2 === 0) steps.push(makeConjugationQuestion(w));
+      if ((w.conj || state.lang === 'sv') && idx % 2 === 0) steps.push(makeGrammarQuestion(w, words));
       else steps.push(makeFillBlankQuestion(w, words));
     });
     openSession({
@@ -1239,18 +1804,18 @@
     const picked = shuffle(pool).slice(0, Math.min(count, pool.length));
     const steps = [];
     picked.forEach((w, idx) => {
-      if (kind === 'conjugate' && w.conj) {
-        steps.push(makeConjugationQuestion(w));
+      if (kind === 'conjugate') {
+        steps.push(makeGrammarQuestion(w, pool));
       } else if (kind === 'listen') {
         steps.push({
           kind: 'listen',
           badge: 'Listening Sprint',
           word: w,
-          audioText: w.ko,
+          audioText: w.word,
           answer: w.en,
           options: makeDistractors(w, pool, x => x.en, 3),
-          explain: `${w.ko} (${w.rom}) = ${w.en}`,
-          speakAfter: w.ko
+          explain: `${w.word}${w.rom ? ` (${w.rom})` : ''} = ${w.en}`,
+          speakAfter: w.word
         });
       } else if (kind === 'sentence') {
         const b = idx % 2 === 0 ? makeSentenceBuilderQuestion(w) : null;
@@ -1259,17 +1824,17 @@
         steps.push(makeSpeakQuestion(w));
       } else {
         const r = idx % 5;
-        if (r === 0 && w.conj) steps.push(makeConjugationQuestion(w));
+        if (r === 0 && (w.conj || state.lang === 'sv')) steps.push(makeGrammarQuestion(w, pool));
         else if (r === 1) {
           steps.push({
             kind: 'listen',
             badge: 'Listen & Choose',
             word: w,
-            audioText: w.ko,
+            audioText: w.word,
             answer: w.en,
             options: makeDistractors(w, pool, x => x.en, 3),
-            explain: `${w.ko} (${w.rom}) = ${w.en}`,
-            speakAfter: w.ko
+            explain: `${w.word}${w.rom ? ` (${w.rom})` : ''} = ${w.en}`,
+            speakAfter: w.word
           });
         } else if (r === 2) steps.push(makeFillBlankQuestion(w, pool));
         else if (r === 3) steps.push(makeSentenceBuilderQuestion(w) || makeFillBlankQuestion(w, pool));
@@ -1310,19 +1875,20 @@
 
   function advanceSession() {
     const s = state.session;
+    const b = curBucket();
     if (!s) return;
     if (s.index + 1 >= s.steps.length) {
-      if (s.completeKey) state.completedLevels[s.completeKey] = true;
+      if (s.completeKey) b.completedLevels[s.completeKey] = true;
       if (s.mode === 'boss') {
         s.steps.forEach(st => {
           if (st.word) {
-            const m = getMastery(st.word);
+            const m = { ...getMastery(st.word) };
             m.level = Math.max(m.level, 3);
-            state.mastery[st.word.ko] = m;
+            b.mastery[st.word.id] = m;
           }
         });
       }
-      state.xp += 30;
+      b.xp += 30;
       touchStreak();
       saveState();
       renderSessionComplete();
@@ -1368,6 +1934,7 @@
     const step = s.steps[s.index];
     const pct = Math.round((s.index / s.steps.length) * 100);
     const overlay = document.getElementById('sessionOverlay');
+    const cfgLang = curLangCfg();
 
     let bodyHtml = '';
     if (step.kind === 'study') {
@@ -1377,12 +1944,12 @@
       bodyHtml = `
         <div class="flashcard">
           <span class="pos-tag ${posCls}">${posLabel}</span>
-          <div class="flash-ko">${escapeHtml(w.ko)}</div>
-          ${state.showRom ? `<div class="flash-rom">${escapeHtml(w.rom)}</div>` : ''}
+          <div class="flash-ko">${escapeHtml(w.word)}</div>
+          ${state.showRom && w.hint ? `<div class="flash-rom">${escapeHtml(w.hint)}</div>` : ''}
           <div class="flash-en">${escapeHtml(w.en)}</div>
           <div class="audio-bar">
-            <button class="btn btn-soft btn-sm" data-say="${escapeHtml(w.ko)}" type="button">🔊 Listen</button>
-            <button class="btn btn-outline btn-sm" data-say-slow="${escapeHtml(w.ko)}" type="button">🐢 Slow</button>
+            <button class="btn btn-soft btn-sm" data-say="${escapeHtml(w.word)}" type="button">🔊 Listen</button>
+            <button class="btn btn-outline btn-sm" data-say-slow="${escapeHtml(w.word)}" type="button">🐢 Slow</button>
           </div>
           <div class="info-box">
             <div class="info-label">How to Use</div>
@@ -1393,13 +1960,13 @@
             <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
               <div>
                 <div style="font-size:16px;font-weight:800;">${escapeHtml(w.ex)}</div>
-                ${state.showRom ? `<div class="conj-sub">${escapeHtml(romanizeKo(w.ex))}</div>` : ''}
+                ${w.lang === 'ko' && state.showRom ? `<div class="conj-sub">${escapeHtml(romanizeKo(w.ex))}</div>` : ''}
                 <div style="font-size:13px;color:var(--text-muted);margin-top:3px;">${escapeHtml(w.exEn)}</div>
               </div>
               <button class="audio-btn" data-say="${escapeHtml(w.ex)}" type="button">🔊</button>
             </div>
           </div>
-          ${renderConjugationBlock(w)}
+          ${renderFormsBlock(w)}
         </div>
         <button class="btn btn-primary btn-block" id="studyNextBtn" type="button">
           ${s.index + 1 >= s.steps.length ? 'Finish Study Deck ✓' : 'Got It → Next Word'}
@@ -1414,7 +1981,7 @@
             <button class="btn btn-primary" data-say="${escapeHtml(step.audioText)}" type="button">🔊 Play Audio</button>
             <button class="btn btn-outline" data-say-slow="${escapeHtml(step.audioText)}" type="button">🐢 Slow</button>
           </div>
-          ${s.answered ? `<div style="margin-top:12px;font-size:22px;font-weight:900;">${escapeHtml(step.word.ko)}</div>` : ''}
+          ${s.answered ? `<div style="margin-top:12px;font-size:22px;font-weight:900;">${escapeHtml(step.word.word)}</div>` : ''}
         </div>
         <div class="options-grid">
           ${step.options.map(opt => {
@@ -1459,7 +2026,7 @@
         <div class="quiz-prompt-card">
           <span class="quiz-type">${escapeHtml(step.badge)}</span>
           <div class="quiz-big" style="font-size:21px;">${escapeHtml(step.promptSub)}</div>
-          <div class="quiz-sub">Tap the Korean tiles in order to build the sentence</div>
+          <div class="quiz-sub">Tap the ${cfgLang.name} tiles in order to build the sentence</div>
         </div>
         <div class="sentence-slots" id="sentenceSlots">
           ${step.placed.length === 0 ? `<span style="color:var(--text-muted);font-size:13px;">Tap words below...</span>` : step.placed.map((p, i) => `
@@ -1484,7 +2051,7 @@
         <div class="quiz-prompt-card">
           <span class="quiz-type">${escapeHtml(step.badge)}</span>
           <div class="quiz-big">${escapeHtml(step.phrase)}</div>
-          ${state.showRom ? `<div class="flash-rom">${escapeHtml(step.rom)}</div>` : ''}
+          ${state.showRom && step.rom ? `<div class="flash-rom">${escapeHtml(step.rom)}</div>` : ''}
           <div class="quiz-sub">${escapeHtml(step.meaning)}</div>
           <div style="margin-top:12px;display:flex;justify-content:center;gap:8px;">
             <button class="btn btn-soft btn-sm" data-say="${escapeHtml(step.phrase)}" type="button">🔊 Hear Model</button>
@@ -1492,7 +2059,7 @@
           </div>
           <button class="mic-btn ${s.listening ? 'listening' : ''}" id="micBtn" type="button" aria-label="Speak">🎙️</button>
           <div style="font-size:13px;color:var(--text-muted);font-weight:600;">
-            ${s.listening ? 'Listening in Korean...' : (step.transcript ? `Heard: "${escapeHtml(step.transcript)}"` : (hasSpeech ? 'Tap the mic and say the phrase aloud' : 'Tap below after speaking aloud'))}
+            ${s.listening ? `Listening in ${cfgLang.name}...` : (step.transcript ? `Heard: "${escapeHtml(step.transcript)}"` : (hasSpeech ? 'Tap the mic and say the phrase aloud' : 'Tap below after speaking aloud'))}
           </div>
         </div>
         ${!s.answered ? `
@@ -1520,8 +2087,8 @@
     `;
 
     overlay.querySelector('#closeSessionBtn').addEventListener('click', closeSession);
-    overlay.querySelectorAll('[data-say]').forEach(b => b.addEventListener('click', () => speakKo(b.dataset.say, false)));
-    overlay.querySelectorAll('[data-say-slow]').forEach(b => b.addEventListener('click', () => speakKo(b.dataset.saySlow, true)));
+    overlay.querySelectorAll('[data-say]').forEach(b => b.addEventListener('click', () => speakText(b.dataset.say, false)));
+    overlay.querySelectorAll('[data-say-slow]').forEach(b => b.addEventListener('click', () => speakText(b.dataset.saySlow, true)));
 
     if (step.kind === 'study') {
       overlay.querySelector('#studyNextBtn').addEventListener('click', () => {
@@ -1534,7 +2101,7 @@
     if (step.kind === 'listen' || step.kind === 'mcq') {
       if (step.kind === 'listen' && !s.answered && !step._autoPlayed) {
         step._autoPlayed = true;
-        setTimeout(() => speakKo(step.audioText, false), 180);
+        setTimeout(() => speakText(step.audioText, false), 180);
       }
       overlay.querySelectorAll('[data-opt]').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -1546,7 +2113,7 @@
           if (ok) s.correctCount += 1;
           s.lastFeedback = ok ? `Correct! ${step.explain}` : `Answer: ${step.answer} — ${step.explain}`;
           recordWordResult(step.word, ok, ok ? 2 : 1);
-          if (step.speakAfter) speakKo(step.speakAfter, false);
+          if (step.speakAfter) speakText(step.speakAfter, false);
           renderSession();
         });
       });
@@ -1581,7 +2148,7 @@
           if (ok) s.correctCount += 1;
           s.lastFeedback = ok ? `Great sentence! ${step.fullSentence}` : `Correct order: ${step.fullSentence}`;
           recordWordResult(step.word, ok, ok ? 2 : 1);
-          speakKo(step.fullSentence, false);
+          speakText(step.fullSentence, false);
           renderSession();
         });
       }
@@ -1617,22 +2184,24 @@
     if (nextBtn) nextBtn.addEventListener('click', advanceSession);
   }
 
-  function normalizeKo(s) {
-    return String(s || '').replace(/[^가-힣]/g, '');
+  function normalizeSpeech(s) {
+    if (state.lang === 'ko') return String(s || '').replace(/[^가-힣]/g, '');
+    return String(s || '').toLowerCase().replace(/[^a-zåäö0-9]/g, '');
   }
 
   function startVoiceRecognition(step) {
     const s = state.session;
+    const cfgLang = curLangCfg();
     const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
     if (!SR) {
       showToast('Mic recognition unavailable here — use "I Said It ✓"');
-      speakKo(step.phrase, false);
+      speakText(step.phrase, false);
       return;
     }
     try {
       if (state.recognition) state.recognition.abort();
       const rec = new SR();
-      rec.lang = 'ko-KR';
+      rec.lang = cfgLang.speechLang;
       rec.interimResults = false;
       rec.maxAlternatives = 3;
       state.recognition = rec;
@@ -1643,9 +2212,9 @@
         s.listening = false;
         const alts = Array.from(e.results[0]).map(r => r.transcript);
         step.transcript = alts[0] || '';
-        const target = normalizeKo(step.phrase);
+        const target = normalizeSpeech(step.phrase);
         const matched = alts.some(a => {
-          const n = normalizeKo(a);
+          const n = normalizeSpeech(a);
           return n === target || (target.length >= 2 && (n.includes(target) || target.includes(n)));
         });
         if (matched) {
@@ -1678,6 +2247,54 @@
     }
   }
 
+  async function loadLanguageData(code) {
+    const cfg = LANGS[code];
+    if (!vocabCache[code]) {
+      const [nRes, vRes, aRes] = await Promise.all([
+        fetch(cfg.files.nouns, { cache: 'no-cache' }),
+        fetch(cfg.files.verbs, { cache: 'no-cache' }),
+        fetch(cfg.files.adjs, { cache: 'no-cache' })
+      ]);
+      if (!nRes.ok || !vRes.ok || !aRes.ok) {
+        throw new Error(`Could not fetch ${cfg.name} vocabulary files`);
+      }
+      const [nouns, verbs, adjs] = await Promise.all([nRes.json(), vRes.json(), aRes.json()]);
+      vocabCache[code] = { nouns, verbs, adjs };
+    }
+    const data = vocabCache[code];
+    rebuildWordLists(data.nouns, data.verbs, data.adjs);
+  }
+
+  async function switchLanguage(nextLang) {
+    state.lang = nextLang;
+    state.vaultFilter = 'all';
+    state.vaultSearch = '';
+    state.vaultLimit = 60;
+    saveState();
+
+    const main = document.getElementById('mainContent');
+    main.innerHTML = `<div class="loading-state"><div class="spinner"></div><p>Loading ${LANGS[nextLang].name} (1,000 words)...</p></div>`;
+    updateTopbar();
+
+    try {
+      await loadLanguageData(nextLang);
+      render();
+      showToast(`Switched to ${LANGS[nextLang].flag} ${LANGS[nextLang].name}`);
+    } catch (err) {
+      main.innerHTML = `
+        <div class="card" style="text-align:center;padding:28px;">
+          <h2 style="margin:0 0 8px;">Could Not Load ${LANGS[nextLang].name} Files</h2>
+          <p style="color:var(--text-muted);font-size:14px;line-height:1.5;">
+            Make sure <strong>sv-nouns.json</strong>, <strong>sv-verbs.json</strong>, and <strong>sv-adjectives.json</strong> are uploaded inside your <strong>vocab/</strong> folder on GitHub Pages.
+          </p>
+          <button class="btn btn-primary" id="backToKoBtn" type="button">Switch Back to Korean</button>
+        </div>
+      `;
+      const btn = main.querySelector('#backToKoBtn');
+      if (btn) btn.addEventListener('click', () => switchLanguage('ko'));
+    }
+  }
+
   async function boot() {
     loadState();
     initVoices();
@@ -1698,24 +2315,14 @@
     });
 
     try {
-      const [nRes, vRes, aRes] = await Promise.all([
-        fetch('./vocab/nouns.json', { cache: 'no-cache' }),
-        fetch('./vocab/verbs.json', { cache: 'no-cache' }),
-        fetch('./vocab/adjectives.json', { cache: 'no-cache' })
-      ]);
-      if (!nRes.ok || !vRes.ok || !aRes.ok) {
-        throw new Error('Could not fetch vocabulary files');
-      }
-      const [nouns, verbs, adjs] = await Promise.all([nRes.json(), vRes.json(), aRes.json()]);
-      cachedBaseData = { nouns, verbs, adjs };
-      rebuildWordLists(nouns, verbs, adjs);
+      await loadLanguageData(state.lang);
       render();
     } catch (err) {
       document.getElementById('mainContent').innerHTML = `
         <div class="card" style="text-align:center;padding:28px;">
           <h2 style="margin:0 0 8px;">Could Not Load Vocabulary Files</h2>
           <p style="color:var(--text-muted);font-size:14px;line-height:1.5;">
-            Make sure the <strong>vocab/</strong> folder (<strong>nouns.json</strong>, <strong>verbs.json</strong>, <strong>adjectives.json</strong>) is uploaded next to <strong>index.html</strong> on GitHub Pages.
+            Make sure the <strong>vocab/</strong> folder (Korean and Swedish JSON files) is uploaded next to <strong>index.html</strong> on GitHub Pages.
           </p>
         </div>
       `;

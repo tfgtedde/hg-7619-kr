@@ -1,7 +1,7 @@
 {
-  "name": "Hangul Quest",
+  "name": "Hangul & Svenska Quest",
   "short_name": "Hangul Quest",
-  "description": "1,000 Everyday Korean Words learning game with conjugations, listening, speaking, and sentence building.",
+  "description": "1,000 Korean & 1,000 Swedish everyday words learning game with conjugations, inflections, listening, speaking, and sentence building.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#F5F7FB",

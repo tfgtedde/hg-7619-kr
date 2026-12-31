@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Hangul Quest" />
   <meta name="theme-color" content="#F5F7FB" />
-  <title>Hangul Quest — 1,000 Korean Words</title>
+  <title>Hangul & Svenska Quest — 1,000 Words</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="apple-touch-icon" href="./icon-180.png" />
   <link rel="icon" type="image/png" href="./icon-180.png" />
@@ -17,8 +17,8 @@
   <div id="app" class="app-shell">
     <header class="topbar">
       <div class="brand">
-        <div class="brand-badge">한</div>
-        <span class="brand-name">Hangul Quest</span>
+        <div id="brandBadge" class="brand-badge">한</div>
+        <span id="brandName" class="brand-name">Hangul Quest</span>
       </div>
       <div class="topbar-actions">
         <button id="romToggleBtn" class="rom-pill active" type="button">ROM ON</button>
@@ -30,7 +30,7 @@
     <main id="mainContent" class="main-content">
       <div class="loading-state">
         <div class="spinner"></div>
-        <p>Loading 1,000 Korean words...</p>
+        <p>Loading 1,000 words...</p>
       </div>
     </main>
 
