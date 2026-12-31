@@ -1,0 +1,1802 @@
+[
+  {
+    "word": "bra",
+    "en": "good, fine",
+    "ett": "bra",
+    "pl": "bra",
+    "usage": "Indeclinable adjective: stays 'bra' for en-words, ett-words, and plural nouns.",
+    "ex": "Vädret är bra idag.",
+    "exEn": "The weather is good today."
+  },
+  {
+    "word": "dålig",
+    "en": "bad, poor",
+    "ett": "dåligt",
+    "pl": "dåliga",
+    "usage": "Adjective agreement: 'dålig' (en-word), 'dåligt' (ett-word), 'dåliga' (plural & definite).",
+    "ex": "Jag hade en dålig dag igår.",
+    "exEn": "I had a bad day yesterday."
+  },
+  {
+    "word": "stor",
+    "en": "big, large",
+    "ett": "stort",
+    "pl": "stora",
+    "usage": "Adjective agreement: 'stor' (en-word), 'stort' (ett-word), 'stora' (plural & definite).",
+    "ex": "Det här rummet är stort.",
+    "exEn": "This room is big."
+  },
+  {
+    "word": "liten",
+    "en": "small, little",
+    "ett": "litet",
+    "pl": "små",
+    "usage": "Adjective agreement: 'liten' (en-word), 'litet' (ett-word), 'små' (plural & definite).",
+    "ex": "Katten är väldigt liten.",
+    "exEn": "The cat is very small."
+  },
+  {
+    "word": "lång",
+    "en": "long, tall",
+    "ett": "långt",
+    "pl": "långa",
+    "usage": "Adjective agreement: 'lång' (en-word), 'långt' (ett-word), 'långa' (plural & definite).",
+    "ex": "Vägen hem är lång.",
+    "exEn": "The road home is long."
+  },
+  {
+    "word": "kort",
+    "en": "short",
+    "ett": "kort",
+    "pl": "korta",
+    "usage": "Adjective agreement: 'kort' (en-word), 'kort' (ett-word), 'korta' (plural & definite).",
+    "ex": "Dagen känns kort på vintern.",
+    "exEn": "The day feels short in winter."
+  },
+  {
+    "word": "hög",
+    "en": "high, tall, loud",
+    "ett": "högt",
+    "pl": "höga",
+    "usage": "Adjective agreement: 'hög' (en-word), 'högt' (ett-word), 'höga' (plural & definite).",
+    "ex": "Berget är mycket högt.",
+    "exEn": "The mountain is very high."
+  },
+  {
+    "word": "låg",
+    "en": "low",
+    "ett": "lågt",
+    "pl": "låga",
+    "usage": "Adjective agreement: 'låg' (en-word), 'lågt' (ett-word), 'låga' (plural & definite).",
+    "ex": "Temperaturen är låg idag.",
+    "exEn": "The temperature is low today."
+  },
+  {
+    "word": "bred",
+    "en": "wide, broad",
+    "ett": "brett",
+    "pl": "breda",
+    "usage": "Adjective agreement: 'bred' (en-word), 'brett' (ett-word), 'breda' (plural & definite).",
+    "ex": "Gatan är bred och ljus.",
+    "exEn": "The street is wide and bright."
+  },
+  {
+    "word": "smal",
+    "en": "narrow, slim",
+    "ett": "smalt",
+    "pl": "smala",
+    "usage": "Adjective agreement: 'smal' (en-word), 'smalt' (ett-word), 'smala' (plural & definite).",
+    "ex": "Den gamla gatan är smal.",
+    "exEn": "The old street is narrow."
+  },
+  {
+    "word": "nära",
+    "en": "close, near",
+    "ett": "nära",
+    "pl": "nära",
+    "usage": "Indeclinable adjective: stays 'nära' for en-words, ett-words, and plural nouns.",
+    "ex": "Stationen ligger nära huset.",
+    "exEn": "The station is close to the house."
+  },
+  {
+    "word": "snabb",
+    "en": "fast, quick",
+    "ett": "snabbt",
+    "pl": "snabba",
+    "usage": "Adjective agreement: 'snabb' (en-word), 'snabbt' (ett-word), 'snabba' (plural & definite).",
+    "ex": "Tåget är mycket snabbt.",
+    "exEn": "The train is very fast."
+  },
+  {
+    "word": "långsam",
+    "en": "slow",
+    "ett": "långsamt",
+    "pl": "långsamma",
+    "usage": "Adjective agreement: 'långsam' (en-word), 'långsamt' (ett-word), 'långsamma' (plural & definite).",
+    "ex": "Internet är långsamt idag.",
+    "exEn": "The internet is slow today."
+  },
+  {
+    "word": "dyr",
+    "en": "expensive",
+    "ett": "dyrt",
+    "pl": "dyra",
+    "usage": "Adjective agreement: 'dyr' (en-word), 'dyrt' (ett-word), 'dyra' (plural & definite).",
+    "ex": "Den här jackan är dyr.",
+    "exEn": "This jacket is expensive."
+  },
+  {
+    "word": "billig",
+    "en": "cheap, inexpensive",
+    "ett": "billigt",
+    "pl": "billiga",
+    "usage": "Adjective agreement: 'billig' (en-word), 'billigt' (ett-word), 'billiga' (plural & definite).",
+    "ex": "Frukten är billig på marknaden.",
+    "exEn": "The fruit is cheap at the market."
+  },
+  {
+    "word": "svår",
+    "en": "difficult, hard",
+    "ett": "svårt",
+    "pl": "svåra",
+    "usage": "Adjective agreement: 'svår' (en-word), 'svårt' (ett-word), 'svåra' (plural & definite).",
+    "ex": "Den här frågan är svår.",
+    "exEn": "This question is difficult."
+  },
+  {
+    "word": "lätt",
+    "en": "easy, light",
+    "ett": "lätt",
+    "pl": "lätta",
+    "usage": "Adjective agreement: 'lätt' (en-word), 'lätt' (ett-word), 'lätta' (plural & definite).",
+    "ex": "Provet var ganska lätt.",
+    "exEn": "The exam was quite easy."
+  },
+  {
+    "word": "rolig",
+    "en": "fun, funny",
+    "ett": "roligt",
+    "pl": "roliga",
+    "usage": "Adjective agreement: 'rolig' (en-word), 'roligt' (ett-word), 'roliga' (plural & definite).",
+    "ex": "Filmen var verkligen rolig.",
+    "exEn": "The movie was really fun."
+  },
+  {
+    "word": "tråkig",
+    "en": "boring, sad",
+    "ett": "tråkigt",
+    "pl": "tråkiga",
+    "usage": "Adjective agreement: 'tråkig' (en-word), 'tråkigt' (ett-word), 'tråkiga' (plural & definite).",
+    "ex": "Den här boken är lite tråkig.",
+    "exEn": "This book is a bit boring."
+  },
+  {
+    "word": "god",
+    "en": "delicious, tasty, good",
+    "ett": "gott",
+    "pl": "goda",
+    "usage": "Adjective agreement: 'god' (en-word), 'gott' (ett-word), 'goda' (plural & definite).",
+    "ex": "Den svenska maten är god.",
+    "exEn": "The Swedish food is delicious."
+  },
+  {
+    "word": "fin",
+    "en": "nice, pretty, fine",
+    "ett": "fint",
+    "pl": "fina",
+    "usage": "Adjective agreement: 'fin' (en-word), 'fint' (ett-word), 'fina' (plural & definite).",
+    "ex": "Blommorna är väldigt fina.",
+    "exEn": "The flowers are very pretty."
+  },
+  {
+    "word": "vacker",
+    "en": "beautiful",
+    "ett": "vackert",
+    "pl": "vackra",
+    "usage": "Adjective agreement: 'vacker' (en-word), 'vackert' (ett-word), 'vackra' (plural & definite).",
+    "ex": "Havet är vackert på kvällen.",
+    "exEn": "The sea is beautiful in the evening."
+  },
+  {
+    "word": "snygg",
+    "en": "handsome, stylish, good-looking",
+    "ett": "snyggt",
+    "pl": "snygga",
+    "usage": "Adjective agreement: 'snygg' (en-word), 'snyggt' (ett-word), 'snygga' (plural & definite).",
+    "ex": "Din nya tröja är snygg.",
+    "exEn": "Your new sweater is stylish."
+  },
+  {
+    "word": "söt",
+    "en": "cute, sweet",
+    "ett": "sött",
+    "pl": "söta",
+    "usage": "Adjective agreement: 'söt' (en-word), 'sött' (ett-word), 'söta' (plural & definite).",
+    "ex": "Valpen är jättesöt.",
+    "exEn": "The puppy is super cute."
+  },
+  {
+    "word": "varm",
+    "en": "warm, hot",
+    "ett": "varmt",
+    "pl": "varma",
+    "usage": "Adjective agreement: 'varm' (en-word), 'varmt' (ett-word), 'varma' (plural & definite).",
+    "ex": "Sommaren är varm i år.",
+    "exEn": "Summer is warm this year."
+  },
+  {
+    "word": "kall",
+    "en": "cold",
+    "ett": "kallt",
+    "pl": "kalla",
+    "usage": "Adjective agreement: 'kall' (en-word), 'kallt' (ett-word), 'kalla' (plural & definite).",
+    "ex": "Vattnet i sjön är kallt.",
+    "exEn": "The water in the lake is cold."
+  },
+  {
+    "word": "het",
+    "en": "very hot",
+    "ett": "hett",
+    "pl": "heta",
+    "usage": "Adjective agreement: 'het' (en-word), 'hett' (ett-word), 'heta' (plural & definite).",
+    "ex": "Soppan är fortfarande het.",
+    "exEn": "The soup is still very hot."
+  },
+  {
+    "word": "sval",
+    "en": "cool, brisk",
+    "ett": "svalt",
+    "pl": "svala",
+    "usage": "Adjective agreement: 'sval' (en-word), 'svalt' (ett-word), 'svala' (plural & definite).",
+    "ex": "Kvällsluften är skönt sval.",
+    "exEn": "The evening air is pleasantly cool."
+  },
+  {
+    "word": "upptagen",
+    "en": "busy, occupied",
+    "ett": "upptaget",
+    "pl": "upptagna",
+    "usage": "Adjective agreement: 'upptagen' (en-word), 'upptaget' (ett-word), 'upptagna' (plural & definite).",
+    "ex": "Jag är upptagen hela veckan.",
+    "exEn": "I am busy all week."
+  },
+  {
+    "word": "ledig",
+    "en": "free, off work, vacant",
+    "ett": "ledigt",
+    "pl": "lediga",
+    "usage": "Adjective agreement: 'ledig' (en-word), 'ledigt' (ett-word), 'lediga' (plural & definite).",
+    "ex": "Jag är ledig på fredag.",
+    "exEn": "I am off work on Friday."
+  },
+  {
+    "word": "trött",
+    "en": "tired",
+    "ett": "trött",
+    "pl": "trötta",
+    "usage": "Adjective agreement: 'trött' (en-word), 'trött' (ett-word), 'trötta' (plural & definite).",
+    "ex": "Jag är lite trött efter jobbet.",
+    "exEn": "I am a bit tired after work."
+  },
+  {
+    "word": "sjuk",
+    "en": "sick, ill",
+    "ett": "sjukt",
+    "pl": "sjuka",
+    "usage": "Adjective agreement: 'sjuk' (en-word), 'sjukt' (ett-word), 'sjuka' (plural & definite).",
+    "ex": "Han är sjuk och stannar hemma.",
+    "exEn": "He is sick and staying home."
+  },
+  {
+    "word": "frisk",
+    "en": "healthy, fresh",
+    "ett": "friskt",
+    "pl": "friska",
+    "usage": "Adjective agreement: 'frisk' (en-word), 'friskt' (ett-word), 'friska' (plural & definite).",
+    "ex": "Luften i skogen är frisk.",
+    "exEn": "The air in the forest is fresh."
+  },
+  {
+    "word": "glad",
+    "en": "happy, glad",
+    "ett": "glatt",
+    "pl": "glada",
+    "usage": "Adjective agreement: 'glad' (en-word), 'glatt' (ett-word), 'glada' (plural & definite).",
+    "ex": "Jag är glad att se dig.",
+    "exEn": "I am glad to see you."
+  },
+  {
+    "word": "lycklig",
+    "en": "happy, joyful",
+    "ett": "lyckligt",
+    "pl": "lyckliga",
+    "usage": "Adjective agreement: 'lycklig' (en-word), 'lyckligt' (ett-word), 'lyckliga' (plural & definite).",
+    "ex": "De är mycket lyckliga tillsammans.",
+    "exEn": "They are very happy together."
+  },
+  {
+    "word": "ledsen",
+    "en": "sad, sorry",
+    "ett": "ledset",
+    "pl": "ledsna",
+    "usage": "Adjective agreement: 'ledsen' (en-word), 'ledset' (ett-word), 'ledsna' (plural & definite).",
+    "ex": "Hon blev ledsen av filmen.",
+    "exEn": "She got sad from the movie."
+  },
+  {
+    "word": "arg",
+    "en": "angry",
+    "ett": "argt",
+    "pl": "arga",
+    "usage": "Adjective agreement: 'arg' (en-word), 'argt' (ett-word), 'arga' (plural & definite).",
+    "ex": "Han blir sällan arg.",
+    "exEn": "He rarely gets angry."
+  },
+  {
+    "word": "rädd",
+    "en": "scared, afraid",
+    "ett": "rädd",
+    "pl": "rädda",
+    "usage": "Adjective agreement: 'rädd' (en-word), 'rädd' (ett-word), 'rädda' (plural & definite).",
+    "ex": "Hunden är rädd för åska.",
+    "exEn": "The dog is afraid of thunder."
+  },
+  {
+    "word": "ensam",
+    "en": "alone, lonely",
+    "ett": "ensamt",
+    "pl": "ensamma",
+    "usage": "Adjective agreement: 'ensam' (en-word), 'ensamt' (ett-word), 'ensamma' (plural & definite).",
+    "ex": "Han bor ensam i en lägenhet.",
+    "exEn": "He lives alone in an apartment."
+  },
+  {
+    "word": "tacksam",
+    "en": "thankful, grateful",
+    "ett": "tacksamt",
+    "pl": "tacksamma",
+    "usage": "Adjective agreement: 'tacksam' (en-word), 'tacksamt' (ett-word), 'tacksamma' (plural & definite).",
+    "ex": "Jag är väldigt tacksam för hjälpen.",
+    "exEn": "I am very grateful for the help."
+  },
+  {
+    "word": "trevlig",
+    "en": "pleasant, nice",
+    "ett": "trevligt",
+    "pl": "trevliga",
+    "usage": "Adjective agreement: 'trevlig' (en-word), 'trevligt' (ett-word), 'trevliga' (plural & definite).",
+    "ex": "Vår nya granne är trevlig.",
+    "exEn": "Our new neighbor is nice."
+  },
+  {
+    "word": "snäll",
+    "en": "kind, nice",
+    "ett": "snällt",
+    "pl": "snälla",
+    "usage": "Adjective agreement: 'snäll' (en-word), 'snällt' (ett-word), 'snälla' (plural & definite).",
+    "ex": "Hon är alltid snäll mot alla.",
+    "exEn": "She is always kind to everyone."
+  },
+  {
+    "word": "viktig",
+    "en": "important",
+    "ett": "viktigt",
+    "pl": "viktiga",
+    "usage": "Adjective agreement: 'viktig' (en-word), 'viktigt' (ett-word), 'viktiga' (plural & definite).",
+    "ex": "Det här mötet är viktigt.",
+    "exEn": "This meeting is important."
+  },
+  {
+    "word": "nödvändig",
+    "en": "necessary",
+    "ett": "nödvändigt",
+    "pl": "nödvändiga",
+    "usage": "Adjective agreement: 'nödvändig' (en-word), 'nödvändigt' (ett-word), 'nödvändiga' (plural & definite).",
+    "ex": "Sömn är nödvändigt för hälsan.",
+    "exEn": "Sleep is necessary for health."
+  },
+  {
+    "word": "möjlig",
+    "en": "possible",
+    "ett": "möjligt",
+    "pl": "möjliga",
+    "usage": "Adjective agreement: 'möjlig' (en-word), 'möjligt' (ett-word), 'möjliga' (plural & definite).",
+    "ex": "Allt är möjligt om man försöker.",
+    "exEn": "Everything is possible if you try."
+  },
+  {
+    "word": "omöjlig",
+    "en": "impossible",
+    "ett": "omöjligt",
+    "pl": "omöjliga",
+    "usage": "Adjective agreement: 'omöjlig' (en-word), 'omöjligt' (ett-word), 'omöjliga' (plural & definite).",
+    "ex": "Uppgiften känns inte omöjlig.",
+    "exEn": "The task does not feel impossible."
+  },
+  {
+    "word": "bekväm",
+    "en": "comfortable",
+    "ett": "bekvämt",
+    "pl": "bekväma",
+    "usage": "Adjective agreement: 'bekväm' (en-word), 'bekvämt' (ett-word), 'bekväma' (plural & definite).",
+    "ex": "Den här soffan är bekväm.",
+    "exEn": "This sofa is comfortable."
+  },
+  {
+    "word": "obekväm",
+    "en": "uncomfortable",
+    "ett": "obekvämt",
+    "pl": "obekväma",
+    "usage": "Adjective agreement: 'obekväm' (en-word), 'obekvämt' (ett-word), 'obekväma' (plural & definite).",
+    "ex": "Skorna är lite obekväma.",
+    "exEn": "The shoes are a bit uncomfortable."
+  },
+  {
+    "word": "praktisk",
+    "en": "practical, convenient",
+    "ett": "praktiskt",
+    "pl": "praktiska",
+    "usage": "Adjective agreement: 'praktisk' (en-word), 'praktiskt' (ett-word), 'praktiska' (plural & definite).",
+    "ex": "Tunnelbanan är mycket praktisk.",
+    "exEn": "The subway is very convenient."
+  },
+  {
+    "word": "säker",
+    "en": "safe, sure, certain",
+    "ett": "säkert",
+    "pl": "säkra",
+    "usage": "Adjective agreement: 'säker' (en-word), 'säkert' (ett-word), 'säkra' (plural & definite).",
+    "ex": "Området är lugnt och säkert.",
+    "exEn": "The area is calm and safe."
+  },
+  {
+    "word": "farlig",
+    "en": "dangerous",
+    "ett": "farligt",
+    "pl": "farliga",
+    "usage": "Adjective agreement: 'farlig' (en-word), 'farligt' (ett-word), 'farliga' (plural & definite).",
+    "ex": "Isen på sjön kan vara farlig.",
+    "exEn": "The ice on the lake can be dangerous."
+  },
+  {
+    "word": "ren",
+    "en": "clean, pure",
+    "ett": "rent",
+    "pl": "rena",
+    "usage": "Adjective agreement: 'ren' (en-word), 'rent' (ett-word), 'rena' (plural & definite).",
+    "ex": "Köket är rent och fint.",
+    "exEn": "The kitchen is clean and nice."
+  },
+  {
+    "word": "smutsig",
+    "en": "dirty",
+    "ett": "smutsigt",
+    "pl": "smutsiga",
+    "usage": "Adjective agreement: 'smutsig' (en-word), 'smutsigt' (ett-word), 'smutsiga' (plural & definite).",
+    "ex": "Mina skor blev smutsiga i skogen.",
+    "exEn": "My shoes got dirty in the forest."
+  },
+  {
+    "word": "tyst",
+    "en": "quiet, silent",
+    "ett": "tyst",
+    "pl": "tysta",
+    "usage": "Adjective agreement: 'tyst' (en-word), 'tyst' (ett-word), 'tysta' (plural & definite).",
+    "ex": "Det är tyst på biblioteket.",
+    "exEn": "It is quiet in the library."
+  },
+  {
+    "word": "högljudd",
+    "en": "loud, noisy",
+    "ett": "högljutt",
+    "pl": "högljudda",
+    "usage": "Adjective agreement: 'högljudd' (en-word), 'högljutt' (ett-word), 'högljudda' (plural & definite).",
+    "ex": "Gatan utanför är ganska högljudd.",
+    "exEn": "The street outside is quite noisy."
+  },
+  {
+    "word": "ljus",
+    "en": "bright, light (color)",
+    "ett": "ljust",
+    "pl": "ljusa",
+    "usage": "Adjective agreement: 'ljus' (en-word), 'ljust' (ett-word), 'ljusa' (plural & definite).",
+    "ex": "Vardagsrummet är stort och ljust.",
+    "exEn": "The living room is big and bright."
+  },
+  {
+    "word": "mörk",
+    "en": "dark",
+    "ett": "mörkt",
+    "pl": "mörka",
+    "usage": "Adjective agreement: 'mörk' (en-word), 'mörkt' (ett-word), 'mörka' (plural & definite).",
+    "ex": "Det blir mörkt tidigt på vintern.",
+    "exEn": "It gets dark early in winter."
+  },
+  {
+    "word": "tung",
+    "en": "heavy",
+    "ett": "tungt",
+    "pl": "tunga",
+    "usage": "Adjective agreement: 'tung' (en-word), 'tungt' (ett-word), 'tunga' (plural & definite).",
+    "ex": "Den här lådan är tung.",
+    "exEn": "This box is heavy."
+  },
+  {
+    "word": "tjock",
+    "en": "thick",
+    "ett": "tjockt",
+    "pl": "tjocka",
+    "usage": "Adjective agreement: 'tjock' (en-word), 'tjockt' (ett-word), 'tjocka' (plural & definite).",
+    "ex": "Jag behöver en tjock jacka idag.",
+    "exEn": "I need a thick jacket today."
+  },
+  {
+    "word": "tunn",
+    "en": "thin",
+    "ett": "tunt",
+    "pl": "tunna",
+    "usage": "Adjective agreement: 'tunn' (en-word), 'tunt' (ett-word), 'tunna' (plural & definite).",
+    "ex": "Pappret är mycket tunt.",
+    "exEn": "The paper is very thin."
+  },
+  {
+    "word": "djup",
+    "en": "deep",
+    "ett": "djupt",
+    "pl": "djupa",
+    "usage": "Adjective agreement: 'djup' (en-word), 'djupt' (ett-word), 'djupa' (plural & definite).",
+    "ex": "Sjön är mycket djup här.",
+    "exEn": "The lake is very deep here."
+  },
+  {
+    "word": "grund",
+    "en": "shallow",
+    "ett": "grunt",
+    "pl": "grunda",
+    "usage": "Adjective agreement: 'grund' (en-word), 'grunt' (ett-word), 'grunda' (plural & definite).",
+    "ex": "Vattnet vid stranden är grunt.",
+    "exEn": "The water by the beach is shallow."
+  },
+  {
+    "word": "hård",
+    "en": "hard, tough",
+    "ett": "hårt",
+    "pl": "hårda",
+    "usage": "Adjective agreement: 'hård' (en-word), 'hårt' (ett-word), 'hårda' (plural & definite).",
+    "ex": "Stenen är hård och kall.",
+    "exEn": "The stone is hard and cold."
+  },
+  {
+    "word": "mjuk",
+    "en": "soft, gentle",
+    "ett": "mjukt",
+    "pl": "mjuka",
+    "usage": "Adjective agreement: 'mjuk' (en-word), 'mjukt' (ett-word), 'mjuka' (plural & definite).",
+    "ex": "Kudden är skön och mjuk.",
+    "exEn": "The pillow is nice and soft."
+  },
+  {
+    "word": "len",
+    "en": "smooth, silky",
+    "ett": "lent",
+    "pl": "lena",
+    "usage": "Adjective agreement: 'len' (en-word), 'lent' (ett-word), 'lena' (plural & definite).",
+    "ex": "Tyget känns mjukt och lent.",
+    "exEn": "The fabric feels soft and smooth."
+  },
+  {
+    "word": "vass",
+    "en": "sharp",
+    "ett": "vasst",
+    "pl": "vassa",
+    "usage": "Adjective agreement: 'vass' (en-word), 'vasst' (ett-word), 'vassa' (plural & definite).",
+    "ex": "Kniven i köket är vass.",
+    "exEn": "The knife in the kitchen is sharp."
+  },
+  {
+    "word": "stark",
+    "en": "strong, spicy",
+    "ett": "starkt",
+    "pl": "starka",
+    "usage": "Adjective agreement: 'stark' (en-word), 'starkt' (ett-word), 'starka' (plural & definite).",
+    "ex": "Den här maten är ganska stark.",
+    "exEn": "This food is quite spicy."
+  },
+  {
+    "word": "svag",
+    "en": "weak, mild",
+    "ett": "svagt",
+    "pl": "svaga",
+    "usage": "Adjective agreement: 'svag' (en-word), 'svagt' (ett-word), 'svaga' (plural & definite).",
+    "ex": "Kaffet var lite svagt idag.",
+    "exEn": "The coffee was a bit weak today."
+  },
+  {
+    "word": "salt",
+    "en": "salty",
+    "ett": "salt",
+    "pl": "salta",
+    "usage": "Adjective agreement: 'salt' (en-word), 'salt' (ett-word), 'salta' (plural & definite).",
+    "ex": "Soppan är lite för salt.",
+    "exEn": "The soup is a bit too salty."
+  },
+  {
+    "word": "sur",
+    "en": "sour, grumpy",
+    "ett": "surt",
+    "pl": "sura",
+    "usage": "Adjective agreement: 'sur' (en-word), 'surt' (ett-word), 'sura' (plural & definite).",
+    "ex": "Citronen är väldigt sur.",
+    "exEn": "The lemon is very sour."
+  },
+  {
+    "word": "besk",
+    "en": "bitter",
+    "ett": "beskt",
+    "pl": "beska",
+    "usage": "Adjective agreement: 'besk' (en-word), 'beskt' (ett-word), 'beska' (plural & definite).",
+    "ex": "Smaken var lite besk.",
+    "exEn": "The taste was a bit bitter."
+  },
+  {
+    "word": "färsk",
+    "en": "fresh",
+    "ett": "färskt",
+    "pl": "färska",
+    "usage": "Adjective agreement: 'färsk' (en-word), 'färskt' (ett-word), 'färska' (plural & definite).",
+    "ex": "Vi köpte färskt bröd i bageriet.",
+    "exEn": "We bought fresh bread at the bakery."
+  },
+  {
+    "word": "hungrig",
+    "en": "hungry",
+    "ett": "hungrigt",
+    "pl": "hungriga",
+    "usage": "Adjective agreement: 'hungrig' (en-word), 'hungrigt' (ett-word), 'hungriga' (plural & definite).",
+    "ex": "Jag är jättehungrig efter träningen.",
+    "exEn": "I am very hungry after the workout."
+  },
+  {
+    "word": "mätt",
+    "en": "full (stomach)",
+    "ett": "mätt",
+    "pl": "mätta",
+    "usage": "Adjective agreement: 'mätt' (en-word), 'mätt' (ett-word), 'mätta' (plural & definite).",
+    "ex": "Jag är mätt och belåten.",
+    "exEn": "I am full and satisfied."
+  },
+  {
+    "word": "törstig",
+    "en": "thirsty",
+    "ett": "törstigt",
+    "pl": "törstiga",
+    "usage": "Adjective agreement: 'törstig' (en-word), 'törstigt' (ett-word), 'törstiga' (plural & definite).",
+    "ex": "Jag är törstig och behöver vatten.",
+    "exEn": "I am thirsty and need water."
+  },
+  {
+    "word": "sömnig",
+    "en": "sleepy",
+    "ett": "sömnigt",
+    "pl": "sömniga",
+    "usage": "Adjective agreement: 'sömnig' (en-word), 'sömnigt' (ett-word), 'sömniga' (plural & definite).",
+    "ex": "Jag känner mig sömnig nu.",
+    "exEn": "I feel sleepy now."
+  },
+  {
+    "word": "vänlig",
+    "en": "friendly, kind",
+    "ett": "vänligt",
+    "pl": "vänliga",
+    "usage": "Adjective agreement: 'vänlig' (en-word), 'vänligt' (ett-word), 'vänliga' (plural & definite).",
+    "ex": "Personalen här är mycket vänlig.",
+    "exEn": "The staff here is very friendly."
+  },
+  {
+    "word": "smart",
+    "en": "smart, clever",
+    "ett": "smart",
+    "pl": "smarta",
+    "usage": "Adjective agreement: 'smart' (en-word), 'smart' (ett-word), 'smarta' (plural & definite).",
+    "ex": "Det var en väldigt smart idé.",
+    "exEn": "That was a very smart idea."
+  },
+  {
+    "word": "klok",
+    "en": "wise, sensible",
+    "ett": "klokt",
+    "pl": "kloka",
+    "usage": "Adjective agreement: 'klok' (en-word), 'klokt' (ett-word), 'kloka' (plural & definite).",
+    "ex": "Min farmor ger kloka råd.",
+    "exEn": "My grandmother gives wise advice."
+  },
+  {
+    "word": "duktig",
+    "en": "skilled, good at, diligent",
+    "ett": "duktigt",
+    "pl": "duktiga",
+    "usage": "Adjective agreement: 'duktig' (en-word), 'duktigt' (ett-word), 'duktiga' (plural & definite).",
+    "ex": "Du är väldigt duktig på svenska.",
+    "exEn": "You are very good at Swedish."
+  },
+  {
+    "word": "lat",
+    "en": "lazy",
+    "ett": "lat",
+    "pl": "lata",
+    "usage": "Adjective agreement: 'lat' (en-word), 'lat' (ett-word), 'lata' (plural & definite).",
+    "ex": "På söndagar är jag lite lat.",
+    "exEn": "On Sundays I am a bit lazy."
+  },
+  {
+    "word": "ärlig",
+    "en": "honest",
+    "ett": "ärligt",
+    "pl": "ärliga",
+    "usage": "Adjective agreement: 'ärlig' (en-word), 'ärligt' (ett-word), 'ärliga' (plural & definite).",
+    "ex": "Det är viktigt att vara ärlig.",
+    "exEn": "It is important to be honest."
+  },
+  {
+    "word": "modig",
+    "en": "brave, courageous",
+    "ett": "modigt",
+    "pl": "modiga",
+    "usage": "Adjective agreement: 'modig' (en-word), 'modigt' (ett-word), 'modiga' (plural & definite).",
+    "ex": "Det var modigt att flytta utomlands.",
+    "exEn": "It was brave to move abroad."
+  },
+  {
+    "word": "försiktig",
+    "en": "careful, cautious",
+    "ett": "försiktigt",
+    "pl": "försiktiga",
+    "usage": "Adjective agreement: 'försiktig' (en-word), 'försiktigt' (ett-word), 'försiktiga' (plural & definite).",
+    "ex": "Var försiktig på den hala gatan.",
+    "exEn": "Be careful on the slippery street."
+  },
+  {
+    "word": "noggrann",
+    "en": "thorough, meticulous",
+    "ett": "noggrant",
+    "pl": "noggranna",
+    "usage": "Adjective agreement: 'noggrann' (en-word), 'noggrant' (ett-word), 'noggranna' (plural & definite).",
+    "ex": "Hon är noggrann med sitt arbete.",
+    "exEn": "She is thorough with her work."
+  },
+  {
+    "word": "pigg",
+    "en": "alert, energetic, refreshed",
+    "ett": "piggt",
+    "pl": "pigga",
+    "usage": "Adjective agreement: 'pigg' (en-word), 'piggt' (ett-word), 'pigga' (plural & definite).",
+    "ex": "Jag känner mig pigg efter kaffet.",
+    "exEn": "I feel energetic after the coffee."
+  },
+  {
+    "word": "blyg",
+    "en": "shy",
+    "ett": "blygt",
+    "pl": "blyga",
+    "usage": "Adjective agreement: 'blyg' (en-word), 'blygt' (ett-word), 'blyga' (plural & definite).",
+    "ex": "Katten är lite blyg i början.",
+    "exEn": "The cat is a bit shy at first."
+  },
+  {
+    "word": "stolt",
+    "en": "proud",
+    "ett": "stolt",
+    "pl": "stolta",
+    "usage": "Adjective agreement: 'stolt' (en-word), 'stolt' (ett-word), 'stolta' (plural & definite).",
+    "ex": "Jag är stolt över mitt resultat.",
+    "exEn": "I am proud of my result."
+  },
+  {
+    "word": "avundsjuk",
+    "en": "envious, jealous",
+    "ett": "avundsjukt",
+    "pl": "avundsjuka",
+    "usage": "Adjective agreement: 'avundsjuk' (en-word), 'avundsjukt' (ett-word), 'avundsjuka' (plural & definite).",
+    "ex": "Jag blir lite avundsjuk på din resa.",
+    "exEn": "I get a bit envious of your trip."
+  },
+  {
+    "word": "besviken",
+    "en": "disappointed",
+    "ett": "besviket",
+    "pl": "besvikna",
+    "usage": "Adjective agreement: 'besviken' (en-word), 'besviket' (ett-word), 'besvikna' (plural & definite).",
+    "ex": "Han blev besviken när det regnade.",
+    "exEn": "He was disappointed when it rained."
+  },
+  {
+    "word": "nervös",
+    "en": "nervous",
+    "ett": "nervöst",
+    "pl": "nervösa",
+    "usage": "Adjective agreement: 'nervös' (en-word), 'nervöst' (ett-word), 'nervösa' (plural & definite).",
+    "ex": "Jag är lite nervös inför provet.",
+    "exEn": "I am a bit nervous before the exam."
+  },
+  {
+    "word": "lugn",
+    "en": "calm, peaceful",
+    "ett": "lugnt",
+    "pl": "lugna",
+    "usage": "Adjective agreement: 'lugn' (en-word), 'lugnt' (ett-word), 'lugna' (plural & definite).",
+    "ex": "Parken är lugn på morgonen.",
+    "exEn": "The park is peaceful in the morning."
+  },
+  {
+    "word": "orolig",
+    "en": "worried, anxious",
+    "ett": "oroligt",
+    "pl": "oroliga",
+    "usage": "Adjective agreement: 'orolig' (en-word), 'oroligt' (ett-word), 'oroliga' (plural & definite).",
+    "ex": "Mamma blir orolig om jag inte ringer.",
+    "exEn": "Mom gets worried if I do not call."
+  },
+  {
+    "word": "stressad",
+    "en": "stressed",
+    "ett": "stressat",
+    "pl": "stressade",
+    "usage": "Adjective agreement: 'stressad' (en-word), 'stressat' (ett-word), 'stressade' (plural & definite).",
+    "ex": "Jag var lite stressad igår.",
+    "exEn": "I was a bit stressed yesterday."
+  },
+  {
+    "word": "spännande",
+    "en": "exciting, thrilling",
+    "ett": "spännande",
+    "pl": "spännande",
+    "usage": "Indeclinable adjective: stays 'spännande' for en-words, ett-words, and plural nouns.",
+    "ex": "Boken är verkligen spännande.",
+    "exEn": "The book is really exciting."
+  },
+  {
+    "word": "intressant",
+    "en": "interesting",
+    "ett": "intressant",
+    "pl": "intressanta",
+    "usage": "Adjective agreement: 'intressant' (en-word), 'intressant' (ett-word), 'intressanta' (plural & definite).",
+    "ex": "Det var en intressant föreläsning.",
+    "exEn": "That was an interesting lecture."
+  },
+  {
+    "word": "överraskad",
+    "en": "surprised",
+    "ett": "överraskat",
+    "pl": "överraskade",
+    "usage": "Adjective agreement: 'överraskad' (en-word), 'överraskat' (ett-word), 'överraskade' (plural & definite).",
+    "ex": "Jag blev glatt överraskad!",
+    "exEn": "I was pleasantly surprised!"
+  },
+  {
+    "word": "förvånad",
+    "en": "amazed, surprised",
+    "ett": "förvånat",
+    "pl": "förvånade",
+    "usage": "Adjective agreement: 'förvånad' (en-word), 'förvånat' (ett-word), 'förvånade' (plural & definite).",
+    "ex": "Alla blev förvånade av nyheten.",
+    "exEn": "Everyone was surprised by the news."
+  },
+  {
+    "word": "mysig",
+    "en": "cozy",
+    "ett": "mysigt",
+    "pl": "mysiga",
+    "usage": "Adjective agreement: 'mysig' (en-word), 'mysigt' (ett-word), 'mysiga' (plural & definite).",
+    "ex": "Kaféet är litet och mysigt.",
+    "exEn": "The cafe is small and cozy."
+  },
+  {
+    "word": "skön",
+    "en": "nice, comfortable, pleasant",
+    "ett": "skönt",
+    "pl": "sköna",
+    "usage": "Adjective agreement: 'skön' (en-word), 'skönt' (ett-word), 'sköna' (plural & definite).",
+    "ex": "Sängen är jätteskön.",
+    "exEn": "The bed is super comfortable."
+  },
+  {
+    "word": "härlig",
+    "en": "lovely, wonderful",
+    "ett": "härligt",
+    "pl": "härliga",
+    "usage": "Adjective agreement: 'härlig' (en-word), 'härligt' (ett-word), 'härliga' (plural & definite).",
+    "ex": "Vi hade en härlig helg.",
+    "exEn": "We had a lovely weekend."
+  },
+  {
+    "word": "underbar",
+    "en": "wonderful, marvelous",
+    "ett": "underbart",
+    "pl": "underbara",
+    "usage": "Adjective agreement: 'underbar' (en-word), 'underbart' (ett-word), 'underbara' (plural & definite).",
+    "ex": "Utsikten från berget är underbar.",
+    "exEn": "The view from the mountain is wonderful."
+  },
+  {
+    "word": "fantastisk",
+    "en": "fantastic, amazing",
+    "ett": "fantastiskt",
+    "pl": "fantastiska",
+    "usage": "Adjective agreement: 'fantastisk' (en-word), 'fantastiskt' (ett-word), 'fantastiska' (plural & definite).",
+    "ex": "Konserten var helt fantastisk.",
+    "exEn": "The concert was totally fantastic."
+  },
+  {
+    "word": "perfekt",
+    "en": "perfect",
+    "ett": "perfekt",
+    "pl": "perfekta",
+    "usage": "Adjective agreement: 'perfekt' (en-word), 'perfekt' (ett-word), 'perfekta' (plural & definite).",
+    "ex": "Tiden passar perfekt.",
+    "exEn": "The time fits perfectly."
+  },
+  {
+    "word": "utmärkt",
+    "en": "excellent",
+    "ett": "utmärkt",
+    "pl": "utmärkta",
+    "usage": "Adjective agreement: 'utmärkt' (en-word), 'utmärkt' (ett-word), 'utmärkta' (plural & definite).",
+    "ex": "Det var ett utmärkt förslag.",
+    "exEn": "That was an excellent suggestion."
+  },
+  {
+    "word": "hemsk",
+    "en": "terrible, awful",
+    "ett": "hemskt",
+    "pl": "hemska",
+    "usage": "Adjective agreement: 'hemsk' (en-word), 'hemskt' (ett-word), 'hemska' (plural & definite).",
+    "ex": "Vädret var hemskt igår kväll.",
+    "exEn": "The weather was awful last night."
+  },
+  {
+    "word": "läskig",
+    "en": "scary, creepy",
+    "ett": "läskigt",
+    "pl": "läskiga",
+    "usage": "Adjective agreement: 'läskig' (en-word), 'läskigt' (ett-word), 'läskiga' (plural & definite).",
+    "ex": "Filmen var lite för läskig.",
+    "exEn": "The movie was a bit too scary."
+  },
+  {
+    "word": "konstig",
+    "en": "strange, weird",
+    "ett": "konstigt",
+    "pl": "konstiga",
+    "usage": "Adjective agreement: 'konstig' (en-word), 'konstigt' (ett-word), 'konstiga' (plural & definite).",
+    "ex": "Det lät lite konstigt.",
+    "exEn": "That sounded a bit strange."
+  },
+  {
+    "word": "märklig",
+    "en": "peculiar, odd",
+    "ett": "märkligt",
+    "pl": "märkliga",
+    "usage": "Adjective agreement: 'märklig' (en-word), 'märkligt' (ett-word), 'märkliga' (plural & definite).",
+    "ex": "Det var en märklig dröm.",
+    "exEn": "That was an odd dream."
+  },
+  {
+    "word": "pinsam",
+    "en": "embarrassing, awkward",
+    "ett": "pinsamt",
+    "pl": "pinsamma",
+    "usage": "Adjective agreement: 'pinsam' (en-word), 'pinsamt' (ett-word), 'pinsamma' (plural & definite).",
+    "ex": "Det blev en lite pinsam tystnad.",
+    "exEn": "There was a slightly awkward silence."
+  },
+  {
+    "word": "naturlig",
+    "en": "natural",
+    "ett": "naturligt",
+    "pl": "naturliga",
+    "usage": "Adjective agreement: 'naturlig' (en-word), 'naturligt' (ett-word), 'naturliga' (plural & definite).",
+    "ex": "Ditt uttal låter väldigt naturligt.",
+    "exEn": "Your pronunciation sounds very natural."
+  },
+  {
+    "word": "självklar",
+    "en": "obvious, self-evident",
+    "ett": "självklart",
+    "pl": "självklara",
+    "usage": "Adjective agreement: 'självklar' (en-word), 'självklart' (ett-word), 'självklara' (plural & definite).",
+    "ex": "Svaret var helt självklart.",
+    "exEn": "The answer was completely obvious."
+  },
+  {
+    "word": "tydlig",
+    "en": "clear, distinct",
+    "ett": "tydligt",
+    "pl": "tydliga",
+    "usage": "Adjective agreement: 'tydlig' (en-word), 'tydligt' (ett-word), 'tydliga' (plural & definite).",
+    "ex": "Instruktionen är mycket tydlig.",
+    "exEn": "The instruction is very clear."
+  },
+  {
+    "word": "enkel",
+    "en": "simple, easy",
+    "ett": "enkelt",
+    "pl": "enkla",
+    "usage": "Adjective agreement: 'enkel' (en-word), 'enkelt' (ett-word), 'enkla' (plural & definite).",
+    "ex": "Receptet är enkelt att följa.",
+    "exEn": "The recipe is simple to follow."
+  },
+  {
+    "word": "komplicerad",
+    "en": "complicated",
+    "ett": "komplicerat",
+    "pl": "komplicerade",
+    "usage": "Adjective agreement: 'komplicerad' (en-word), 'komplicerat' (ett-word), 'komplicerade' (plural & definite).",
+    "ex": "Regeln är inte så komplicerad.",
+    "exEn": "The rule is not that complicated."
+  },
+  {
+    "word": "speciell",
+    "en": "special",
+    "ett": "speciellt",
+    "pl": "speciella",
+    "usage": "Adjective agreement: 'speciell' (en-word), 'speciellt' (ett-word), 'speciella' (plural & definite).",
+    "ex": "Idag är en speciell dag.",
+    "exEn": "Today is a special day."
+  },
+  {
+    "word": "vanlig",
+    "en": "common, ordinary, usual",
+    "ett": "vanligt",
+    "pl": "vanliga",
+    "usage": "Adjective agreement: 'vanlig' (en-word), 'vanligt' (ett-word), 'vanliga' (plural & definite).",
+    "ex": "Det är ett väldigt vanligt ord.",
+    "exEn": "That is a very common word."
+  },
+  {
+    "word": "ovanlig",
+    "en": "unusual, rare",
+    "ett": "ovanligt",
+    "pl": "ovanliga",
+    "usage": "Adjective agreement: 'ovanlig' (en-word), 'ovanligt' (ett-word), 'ovanliga' (plural & definite).",
+    "ex": "Det är ovanligt varmt i april.",
+    "exEn": "It is unusually warm in April."
+  },
+  {
+    "word": "känd",
+    "en": "famous, well-known",
+    "ett": "känt",
+    "pl": "kända",
+    "usage": "Adjective agreement: 'känd' (en-word), 'känt' (ett-word), 'kända' (plural & definite).",
+    "ex": "Restaurangen är känd i hela stan.",
+    "exEn": "The restaurant is famous all over town."
+  },
+  {
+    "word": "populär",
+    "en": "popular",
+    "ett": "populärt",
+    "pl": "populära",
+    "usage": "Adjective agreement: 'populär' (en-word), 'populärt' (ett-word), 'populära' (plural & definite).",
+    "ex": "Den här låten är mycket populär.",
+    "exEn": "This song is very popular."
+  },
+  {
+    "word": "bekant",
+    "en": "familiar",
+    "ett": "bekant",
+    "pl": "bekanta",
+    "usage": "Adjective agreement: 'bekant' (en-word), 'bekant' (ett-word), 'bekanta' (plural & definite).",
+    "ex": "Melodin låter väldigt bekant.",
+    "exEn": "The melody sounds very familiar."
+  },
+  {
+    "word": "främmande",
+    "en": "foreign, unfamiliar",
+    "ett": "främmande",
+    "pl": "främmande",
+    "usage": "Indeclinable adjective: stays 'främmande' for en-words, ett-words, and plural nouns.",
+    "ex": "Staden känns inte främmande längre.",
+    "exEn": "The city does not feel unfamiliar anymore."
+  },
+  {
+    "word": "nyfiken",
+    "en": "curious",
+    "ett": "nyfiket",
+    "pl": "nyfikna",
+    "usage": "Adjective agreement: 'nyfiken' (en-word), 'nyfiket' (ett-word), 'nyfikna' (plural & definite).",
+    "ex": "Jag är nyfiken på resultatet.",
+    "exEn": "I am curious about the result."
+  },
+  {
+    "word": "seriös",
+    "en": "serious, earnest",
+    "ett": "seriöst",
+    "pl": "seriösa",
+    "usage": "Adjective agreement: 'seriös' (en-word), 'seriöst' (ett-word), 'seriösa' (plural & definite).",
+    "ex": "Vi hade ett seriöst samtal.",
+    "exEn": "We had a serious conversation."
+  },
+  {
+    "word": "allvarlig",
+    "en": "serious, grave",
+    "ett": "allvarligt",
+    "pl": "allvarliga",
+    "usage": "Adjective agreement: 'allvarlig' (en-word), 'allvarligt' (ett-word), 'allvarliga' (plural & definite).",
+    "ex": "Problemet är inte allvarligt.",
+    "exEn": "The problem is not serious."
+  },
+  {
+    "word": "lik",
+    "en": "similar, alike",
+    "ett": "likt",
+    "pl": "lika",
+    "usage": "Adjective agreement: 'lik' (en-word), 'likt' (ett-word), 'lika' (plural & definite).",
+    "ex": "De två bilderna är väldigt lika.",
+    "exEn": "The two pictures are very similar."
+  },
+  {
+    "word": "olik",
+    "en": "different",
+    "ett": "olikt",
+    "pl": "olika",
+    "usage": "Adjective agreement: 'olik' (en-word), 'olikt' (ett-word), 'olika' (plural & definite).",
+    "ex": "Vi har olika åsikter om filmen.",
+    "exEn": "We have different opinions about the movie."
+  },
+  {
+    "word": "annorlunda",
+    "en": "different (in nature)",
+    "ett": "annorlunda",
+    "pl": "annorlunda",
+    "usage": "Indeclinable adjective: stays 'annorlunda' for en-words, ett-words, and plural nouns.",
+    "ex": "Kulturen här är lite annorlunda.",
+    "exEn": "The culture here is a bit different."
+  },
+  {
+    "word": "ny",
+    "en": "new",
+    "ett": "nytt",
+    "pl": "nya",
+    "usage": "Adjective agreement: 'ny' (en-word), 'nytt' (ett-word), 'nya' (plural & definite).",
+    "ex": "Jag köpte en ny telefon.",
+    "exEn": "I bought a new phone."
+  },
+  {
+    "word": "gammal",
+    "en": "old",
+    "ett": "gammalt",
+    "pl": "gamla",
+    "usage": "Adjective agreement: 'gammal' (en-word), 'gammalt' (ett-word), 'gamla' (plural & definite).",
+    "ex": "Byggnaden är över hundra år gammal.",
+    "exEn": "The building is over a hundred years old."
+  },
+  {
+    "word": "ung",
+    "en": "young",
+    "ett": "ungt",
+    "pl": "unga",
+    "usage": "Adjective agreement: 'ung' (en-word), 'ungt' (ett-word), 'unga' (plural & definite).",
+    "ex": "Läraren är ung och engagerad.",
+    "exEn": "The teacher is young and engaged."
+  },
+  {
+    "word": "modern",
+    "en": "modern",
+    "ett": "modernt",
+    "pl": "moderna",
+    "usage": "Adjective agreement: 'modern' (en-word), 'modernt' (ett-word), 'moderna' (plural & definite).",
+    "ex": "Lägenheten är ljus och modern.",
+    "exEn": "The apartment is bright and modern."
+  },
+  {
+    "word": "klassisk",
+    "en": "classic, classical",
+    "ett": "klassiskt",
+    "pl": "klassiska",
+    "usage": "Adjective agreement: 'klassisk' (en-word), 'klassiskt' (ett-word), 'klassiska' (plural & definite).",
+    "ex": "Jag gillar klassisk musik.",
+    "exEn": "I like classical music."
+  },
+  {
+    "word": "klar",
+    "en": "clear, ready, finished",
+    "ett": "klart",
+    "pl": "klara",
+    "usage": "Adjective agreement: 'klar' (en-word), 'klart' (ett-word), 'klara' (plural & definite).",
+    "ex": "Himlen är helt klar idag.",
+    "exEn": "The sky is completely clear today."
+  },
+  {
+    "word": "molnig",
+    "en": "cloudy",
+    "ett": "molnigt",
+    "pl": "molniga",
+    "usage": "Adjective agreement: 'molnig' (en-word), 'molnigt' (ett-word), 'molniga' (plural & definite).",
+    "ex": "Det är molnigt på eftermiddagen.",
+    "exEn": "It is cloudy in the afternoon."
+  },
+  {
+    "word": "solig",
+    "en": "sunny",
+    "ett": "soligt",
+    "pl": "soliga",
+    "usage": "Adjective agreement: 'solig' (en-word), 'soligt' (ett-word), 'soliga' (plural & definite).",
+    "ex": "Vi fick en solig morgon.",
+    "exEn": "We got a sunny morning."
+  },
+  {
+    "word": "regnig",
+    "en": "rainy",
+    "ett": "regnigt",
+    "pl": "regniga",
+    "usage": "Adjective agreement: 'regnig' (en-word), 'regnigt' (ett-word), 'regniga' (plural & definite).",
+    "ex": "Hösten kan vara ganska regnig.",
+    "exEn": "Autumn can be quite rainy."
+  },
+  {
+    "word": "blåsig",
+    "en": "windy",
+    "ett": "blåsigt",
+    "pl": "blåsiga",
+    "usage": "Adjective agreement: 'blåsig' (en-word), 'blåsigt' (ett-word), 'blåsiga' (plural & definite).",
+    "ex": "Det är blåsigt vid havet.",
+    "exEn": "It is windy by the sea."
+  },
+  {
+    "word": "fuktig",
+    "en": "humid, damp",
+    "ett": "fuktigt",
+    "pl": "fuktiga",
+    "usage": "Adjective agreement: 'fuktig' (en-word), 'fuktigt' (ett-word), 'fuktiga' (plural & definite).",
+    "ex": "Luften är fuktig efter regnet.",
+    "exEn": "The air is humid after the rain."
+  },
+  {
+    "word": "torr",
+    "en": "dry",
+    "ett": "torrt",
+    "pl": "torra",
+    "usage": "Adjective agreement: 'torr' (en-word), 'torrt' (ett-word), 'torra' (plural & definite).",
+    "ex": "Luften är torr på vintern.",
+    "exEn": "The air is dry in winter."
+  },
+  {
+    "word": "blöt",
+    "en": "wet",
+    "ett": "blött",
+    "pl": "blöta",
+    "usage": "Adjective agreement: 'blöt' (en-word), 'blött' (ett-word), 'blöta' (plural & definite).",
+    "ex": "Jackan blev blöt i regnet.",
+    "exEn": "The jacket got wet in the rain."
+  },
+  {
+    "word": "hal",
+    "en": "slippery",
+    "ett": "halt",
+    "pl": "hala",
+    "usage": "Adjective agreement: 'hal' (en-word), 'halt' (ett-word), 'hala' (plural & definite).",
+    "ex": "Vägen är hal när det fryser.",
+    "exEn": "The road is slippery when it freezes."
+  },
+  {
+    "word": "kylig",
+    "en": "chilly",
+    "ett": "kyligt",
+    "pl": "kyliga",
+    "usage": "Adjective agreement: 'kylig' (en-word), 'kyligt' (ett-word), 'kyliga' (plural & definite).",
+    "ex": "Vinden känns lite kylig ikväll.",
+    "exEn": "The wind feels a bit chilly tonight."
+  },
+  {
+    "word": "röd",
+    "en": "red",
+    "ett": "rött",
+    "pl": "röda",
+    "usage": "Adjective agreement: 'röd' (en-word), 'rött' (ett-word), 'röda' (plural & definite).",
+    "ex": "Äpplet är rött och sött.",
+    "exEn": "The apple is red and sweet."
+  },
+  {
+    "word": "blå",
+    "en": "blue",
+    "ett": "blått",
+    "pl": "blåa",
+    "usage": "Adjective agreement: 'blå' (en-word), 'blått' (ett-word), 'blåa' (plural & definite).",
+    "ex": "Himlen är klarblå idag.",
+    "exEn": "The sky is clear blue today."
+  },
+  {
+    "word": "gul",
+    "en": "yellow",
+    "ett": "gult",
+    "pl": "gula",
+    "usage": "Adjective agreement: 'gul' (en-word), 'gult' (ett-word), 'gula' (plural & definite).",
+    "ex": "Solen och blomman är gula.",
+    "exEn": "The sun and the flower are yellow."
+  },
+  {
+    "word": "grön",
+    "en": "green",
+    "ett": "grönt",
+    "pl": "gröna",
+    "usage": "Adjective agreement: 'grön' (en-word), 'grönt' (ett-word), 'gröna' (plural & definite).",
+    "ex": "Skogen är grön på sommaren.",
+    "exEn": "The forest is green in summer."
+  },
+  {
+    "word": "vit",
+    "en": "white",
+    "ett": "vitt",
+    "pl": "vita",
+    "usage": "Adjective agreement: 'vit' (en-word), 'vitt' (ett-word), 'vita' (plural & definite).",
+    "ex": "Snön är vit överallt.",
+    "exEn": "The snow is white everywhere."
+  },
+  {
+    "word": "svart",
+    "en": "black",
+    "ett": "svart",
+    "pl": "svarta",
+    "usage": "Adjective agreement: 'svart' (en-word), 'svart' (ett-word), 'svarta' (plural & definite).",
+    "ex": "Jag dricker svart kaffe.",
+    "exEn": "I drink black coffee."
+  },
+  {
+    "word": "grå",
+    "en": "gray",
+    "ett": "grått",
+    "pl": "gråa",
+    "usage": "Adjective agreement: 'grå' (en-word), 'grått' (ett-word), 'gråa' (plural & definite).",
+    "ex": "Molnen är gråa idag.",
+    "exEn": "The clouds are gray today."
+  },
+  {
+    "word": "brun",
+    "en": "brown",
+    "ett": "brunt",
+    "pl": "bruna",
+    "usage": "Adjective agreement: 'brun' (en-word), 'brunt' (ett-word), 'bruna' (plural & definite).",
+    "ex": "Bordet är gjort av brunt trä.",
+    "exEn": "The table is made of brown wood."
+  },
+  {
+    "word": "rosa",
+    "en": "pink",
+    "ett": "rosa",
+    "pl": "rosa",
+    "usage": "Indeclinable adjective: stays 'rosa' for en-words, ett-words, and plural nouns.",
+    "ex": "Hon har en rosa halsduk.",
+    "exEn": "She has a pink scarf."
+  },
+  {
+    "word": "lila",
+    "en": "purple",
+    "ett": "lila",
+    "pl": "lila",
+    "usage": "Indeclinable adjective: stays 'lila' for en-words, ett-words, and plural nouns.",
+    "ex": "Blomman har en fin lila färg.",
+    "exEn": "The flower has a nice purple color."
+  },
+  {
+    "word": "rund",
+    "en": "round",
+    "ett": "runt",
+    "pl": "runda",
+    "usage": "Adjective agreement: 'rund' (en-word), 'runt' (ett-word), 'runda' (plural & definite).",
+    "ex": "Månen är helt rund ikväll.",
+    "exEn": "The moon is completely round tonight."
+  },
+  {
+    "word": "fyrkantig",
+    "en": "square, rectangular",
+    "ett": "fyrkantigt",
+    "pl": "fyrkantiga",
+    "usage": "Adjective agreement: 'fyrkantig' (en-word), 'fyrkantigt' (ett-word), 'fyrkantiga' (plural & definite).",
+    "ex": "Lådan är stor och fyrkantig.",
+    "exEn": "The box is big and square."
+  },
+  {
+    "word": "platt",
+    "en": "flat",
+    "ett": "platt",
+    "pl": "platta",
+    "usage": "Adjective agreement: 'platt' (en-word), 'platt' (ett-word), 'platta' (plural & definite).",
+    "ex": "Marken här är helt platt.",
+    "exEn": "The ground here is completely flat."
+  },
+  {
+    "word": "rak",
+    "en": "straight",
+    "ett": "rakt",
+    "pl": "raka",
+    "usage": "Adjective agreement: 'rak' (en-word), 'rakt' (ett-word), 'raka' (plural & definite).",
+    "ex": "Vägen genom skogen är rak.",
+    "exEn": "The road through the forest is straight."
+  },
+  {
+    "word": "rätt",
+    "en": "right, correct",
+    "ett": "rätt",
+    "pl": "rätta",
+    "usage": "Adjective agreement: 'rätt' (en-word), 'rätt' (ett-word), 'rätta' (plural & definite).",
+    "ex": "Du valde rätt svar!",
+    "exEn": "You chose the right answer!"
+  },
+  {
+    "word": "fel",
+    "en": "wrong, incorrect",
+    "ett": "fel",
+    "pl": "fel",
+    "usage": "Indeclinable adjective: stays 'fel' for en-words, ett-words, and plural nouns.",
+    "ex": "Jag tog fel buss imorse.",
+    "exEn": "I took the wrong bus this morning."
+  },
+  {
+    "word": "exakt",
+    "en": "exact, accurate",
+    "ett": "exakt",
+    "pl": "exakta",
+    "usage": "Adjective agreement: 'exakt' (en-word), 'exakt' (ett-word), 'exakta' (plural & definite).",
+    "ex": "Klockan är helt exakt.",
+    "exEn": "The clock is completely accurate."
+  },
+  {
+    "word": "sann",
+    "en": "true",
+    "ett": "sant",
+    "pl": "sanna",
+    "usage": "Adjective agreement: 'sann' (en-word), 'sant' (ett-word), 'sanna' (plural & definite).",
+    "ex": "Berättelsen är helt sann.",
+    "exEn": "The story is completely true."
+  },
+  {
+    "word": "falsk",
+    "en": "false, fake",
+    "ett": "falskt",
+    "pl": "falska",
+    "usage": "Adjective agreement: 'falsk' (en-word), 'falskt' (ett-word), 'falska' (plural & definite).",
+    "ex": "Det var en falsk nyhet.",
+    "exEn": "That was a fake news item."
+  },
+  {
+    "word": "hel",
+    "en": "whole, entire, intact",
+    "ett": "helt",
+    "pl": "hela",
+    "usage": "Adjective agreement: 'hel' (en-word), 'helt' (ett-word), 'hela' (plural & definite).",
+    "ex": "Vi pratade hela kvällen.",
+    "exEn": "We talked the whole evening."
+  },
+  {
+    "word": "halv",
+    "en": "half",
+    "ett": "halvt",
+    "pl": "halva",
+    "usage": "Adjective agreement: 'halv' (en-word), 'halvt' (ett-word), 'halva' (plural & definite).",
+    "ex": "Jag åt en halv pizza.",
+    "exEn": "I ate half a pizza."
+  },
+  {
+    "word": "full",
+    "en": "full",
+    "ett": "fullt",
+    "pl": "fulla",
+    "usage": "Adjective agreement: 'full' (en-word), 'fullt' (ett-word), 'fulla' (plural & definite).",
+    "ex": "Bussen var helt full imorse.",
+    "exEn": "The bus was completely full this morning."
+  },
+  {
+    "word": "tom",
+    "en": "empty",
+    "ett": "tomt",
+    "pl": "tomma",
+    "usage": "Adjective agreement: 'tom' (en-word), 'tomt' (ett-word), 'tomma' (plural & definite).",
+    "ex": "Kaffekoppen är redan tom.",
+    "exEn": "The coffee cup is already empty."
+  },
+  {
+    "word": "öppen",
+    "en": "open",
+    "ett": "öppet",
+    "pl": "öppna",
+    "usage": "Adjective agreement: 'öppen' (en-word), 'öppet' (ett-word), 'öppna' (plural & definite).",
+    "ex": "Butiken är öppen till nio.",
+    "exEn": "The store is open until nine."
+  },
+  {
+    "word": "stängd",
+    "en": "closed",
+    "ett": "stängt",
+    "pl": "stängda",
+    "usage": "Adjective agreement: 'stängd' (en-word), 'stängt' (ett-word), 'stängda' (plural & definite).",
+    "ex": "Museet är stängt på måndagar.",
+    "exEn": "The museum is closed on Mondays."
+  },
+  {
+    "word": "färdig",
+    "en": "ready, done, finished",
+    "ett": "färdigt",
+    "pl": "färdiga",
+    "usage": "Adjective agreement: 'färdig' (en-word), 'färdigt' (ett-word), 'färdiga' (plural & definite).",
+    "ex": "Maten är färdig om fem minuter.",
+    "exEn": "The food is ready in five minutes."
+  },
+  {
+    "word": "redo",
+    "en": "ready, prepared",
+    "ett": "redo",
+    "pl": "redo",
+    "usage": "Indeclinable adjective: stays 'redo' for en-words, ett-words, and plural nouns.",
+    "ex": "Jag är redo att börja.",
+    "exEn": "I am ready to start."
+  },
+  {
+    "word": "tidig",
+    "en": "early",
+    "ett": "tidigt",
+    "pl": "tidiga",
+    "usage": "Adjective agreement: 'tidig' (en-word), 'tidigt' (ett-word), 'tidiga' (plural & definite).",
+    "ex": "Jag tog ett tidigt tåg.",
+    "exEn": "I took an early train."
+  },
+  {
+    "word": "sen",
+    "en": "late",
+    "ett": "sent",
+    "pl": "sena",
+    "usage": "Adjective agreement: 'sen' (en-word), 'sent' (ett-word), 'sena' (plural & definite).",
+    "ex": "Vi hade en sen middag.",
+    "exEn": "We had a late dinner."
+  },
+  {
+    "word": "aktuell",
+    "en": "current, up-to-date",
+    "ett": "aktuellt",
+    "pl": "aktuella",
+    "usage": "Adjective agreement: 'aktuell' (en-word), 'aktuellt' (ett-word), 'aktuella' (plural & definite).",
+    "ex": "Informationen är helt aktuell.",
+    "exEn": "The information is completely current."
+  },
+  {
+    "word": "framtida",
+    "en": "future",
+    "ett": "framtida",
+    "pl": "framtida",
+    "usage": "Indeclinable adjective: stays 'framtida' for en-words, ett-words, and plural nouns.",
+    "ex": "Vi pratar om framtida planer.",
+    "exEn": "We are talking about future plans."
+  },
+  {
+    "word": "tidigare",
+    "en": "earlier, former",
+    "ett": "tidigare",
+    "pl": "tidigare",
+    "usage": "Indeclinable adjective: stays 'tidigare' for en-words, ett-words, and plural nouns.",
+    "ex": "Min tidigare lärare var toppen.",
+    "exEn": "My former teacher was great."
+  },
+  {
+    "word": "sista",
+    "en": "last, final",
+    "ett": "sista",
+    "pl": "sista",
+    "usage": "Indeclinable adjective: stays 'sista' for en-words, ett-words, and plural nouns.",
+    "ex": "Det här är sista tåget hem.",
+    "exEn": "This is the last train home."
+  },
+  {
+    "word": "nästa",
+    "en": "next",
+    "ett": "nästa",
+    "pl": "nästa",
+    "usage": "Indeclinable adjective: stays 'nästa' for en-words, ett-words, and plural nouns.",
+    "ex": "Vi ses nästa vecka!",
+    "exEn": "See you next week!"
+  },
+  {
+    "word": "egen",
+    "en": "own",
+    "ett": "eget",
+    "pl": "egna",
+    "usage": "Adjective agreement: 'egen' (en-word), 'eget' (ett-word), 'egna' (plural & definite).",
+    "ex": "Jag har ett eget rum.",
+    "exEn": "I have my own room."
+  },
+  {
+    "word": "gemensam",
+    "en": "shared, common, mutual",
+    "ett": "gemensamt",
+    "pl": "gemensamma",
+    "usage": "Adjective agreement: 'gemensam' (en-word), 'gemensamt' (ett-word), 'gemensamma' (plural & definite).",
+    "ex": "Vi har ett gemensamt intresse.",
+    "exEn": "We have a shared interest."
+  },
+  {
+    "word": "privat",
+    "en": "private",
+    "ett": "privat",
+    "pl": "privata",
+    "usage": "Adjective agreement: 'privat' (en-word), 'privat' (ett-word), 'privata' (plural & definite).",
+    "ex": "Det är en privat fråga.",
+    "exEn": "That is a private question."
+  },
+  {
+    "word": "offentlig",
+    "en": "public",
+    "ett": "offentligt",
+    "pl": "offentliga",
+    "usage": "Adjective agreement: 'offentlig' (en-word), 'offentligt' (ett-word), 'offentliga' (plural & definite).",
+    "ex": "Biblioteket är en offentlig plats.",
+    "exEn": "The library is a public place."
+  },
+  {
+    "word": "gratis",
+    "en": "free (of charge)",
+    "ett": "gratis",
+    "pl": "gratis",
+    "usage": "Indeclinable adjective: stays 'gratis' for en-words, ett-words, and plural nouns.",
+    "ex": "Appen är helt gratis.",
+    "exEn": "The app is completely free."
+  },
+  {
+    "word": "värdefull",
+    "en": "valuable, precious",
+    "ett": "värdefullt",
+    "pl": "värdefulla",
+    "usage": "Adjective agreement: 'värdefull' (en-word), 'värdefullt' (ett-word), 'värdefulla' (plural & definite).",
+    "ex": "Tid med familjen är värdefull.",
+    "exEn": "Time with family is precious."
+  },
+  {
+    "word": "nyttig",
+    "en": "healthy, useful",
+    "ett": "nyttigt",
+    "pl": "nyttiga",
+    "usage": "Adjective agreement: 'nyttig' (en-word), 'nyttigt' (ett-word), 'nyttiga' (plural & definite).",
+    "ex": "Grönsaker är väldigt nyttiga.",
+    "exEn": "Vegetables are very healthy."
+  },
+  {
+    "word": "användbar",
+    "en": "useful",
+    "ett": "användbart",
+    "pl": "användbara",
+    "usage": "Adjective agreement: 'användbar' (en-word), 'användbart' (ett-word), 'användbara' (plural & definite).",
+    "ex": "Ordboken är mycket användbar.",
+    "exEn": "The dictionary is very useful."
+  },
+  {
+    "word": "stabil",
+    "en": "stable, sturdy",
+    "ett": "stabilt",
+    "pl": "stabila",
+    "usage": "Adjective agreement: 'stabil' (en-word), 'stabilt' (ett-word), 'stabila' (plural & definite).",
+    "ex": "Bordet är tungt och stabilt.",
+    "exEn": "The table is heavy and sturdy."
+  },
+  {
+    "word": "trasig",
+    "en": "broken, out of order",
+    "ett": "trasigt",
+    "pl": "trasiga",
+    "usage": "Adjective agreement: 'trasig' (en-word), 'trasigt' (ett-word), 'trasiga' (plural & definite).",
+    "ex": "Min gamla laddare är trasig.",
+    "exEn": "My old charger is broken."
+  },
+  {
+    "word": "helig",
+    "en": "sacred, holy",
+    "ett": "heligt",
+    "pl": "heliga",
+    "usage": "Adjective agreement: 'helig' (en-word), 'heligt' (ett-word), 'heliga' (plural & definite).",
+    "ex": "Söndagsmorgonen är nästan helig.",
+    "exEn": "Sunday morning is almost sacred."
+  },
+  {
+    "word": "prydlig",
+    "en": "neat, tidy",
+    "ett": "prydligt",
+    "pl": "prydliga",
+    "usage": "Adjective agreement: 'prydlig' (en-word), 'prydligt' (ett-word), 'prydliga' (plural & definite).",
+    "ex": "Skrivbordet ser väldigt prydligt ut.",
+    "exEn": "The desk looks very tidy."
+  },
+  {
+    "word": "stökig",
+    "en": "messy, chaotic",
+    "ett": "stökigt",
+    "pl": "stökiga",
+    "usage": "Adjective agreement: 'stökig' (en-word), 'stökigt' (ett-word), 'stökiga' (plural & definite).",
+    "ex": "Rummet blev lite stökigt igår.",
+    "exEn": "The room got a bit messy yesterday."
+  },
+  {
+    "word": "stilig",
+    "en": "handsome, elegant",
+    "ett": "stiligt",
+    "pl": "stiliga",
+    "usage": "Adjective agreement: 'stilig' (en-word), 'stiligt' (ett-word), 'stiliga' (plural & definite).",
+    "ex": "Han ser stilig ut i kostym.",
+    "exEn": "He looks handsome in a suit."
+  },
+  {
+    "word": "elegant",
+    "en": "elegant",
+    "ett": "elegant",
+    "pl": "eleganta",
+    "usage": "Adjective agreement: 'elegant' (en-word), 'elegant' (ett-word), 'eleganta' (plural & definite).",
+    "ex": "Restaurangen har en elegant stil.",
+    "exEn": "The restaurant has an elegant style."
+  },
+  {
+    "word": "bekymrad",
+    "en": "concerned, troubled",
+    "ett": "bekymrat",
+    "pl": "bekymrade",
+    "usage": "Adjective agreement: 'bekymrad' (en-word), 'bekymrat' (ett-word), 'bekymrade' (plural & definite).",
+    "ex": "Han såg lite bekymrad ut.",
+    "exEn": "He looked a bit concerned."
+  },
+  {
+    "word": "nöjd",
+    "en": "satisfied, pleased",
+    "ett": "nöjt",
+    "pl": "nöjda",
+    "usage": "Adjective agreement: 'nöjd' (en-word), 'nöjt' (ett-word), 'nöjda' (plural & definite).",
+    "ex": "Jag är jättenöjd med resultatet.",
+    "exEn": "I am very satisfied with the result."
+  },
+  {
+    "word": "missnöjd",
+    "en": "dissatisfied",
+    "ett": "missnöjt",
+    "pl": "missnöjda",
+    "usage": "Adjective agreement: 'missnöjd' (en-word), 'missnöjt' (ett-word), 'missnöjda' (plural & definite).",
+    "ex": "Ingen var missnöjd med maten.",
+    "exEn": "No one was dissatisfied with the food."
+  },
+  {
+    "word": "riktig",
+    "en": "real, genuine, proper",
+    "ett": "riktigt",
+    "pl": "riktiga",
+    "usage": "Adjective agreement: 'riktig' (en-word), 'riktigt' (ett-word), 'riktiga' (plural & definite).",
+    "ex": "Det här är riktigt bra kaffe.",
+    "exEn": "This is genuinely good coffee."
+  },
+  {
+    "word": "äkta",
+    "en": "genuine, authentic",
+    "ett": "äkta",
+    "pl": "äkta",
+    "usage": "Indeclinable adjective: stays 'äkta' for en-words, ett-words, and plural nouns.",
+    "ex": "Det är äkta kärlek.",
+    "exEn": "That is genuine love."
+  },
+  {
+    "word": "lagom",
+    "en": "just right, not too much or little",
+    "ett": "lagom",
+    "pl": "lagom",
+    "usage": "Indeclinable adjective: stays 'lagom' for en-words, ett-words, and plural nouns.",
+    "ex": "Vattnet är lagom varmt.",
+    "exEn": "The water is just the right temperature."
+  },
+  {
+    "word": "bråttom",
+    "en": "in a hurry, urgent",
+    "ett": "bråttom",
+    "pl": "bråttom",
+    "usage": "Indeclinable adjective: stays 'bråttom' for en-words, ett-words, and plural nouns.",
+    "ex": "Vi har lite bråttom till tåget.",
+    "exEn": "We are in a bit of a hurry for the train."
+  },
+  {
+    "word": "vaken",
+    "en": "awake",
+    "ett": "vaket",
+    "pl": "vakna",
+    "usage": "Adjective agreement: 'vaken' (en-word), 'vaket' (ett-word), 'vakna' (plural & definite).",
+    "ex": "Jag är fortfarande vaken vid midnatt.",
+    "exEn": "I am still awake at midnight."
+  }
+]
