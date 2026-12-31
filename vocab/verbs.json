@@ -1,0 +1,2532 @@
+[
+  {
+    "ko": "하다",
+    "rom": "hada",
+    "en": "to do",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 해요.",
+    "ex": "저는 일을 해요.",
+    "exEn": "I do work.",
+    "irr": "hada"
+  },
+  {
+    "ko": "가다",
+    "rom": "gada",
+    "en": "to go",
+    "usage": "Movement verb: pairs with destination particle 에. Open vowel on '가' merges with 아/어 → 가요.",
+    "ex": "저는 학교에 가요.",
+    "exEn": "I go to school."
+  },
+  {
+    "ko": "오다",
+    "rom": "oda",
+    "en": "to come",
+    "usage": "Movement verb: pairs with destination particle 에. Vowel ㅗ + 아 contracts to ㅘ → 와요.",
+    "ex": "저는 집에 와요.",
+    "exEn": "I come to home."
+  },
+  {
+    "ko": "먹다",
+    "rom": "meokda",
+    "en": "to eat",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 먹어요.",
+    "ex": "저는 밥을 먹어요.",
+    "exEn": "I eat a meal."
+  },
+  {
+    "ko": "마시다",
+    "rom": "masida",
+    "en": "to drink",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 마셔요.",
+    "ex": "저는 물을 마셔요.",
+    "exEn": "I drink water."
+  },
+  {
+    "ko": "보다",
+    "rom": "boda",
+    "en": "to see, to watch",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅗ + 아 contracts to ㅘ → 봐요.",
+    "ex": "저는 영화를 봐요.",
+    "exEn": "I see a movie."
+  },
+  {
+    "ko": "듣다",
+    "rom": "deutda",
+    "en": "to listen, to hear",
+    "usage": "Action verb: typically takes an object with 을/를. ㄷ-irregular: ㄷ changes to ㄹ before vowel + 어요 → 들어요.",
+    "ex": "저는 음악을 들어요.",
+    "exEn": "I listen music.",
+    "irr": "d"
+  },
+  {
+    "ko": "말하다",
+    "rom": "malhada",
+    "en": "to speak, to say",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 말해요.",
+    "ex": "저는 오늘 말해요.",
+    "exEn": "Today I speak.",
+    "irr": "hada"
+  },
+  {
+    "ko": "읽다",
+    "rom": "ikda",
+    "en": "to read",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 읽어요.",
+    "ex": "저는 책을 읽어요.",
+    "exEn": "I read a book."
+  },
+  {
+    "ko": "쓰다",
+    "rom": "sseuda",
+    "en": "to write, to use, to wear (hat)",
+    "usage": "Action verb: typically takes an object with 을/를. ㅡ-drop rule: drop ㅡ and attach 어 based on preceding vowel → 써요.",
+    "ex": "저는 편지를 써요.",
+    "exEn": "I write a letter.",
+    "irr": "eu"
+  },
+  {
+    "ko": "자다",
+    "rom": "jada",
+    "en": "to sleep",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '자' merges with 아/어 → 자요.",
+    "ex": "저는 오늘 자요.",
+    "exEn": "Today I sleep."
+  },
+  {
+    "ko": "일어나다",
+    "rom": "ireonada",
+    "en": "to wake up, to get up",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '나' merges with 아/어 → 일어나요.",
+    "ex": "저는 오늘 일어나요.",
+    "exEn": "Today I wake up."
+  },
+  {
+    "ko": "앉다",
+    "rom": "anda",
+    "en": "to sit",
+    "usage": "Action verb: pairs with location particle 에/에서. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 앉아요.",
+    "ex": "저는 의자에 앉아요.",
+    "exEn": "I sit in/on the chair."
+  },
+  {
+    "ko": "서다",
+    "rom": "seoda",
+    "en": "to stand",
+    "usage": "Action verb: pairs with location particle 에/에서. Open vowel on '서' merges with 아/어 → 서요.",
+    "ex": "저는 앞에 서요.",
+    "exEn": "I stand in/on the front."
+  },
+  {
+    "ko": "걷다",
+    "rom": "geotda",
+    "en": "to walk",
+    "usage": "Action verb: typically takes an object with 을/를. ㄷ-irregular: ㄷ changes to ㄹ before vowel + 어요 → 걸어요.",
+    "ex": "저는 길을 걸어요.",
+    "exEn": "I walk the street.",
+    "irr": "d"
+  },
+  {
+    "ko": "뛰다",
+    "rom": "ttwida",
+    "en": "to run, to jump",
+    "usage": "Verb: conjugate the stem before attaching endings. Attach 어요 to '뛰' → 뛰어요.",
+    "ex": "저는 오늘 뛰어요.",
+    "exEn": "Today I run."
+  },
+  {
+    "ko": "사다",
+    "rom": "sada",
+    "en": "to buy",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '사' merges with 아/어 → 사요.",
+    "ex": "저는 커피를 사요.",
+    "exEn": "I buy coffee."
+  },
+  {
+    "ko": "팔다",
+    "rom": "palda",
+    "en": "to sell",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 팔아요.",
+    "ex": "저는 과일을 팔아요.",
+    "exEn": "I sell fruit."
+  },
+  {
+    "ko": "주다",
+    "rom": "juda",
+    "en": "to give",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 줘요.",
+    "ex": "저는 선물을 줘요.",
+    "exEn": "I give a gift."
+  },
+  {
+    "ko": "받다",
+    "rom": "batda",
+    "en": "to receive, to get",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 받아요.",
+    "ex": "저는 편지를 받아요.",
+    "exEn": "I receive a letter."
+  },
+  {
+    "ko": "만나다",
+    "rom": "mannada",
+    "en": "to meet",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '나' merges with 아/어 → 만나요.",
+    "ex": "저는 친구를 만나요.",
+    "exEn": "I meet a friend."
+  },
+  {
+    "ko": "알다",
+    "rom": "alda",
+    "en": "to know",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 알아요.",
+    "ex": "저는 사실을 알아요.",
+    "exEn": "I know the fact."
+  },
+  {
+    "ko": "모르다",
+    "rom": "moreuda",
+    "en": "to not know",
+    "usage": "Action verb: typically takes an object with 을/를. 르-irregular: drop ㅡ, add ㄹ to '모', attach 라요 → 몰라요.",
+    "ex": "저는 답을 몰라요.",
+    "exEn": "I not know the answer.",
+    "irr": "reu"
+  },
+  {
+    "ko": "생각하다",
+    "rom": "saenggakhada",
+    "en": "to think",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 생각해요.",
+    "ex": "저는 오늘 생각해요.",
+    "exEn": "Today I think.",
+    "irr": "hada"
+  },
+  {
+    "ko": "사랑하다",
+    "rom": "saranghada",
+    "en": "to love",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 사랑해요.",
+    "ex": "저는 가족을 사랑해요.",
+    "exEn": "I love family.",
+    "irr": "hada"
+  },
+  {
+    "ko": "좋아하다",
+    "rom": "jotahada",
+    "en": "to like",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 좋아해요.",
+    "ex": "저는 음악을 좋아해요.",
+    "exEn": "I like music.",
+    "irr": "hada"
+  },
+  {
+    "ko": "싫어하다",
+    "rom": "sileohada",
+    "en": "to dislike, to hate",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 싫어해요.",
+    "ex": "저는 거짓말을 싫어해요.",
+    "exEn": "I dislike lies.",
+    "irr": "hada"
+  },
+  {
+    "ko": "공부하다",
+    "rom": "gongbuhada",
+    "en": "to study",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 공부해요.",
+    "ex": "저는 한국어를 공부해요.",
+    "exEn": "I study Korean.",
+    "irr": "hada"
+  },
+  {
+    "ko": "일하다",
+    "rom": "ilhada",
+    "en": "to work",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 일해요.",
+    "ex": "저는 오늘 일해요.",
+    "exEn": "Today I work.",
+    "irr": "hada"
+  },
+  {
+    "ko": "쉬다",
+    "rom": "swida",
+    "en": "to rest",
+    "usage": "Verb: conjugate the stem before attaching endings. Attach 어요 to '쉬' → 쉬어요.",
+    "ex": "저는 오늘 쉬어요.",
+    "exEn": "Today I rest."
+  },
+  {
+    "ko": "놀다",
+    "rom": "nolda",
+    "en": "to play, to hang out",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 놀아요.",
+    "ex": "저는 오늘 놀아요.",
+    "exEn": "Today I play."
+  },
+  {
+    "ko": "만들다",
+    "rom": "mandeulda",
+    "en": "to make, to create",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 만들어요.",
+    "ex": "저는 음식을 만들어요.",
+    "exEn": "I make food."
+  },
+  {
+    "ko": "요리하다",
+    "rom": "yorihada",
+    "en": "to cook",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 요리해요.",
+    "ex": "저는 저녁을 요리해요.",
+    "exEn": "I cook dinner.",
+    "irr": "hada"
+  },
+  {
+    "ko": "배우다",
+    "rom": "baeuda",
+    "en": "to learn",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 배워요.",
+    "ex": "저는 한국어를 배워요.",
+    "exEn": "I learn Korean."
+  },
+  {
+    "ko": "가르치다",
+    "rom": "gareuchida",
+    "en": "to teach",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 가르쳐요.",
+    "ex": "저는 학생을 가르쳐요.",
+    "exEn": "I teach students."
+  },
+  {
+    "ko": "살다",
+    "rom": "salda",
+    "en": "to live",
+    "usage": "Action verb: pairs with location particle 에/에서. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 살아요.",
+    "ex": "저는 서울에 살아요.",
+    "exEn": "I live in/on Seoul."
+  },
+  {
+    "ko": "있다",
+    "rom": "itda",
+    "en": "to exist, to have",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is dark (other): attach 어요 → 있어요.",
+    "ex": "저는 오늘 있어요.",
+    "exEn": "Today I exist."
+  },
+  {
+    "ko": "없다",
+    "rom": "eopda",
+    "en": "to not exist, to not have",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is dark (other): attach 어요 → 없어요.",
+    "ex": "저는 오늘 없어요.",
+    "exEn": "Today I not exist."
+  },
+  {
+    "ko": "되다",
+    "rom": "doeda",
+    "en": "to become",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅚ + 어 contracts to ㅙ → 돼요.",
+    "ex": "저는 오늘 돼요.",
+    "exEn": "Today I become."
+  },
+  {
+    "ko": "찾다",
+    "rom": "chatda",
+    "en": "to look for, to find",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 찾아요.",
+    "ex": "저는 열쇠를 찾아요.",
+    "exEn": "I look for the key."
+  },
+  {
+    "ko": "열다",
+    "rom": "yeolda",
+    "en": "to open",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 열어요.",
+    "ex": "저는 창문을 열어요.",
+    "exEn": "I open the window."
+  },
+  {
+    "ko": "닫다",
+    "rom": "datda",
+    "en": "to close",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 닫아요.",
+    "ex": "저는 문을 닫아요.",
+    "exEn": "I close the door."
+  },
+  {
+    "ko": "켜다",
+    "rom": "kyeoda",
+    "en": "to turn on",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '켜' merges with 아/어 → 켜요.",
+    "ex": "저는 불을 켜요.",
+    "exEn": "I turn on the light."
+  },
+  {
+    "ko": "끄다",
+    "rom": "kkeuda",
+    "en": "to turn off",
+    "usage": "Action verb: typically takes an object with 을/를. ㅡ-drop rule: drop ㅡ and attach 어 based on preceding vowel → 꺼요.",
+    "ex": "저는 불을 꺼요.",
+    "exEn": "I turn off the light.",
+    "irr": "eu"
+  },
+  {
+    "ko": "입다",
+    "rom": "ipda",
+    "en": "to wear (clothes)",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 입어요.",
+    "ex": "저는 코트를 입어요.",
+    "exEn": "I wear (clothes) a coat."
+  },
+  {
+    "ko": "벗다",
+    "rom": "beotda",
+    "en": "to take off (clothes/shoes)",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 벗어요.",
+    "ex": "저는 신발을 벗어요.",
+    "exEn": "I take off (clothes/shoes) shoes."
+  },
+  {
+    "ko": "신다",
+    "rom": "sinda",
+    "en": "to wear (shoes/socks)",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 신어요.",
+    "ex": "저는 운동화를 신어요.",
+    "exEn": "I wear (shoes/socks) sneakers."
+  },
+  {
+    "ko": "씻다",
+    "rom": "ssitda",
+    "en": "to wash",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 씻어요.",
+    "ex": "저는 손을 씻어요.",
+    "exEn": "I wash hands."
+  },
+  {
+    "ko": "타다",
+    "rom": "tada",
+    "en": "to ride, to take (transport)",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '타' merges with 아/어 → 타요.",
+    "ex": "저는 지하철을 타요.",
+    "exEn": "I ride the subway."
+  },
+  {
+    "ko": "내리다",
+    "rom": "naerida",
+    "en": "to get off, to fall (rain/snow)",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 내려요.",
+    "ex": "저는 오늘 내려요.",
+    "exEn": "Today I get off."
+  },
+  {
+    "ko": "기다리다",
+    "rom": "gidarida",
+    "en": "to wait",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 기다려요.",
+    "ex": "저는 친구를 기다려요.",
+    "exEn": "I wait a friend."
+  },
+  {
+    "ko": "보내다",
+    "rom": "bonaeda",
+    "en": "to send, to spend (time)",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '내' merges with 아/어 → 보내요.",
+    "ex": "저는 문자를 보내요.",
+    "exEn": "I send a text message."
+  },
+  {
+    "ko": "부르다",
+    "rom": "bureuda",
+    "en": "to call, to sing",
+    "usage": "Action verb: typically takes an object with 을/를. 르-irregular: drop ㅡ, add ㄹ to '부', attach 러요 → 불러요.",
+    "ex": "저는 노래를 불러요.",
+    "exEn": "I call a song.",
+    "irr": "reu"
+  },
+  {
+    "ko": "묻다",
+    "rom": "mutda",
+    "en": "to ask",
+    "usage": "Action verb: typically takes an object with 을/를. ㄷ-irregular: ㄷ changes to ㄹ before vowel + 어요 → 물어요.",
+    "ex": "저는 길을 물어요.",
+    "exEn": "I ask directions.",
+    "irr": "d"
+  },
+  {
+    "ko": "대답하다",
+    "rom": "daedaphada",
+    "en": "to answer, to reply",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 대답해요.",
+    "ex": "저는 오늘 대답해요.",
+    "exEn": "Today I answer.",
+    "irr": "hada"
+  },
+  {
+    "ko": "도와주다",
+    "rom": "dowajuda",
+    "en": "to help",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 도와줘요.",
+    "ex": "저는 친구를 도와줘요.",
+    "exEn": "I help a friend."
+  },
+  {
+    "ko": "돕다",
+    "rom": "dopda",
+    "en": "to help, to assist",
+    "usage": "Action verb: typically takes an object with 을/를. ㅂ-irregular (와요): drop ㅂ from '돕', add 와요 → 도와요.",
+    "ex": "저는 사람을 도와요.",
+    "exEn": "I help people.",
+    "irr": "b_o"
+  },
+  {
+    "ko": "웃다",
+    "rom": "utda",
+    "en": "to laugh, to smile",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is dark (other): attach 어요 → 웃어요.",
+    "ex": "저는 오늘 웃어요.",
+    "exEn": "Today I laugh."
+  },
+  {
+    "ko": "울다",
+    "rom": "ulda",
+    "en": "to cry",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is dark (other): attach 어요 → 울어요.",
+    "ex": "저는 오늘 울어요.",
+    "exEn": "Today I cry."
+  },
+  {
+    "ko": "시작하다",
+    "rom": "sijakhada",
+    "en": "to start, to begin",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 시작해요.",
+    "ex": "저는 공부를 시작해요.",
+    "exEn": "I start studying.",
+    "irr": "hada"
+  },
+  {
+    "ko": "끝나다",
+    "rom": "kkeutnada",
+    "en": "to end, to finish (intransitive)",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '나' merges with 아/어 → 끝나요.",
+    "ex": "저는 오늘 끝나요.",
+    "exEn": "Today I end."
+  },
+  {
+    "ko": "끝내다",
+    "rom": "kkeutnaeda",
+    "en": "to finish, to complete",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '내' merges with 아/어 → 끝내요.",
+    "ex": "저는 숙제를 끝내요.",
+    "exEn": "I finish homework."
+  },
+  {
+    "ko": "들어가다",
+    "rom": "deureogada",
+    "en": "to enter, to go in",
+    "usage": "Movement verb: pairs with destination particle 에. Open vowel on '가' merges with 아/어 → 들어가요.",
+    "ex": "저는 방에 들어가요.",
+    "exEn": "I enter to the room."
+  },
+  {
+    "ko": "들어오다",
+    "rom": "deureooda",
+    "en": "to come in",
+    "usage": "Movement verb: pairs with destination particle 에. Vowel ㅗ + 아 contracts to ㅘ → 들어와요.",
+    "ex": "저는 집에 들어와요.",
+    "exEn": "I come in to the house."
+  },
+  {
+    "ko": "나가다",
+    "rom": "nagada",
+    "en": "to go out",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '가' merges with 아/어 → 나가요.",
+    "ex": "저는 오늘 나가요.",
+    "exEn": "Today I go out."
+  },
+  {
+    "ko": "나오다",
+    "rom": "naoda",
+    "en": "to come out",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅗ + 아 contracts to ㅘ → 나와요.",
+    "ex": "저는 오늘 나와요.",
+    "exEn": "Today I come out."
+  },
+  {
+    "ko": "올라가다",
+    "rom": "olragada",
+    "en": "to go up",
+    "usage": "Movement verb: pairs with destination particle 에. Open vowel on '가' merges with 아/어 → 올라가요.",
+    "ex": "저는 산에 올라가요.",
+    "exEn": "I go up to the mountain."
+  },
+  {
+    "ko": "올라오다",
+    "rom": "olraoda",
+    "en": "to come up",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅗ + 아 contracts to ㅘ → 올라와요.",
+    "ex": "저는 오늘 올라와요.",
+    "exEn": "Today I come up."
+  },
+  {
+    "ko": "내려가다",
+    "rom": "naeryeogada",
+    "en": "to go down",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '가' merges with 아/어 → 내려가요.",
+    "ex": "저는 오늘 내려가요.",
+    "exEn": "Today I go down."
+  },
+  {
+    "ko": "내려오다",
+    "rom": "naeryeooda",
+    "en": "to come down",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅗ + 아 contracts to ㅘ → 내려와요.",
+    "ex": "저는 오늘 내려와요.",
+    "exEn": "Today I come down."
+  },
+  {
+    "ko": "돌아가다",
+    "rom": "doragada",
+    "en": "to return, to go back",
+    "usage": "Movement verb: pairs with destination particle 에. Open vowel on '가' merges with 아/어 → 돌아가요.",
+    "ex": "저는 집에 돌아가요.",
+    "exEn": "I return to home."
+  },
+  {
+    "ko": "돌아오다",
+    "rom": "doraoda",
+    "en": "to come back",
+    "usage": "Movement verb: pairs with destination particle 에. Vowel ㅗ + 아 contracts to ㅘ → 돌아와요.",
+    "ex": "저는 집에 돌아와요.",
+    "exEn": "I come back to home."
+  },
+  {
+    "ko": "지나가다",
+    "rom": "jinagada",
+    "en": "to pass by",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '가' merges with 아/어 → 지나가요.",
+    "ex": "저는 오늘 지나가요.",
+    "exEn": "Today I pass by."
+  },
+  {
+    "ko": "건너다",
+    "rom": "geonneoda",
+    "en": "to cross (a street)",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '너' merges with 아/어 → 건너요.",
+    "ex": "저는 길을 건너요.",
+    "exEn": "I cross (a street) the street."
+  },
+  {
+    "ko": "도착하다",
+    "rom": "dochakhada",
+    "en": "to arrive",
+    "usage": "Movement verb: pairs with destination particle 에. 하다 rule: 하 becomes 해 + 요 → 도착해요.",
+    "ex": "저는 공항에 도착해요.",
+    "exEn": "I arrive to the airport.",
+    "irr": "hada"
+  },
+  {
+    "ko": "출발하다",
+    "rom": "chulbalhada",
+    "en": "to depart, to leave",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 출발해요.",
+    "ex": "저는 오늘 출발해요.",
+    "exEn": "Today I depart.",
+    "irr": "hada"
+  },
+  {
+    "ko": "떠나다",
+    "rom": "tteonada",
+    "en": "to leave, to depart",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '나' merges with 아/어 → 떠나요.",
+    "ex": "저는 오늘 떠나요.",
+    "exEn": "Today I leave."
+  },
+  {
+    "ko": "다니다",
+    "rom": "danida",
+    "en": "to attend, to go regularly",
+    "usage": "Movement verb: pairs with destination particle 에. Vowel ㅣ + 어 contracts to ㅕ → 다녀요.",
+    "ex": "저는 학교에 다녀요.",
+    "exEn": "I attend to school."
+  },
+  {
+    "ko": "머무르다",
+    "rom": "meomureuda",
+    "en": "to stay",
+    "usage": "Action verb: pairs with location particle 에/에서. 르-irregular: drop ㅡ, add ㄹ to '무', attach 러요 → 머물러요.",
+    "ex": "저는 호텔에 머물러요.",
+    "exEn": "I stay in/on the hotel.",
+    "irr": "reu"
+  },
+  {
+    "ko": "이사하다",
+    "rom": "isahada",
+    "en": "to move (house)",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 이사해요.",
+    "ex": "저는 오늘 이사해요.",
+    "exEn": "Today I move (house).",
+    "irr": "hada"
+  },
+  {
+    "ko": "들르다",
+    "rom": "deulreuda",
+    "en": "to stop by",
+    "usage": "Movement verb: pairs with destination particle 에. ㅡ-drop rule: drop ㅡ and attach 어 based on preceding vowel → 들러요.",
+    "ex": "저는 카페에 들러요.",
+    "exEn": "I stop by to the cafe.",
+    "irr": "eu"
+  },
+  {
+    "ko": "따라가다",
+    "rom": "ttaragada",
+    "en": "to follow",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '가' merges with 아/어 → 따라가요.",
+    "ex": "저는 친구를 따라가요.",
+    "exEn": "I follow a friend."
+  },
+  {
+    "ko": "놓다",
+    "rom": "notda",
+    "en": "to put down, to place",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 놓아요.",
+    "ex": "저는 가방을 놓아요.",
+    "exEn": "I put down the bag."
+  },
+  {
+    "ko": "넣다",
+    "rom": "neotda",
+    "en": "to put in, to insert",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 넣어요.",
+    "ex": "저는 책을 넣어요.",
+    "exEn": "I put in the book."
+  },
+  {
+    "ko": "빼다",
+    "rom": "ppaeda",
+    "en": "to take out, to subtract",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '빼' merges with 아/어 → 빼요.",
+    "ex": "저는 열쇠를 빼요.",
+    "exEn": "I take out the key."
+  },
+  {
+    "ko": "꺼내다",
+    "rom": "kkeonaeda",
+    "en": "to take out (from inside)",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '내' merges with 아/어 → 꺼내요.",
+    "ex": "저는 지갑을 꺼내요.",
+    "exEn": "I take out (from inside) the wallet."
+  },
+  {
+    "ko": "들다",
+    "rom": "deulda",
+    "en": "to hold, to lift, to cost",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 들어요.",
+    "ex": "저는 가방을 들어요.",
+    "exEn": "I hold the bag."
+  },
+  {
+    "ko": "가지다",
+    "rom": "gajida",
+    "en": "to have, to possess",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 가져요.",
+    "ex": "저는 시간을 가져요.",
+    "exEn": "I have time."
+  },
+  {
+    "ko": "가져가다",
+    "rom": "gajyeogada",
+    "en": "to take (something) with you",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '가' merges with 아/어 → 가져가요.",
+    "ex": "저는 우산을 가져가요.",
+    "exEn": "I take (something) with you an umbrella."
+  },
+  {
+    "ko": "가져오다",
+    "rom": "gajyeooda",
+    "en": "to bring (something)",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅗ + 아 contracts to ㅘ → 가져와요.",
+    "ex": "저는 물을 가져와요.",
+    "exEn": "I bring (something) water."
+  },
+  {
+    "ko": "잡다",
+    "rom": "japda",
+    "en": "to catch, to hold, to grab",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 잡아요.",
+    "ex": "저는 손을 잡아요.",
+    "exEn": "I catch hands."
+  },
+  {
+    "ko": "던지다",
+    "rom": "deonjida",
+    "en": "to throw",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 던져요.",
+    "ex": "저는 공을 던져요.",
+    "exEn": "I throw the ball."
+  },
+  {
+    "ko": "밀다",
+    "rom": "milda",
+    "en": "to push",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 밀어요.",
+    "ex": "저는 문을 밀어요.",
+    "exEn": "I push the door."
+  },
+  {
+    "ko": "당기다",
+    "rom": "danggida",
+    "en": "to pull",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 당겨요.",
+    "ex": "저는 문을 당겨요.",
+    "exEn": "I pull the door."
+  },
+  {
+    "ko": "누르다",
+    "rom": "nureuda",
+    "en": "to press, to push (button)",
+    "usage": "Action verb: typically takes an object with 을/를. 르-irregular: drop ㅡ, add ㄹ to '누', attach 러요 → 눌러요.",
+    "ex": "저는 버튼을 눌러요.",
+    "exEn": "I press the button.",
+    "irr": "reu"
+  },
+  {
+    "ko": "만지다",
+    "rom": "manjida",
+    "en": "to touch",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 만져요.",
+    "ex": "저는 강아지를 만져요.",
+    "exEn": "I touch the puppy."
+  },
+  {
+    "ko": "고르다",
+    "rom": "goreuda",
+    "en": "to choose, to pick",
+    "usage": "Action verb: typically takes an object with 을/를. 르-irregular: drop ㅡ, add ㄹ to '고', attach 라요 → 골라요.",
+    "ex": "저는 메뉴를 골라요.",
+    "exEn": "I choose the menu.",
+    "irr": "reu"
+  },
+  {
+    "ko": "바꾸다",
+    "rom": "bakkuda",
+    "en": "to change, to exchange",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 바꿔요.",
+    "ex": "저는 계획을 바꿔요.",
+    "exEn": "I change the plan."
+  },
+  {
+    "ko": "바뀌다",
+    "rom": "bakkwida",
+    "en": "to be changed",
+    "usage": "Verb: conjugate the stem before attaching endings. Attach 어요 to '바뀌' → 바뀌어요.",
+    "ex": "저는 오늘 바뀌어요.",
+    "exEn": "Today I be changed."
+  },
+  {
+    "ko": "고치다",
+    "rom": "gochida",
+    "en": "to fix, to repair",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 고쳐요.",
+    "ex": "저는 컴퓨터를 고쳐요.",
+    "exEn": "I fix the computer."
+  },
+  {
+    "ko": "깨지다",
+    "rom": "kkaejida",
+    "en": "to break, to shatter",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 깨져요.",
+    "ex": "저는 오늘 깨져요.",
+    "exEn": "Today I break."
+  },
+  {
+    "ko": "자르다",
+    "rom": "jareuda",
+    "en": "to cut",
+    "usage": "Action verb: typically takes an object with 을/를. 르-irregular: drop ㅡ, add ㄹ to '자', attach 라요 → 잘라요.",
+    "ex": "저는 종이를 잘라요.",
+    "exEn": "I cut paper.",
+    "irr": "reu"
+  },
+  {
+    "ko": "붙이다",
+    "rom": "butida",
+    "en": "to stick, to attach",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 붙여요.",
+    "ex": "저는 사진을 붙여요.",
+    "exEn": "I stick a photo."
+  },
+  {
+    "ko": "떼다",
+    "rom": "tteda",
+    "en": "to detach, to peel off",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '떼' merges with 아/어 → 떼요.",
+    "ex": "저는 스티커를 떼요.",
+    "exEn": "I detach the sticker."
+  },
+  {
+    "ko": "접다",
+    "rom": "jeopda",
+    "en": "to fold",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 접어요.",
+    "ex": "저는 종이를 접어요.",
+    "exEn": "I fold paper."
+  },
+  {
+    "ko": "펴다",
+    "rom": "pyeoda",
+    "en": "to spread, to open (book)",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '펴' merges with 아/어 → 펴요.",
+    "ex": "저는 책을 펴요.",
+    "exEn": "I spread the book."
+  },
+  {
+    "ko": "채우다",
+    "rom": "chaeuda",
+    "en": "to fill",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 채워요.",
+    "ex": "저는 물을 채워요.",
+    "exEn": "I fill water."
+  },
+  {
+    "ko": "비우다",
+    "rom": "biuda",
+    "en": "to empty",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 비워요.",
+    "ex": "저는 방을 비워요.",
+    "exEn": "I empty the room."
+  },
+  {
+    "ko": "버리다",
+    "rom": "beorida",
+    "en": "to throw away",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 버려요.",
+    "ex": "저는 쓰레기를 버려요.",
+    "exEn": "I throw away trash."
+  },
+  {
+    "ko": "치우다",
+    "rom": "chiuda",
+    "en": "to tidy up, to clear away",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 치워요.",
+    "ex": "저는 방을 치워요.",
+    "exEn": "I tidy up the room."
+  },
+  {
+    "ko": "청소하다",
+    "rom": "cheongsohada",
+    "en": "to clean",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 청소해요.",
+    "ex": "저는 집을 청소해요.",
+    "exEn": "I clean the house.",
+    "irr": "hada"
+  },
+  {
+    "ko": "빨래하다",
+    "rom": "ppalraehada",
+    "en": "to do laundry",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 빨래해요.",
+    "ex": "저는 오늘 빨래해요.",
+    "exEn": "Today I do laundry.",
+    "irr": "hada"
+  },
+  {
+    "ko": "설거지하다",
+    "rom": "seolgeojihada",
+    "en": "to wash dishes",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 설거지해요.",
+    "ex": "저는 오늘 설거지해요.",
+    "exEn": "Today I wash dishes.",
+    "irr": "hada"
+  },
+  {
+    "ko": "샤워하다",
+    "rom": "syawohada",
+    "en": "to take a shower",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 샤워해요.",
+    "ex": "저는 오늘 샤워해요.",
+    "exEn": "Today I take a shower.",
+    "irr": "hada"
+  },
+  {
+    "ko": "세수하다",
+    "rom": "sesuhada",
+    "en": "to wash one's face",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 세수해요.",
+    "ex": "저는 오늘 세수해요.",
+    "exEn": "Today I wash one's face.",
+    "irr": "hada"
+  },
+  {
+    "ko": "양치하다",
+    "rom": "yangchihada",
+    "en": "to brush one's teeth",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 양치해요.",
+    "ex": "저는 오늘 양치해요.",
+    "exEn": "Today I brush one's teeth.",
+    "irr": "hada"
+  },
+  {
+    "ko": "화장하다",
+    "rom": "hwajanghada",
+    "en": "to put on makeup",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 화장해요.",
+    "ex": "저는 오늘 화장해요.",
+    "exEn": "Today I put on makeup.",
+    "irr": "hada"
+  },
+  {
+    "ko": "눕다",
+    "rom": "nupda",
+    "en": "to lie down",
+    "usage": "Action verb: pairs with location particle 에/에서. ㅂ-irregular: drop ㅂ from '눕', add 우 + 어요 (워요) → 누워요.",
+    "ex": "저는 침대에 누워요.",
+    "exEn": "I lie down in/on the bed.",
+    "irr": "b"
+  },
+  {
+    "ko": "깨다",
+    "rom": "kkaeda",
+    "en": "to wake up, to break",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '깨' merges with 아/어 → 깨요.",
+    "ex": "저는 오늘 깨요.",
+    "exEn": "Today I wake up."
+  },
+  {
+    "ko": "꿈꾸다",
+    "rom": "kkumkkuda",
+    "en": "to dream",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅜ + 어 contracts to ㅝ → 꿈꿔요.",
+    "ex": "저는 오늘 꿈꿔요.",
+    "exEn": "Today I dream."
+  },
+  {
+    "ko": "숨쉬다",
+    "rom": "sumswida",
+    "en": "to breathe",
+    "usage": "Verb: conjugate the stem before attaching endings. Attach 어요 to '숨쉬' → 숨쉬어요.",
+    "ex": "저는 오늘 숨쉬어요.",
+    "exEn": "Today I breathe."
+  },
+  {
+    "ko": "운동하다",
+    "rom": "undonghada",
+    "en": "to exercise",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 운동해요.",
+    "ex": "저는 오늘 운동해요.",
+    "exEn": "Today I exercise.",
+    "irr": "hada"
+  },
+  {
+    "ko": "산책하다",
+    "rom": "sanchaekhada",
+    "en": "to take a walk",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 산책해요.",
+    "ex": "저는 오늘 산책해요.",
+    "exEn": "Today I take a walk.",
+    "irr": "hada"
+  },
+  {
+    "ko": "수영하다",
+    "rom": "suyeonghada",
+    "en": "to swim",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 수영해요.",
+    "ex": "저는 오늘 수영해요.",
+    "exEn": "Today I swim.",
+    "irr": "hada"
+  },
+  {
+    "ko": "운전하다",
+    "rom": "unjeonhada",
+    "en": "to drive",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 운전해요.",
+    "ex": "저는 오늘 운전해요.",
+    "exEn": "Today I drive.",
+    "irr": "hada"
+  },
+  {
+    "ko": "주차하다",
+    "rom": "juchahada",
+    "en": "to park",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 주차해요.",
+    "ex": "저는 오늘 주차해요.",
+    "exEn": "Today I park.",
+    "irr": "hada"
+  },
+  {
+    "ko": "건네주다",
+    "rom": "geonnejuda",
+    "en": "to hand over",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 건네줘요.",
+    "ex": "저는 물을 건네줘요.",
+    "exEn": "I hand over water."
+  },
+  {
+    "ko": "빌리다",
+    "rom": "bilrida",
+    "en": "to borrow, to rent",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 빌려요.",
+    "ex": "저는 책을 빌려요.",
+    "exEn": "I borrow a book."
+  },
+  {
+    "ko": "빌려주다",
+    "rom": "bilryeojuda",
+    "en": "to lend",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 빌려줘요.",
+    "ex": "저는 우산을 빌려줘요.",
+    "exEn": "I lend an umbrella."
+  },
+  {
+    "ko": "갚다",
+    "rom": "gapda",
+    "en": "to pay back, to repay",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 갚아요.",
+    "ex": "저는 돈을 갚아요.",
+    "exEn": "I pay back money."
+  },
+  {
+    "ko": "내다",
+    "rom": "naeda",
+    "en": "to pay, to submit",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '내' merges with 아/어 → 내요.",
+    "ex": "저는 돈을 내요.",
+    "exEn": "I pay money."
+  },
+  {
+    "ko": "계산하다",
+    "rom": "gyesanhada",
+    "en": "to pay the bill, to calculate",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 계산해요.",
+    "ex": "저는 오늘 계산해요.",
+    "exEn": "Today I pay the bill.",
+    "irr": "hada"
+  },
+  {
+    "ko": "주문하다",
+    "rom": "jumunhada",
+    "en": "to order",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 주문해요.",
+    "ex": "저는 커피를 주문해요.",
+    "exEn": "I order coffee.",
+    "irr": "hada"
+  },
+  {
+    "ko": "배달하다",
+    "rom": "baedalhada",
+    "en": "to deliver",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 배달해요.",
+    "ex": "저는 음식을 배달해요.",
+    "exEn": "I deliver food.",
+    "irr": "hada"
+  },
+  {
+    "ko": "포장하다",
+    "rom": "pojanghada",
+    "en": "to pack, to wrap",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 포장해요.",
+    "ex": "저는 선물을 포장해요.",
+    "exEn": "I pack a gift.",
+    "irr": "hada"
+  },
+  {
+    "ko": "쇼핑하다",
+    "rom": "syopinghada",
+    "en": "to go shopping",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 쇼핑해요.",
+    "ex": "저는 오늘 쇼핑해요.",
+    "exEn": "Today I go shopping.",
+    "irr": "hada"
+  },
+  {
+    "ko": "아끼다",
+    "rom": "akkida",
+    "en": "to save, to cherish",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 아껴요.",
+    "ex": "저는 돈을 아껴요.",
+    "exEn": "I save money."
+  },
+  {
+    "ko": "모으다",
+    "rom": "moeuda",
+    "en": "to collect, to save up",
+    "usage": "Action verb: typically takes an object with 을/를. ㅡ-drop rule: drop ㅡ and attach 아 based on preceding vowel → 모아요.",
+    "ex": "저는 돈을 모아요.",
+    "exEn": "I collect money.",
+    "irr": "eu"
+  },
+  {
+    "ko": "잃어버리다",
+    "rom": "ileobeorida",
+    "en": "to lose (an item)",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 잃어버려요.",
+    "ex": "저는 지갑을 잃어버려요.",
+    "exEn": "I lose (an item) the wallet."
+  },
+  {
+    "ko": "찾아보다",
+    "rom": "chataboda",
+    "en": "to look up, to search",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅗ + 아 contracts to ㅘ → 찾아봐요.",
+    "ex": "저는 정보를 찾아봐요.",
+    "exEn": "I look up information."
+  },
+  {
+    "ko": "이야기하다",
+    "rom": "iyagihada",
+    "en": "to talk, to chat",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 이야기해요.",
+    "ex": "저는 오늘 이야기해요.",
+    "exEn": "Today I talk.",
+    "irr": "hada"
+  },
+  {
+    "ko": "대화하다",
+    "rom": "daehwahada",
+    "en": "to converse, to have a conversation",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 대화해요.",
+    "ex": "저는 오늘 대화해요.",
+    "exEn": "Today I converse.",
+    "irr": "hada"
+  },
+  {
+    "ko": "질문하다",
+    "rom": "jilmunhada",
+    "en": "to ask a question",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 질문해요.",
+    "ex": "저는 오늘 질문해요.",
+    "exEn": "Today I ask a question.",
+    "irr": "hada"
+  },
+  {
+    "ko": "설명하다",
+    "rom": "seolmyeonghada",
+    "en": "to explain",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 설명해요.",
+    "ex": "저는 이유를 설명해요.",
+    "exEn": "I explain the reason.",
+    "irr": "hada"
+  },
+  {
+    "ko": "소개하다",
+    "rom": "sogaehada",
+    "en": "to introduce",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 소개해요.",
+    "ex": "저는 친구를 소개해요.",
+    "exEn": "I introduce a friend.",
+    "irr": "hada"
+  },
+  {
+    "ko": "인사하다",
+    "rom": "insahada",
+    "en": "to greet",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 인사해요.",
+    "ex": "저는 오늘 인사해요.",
+    "exEn": "Today I greet.",
+    "irr": "hada"
+  },
+  {
+    "ko": "부탁하다",
+    "rom": "butakhada",
+    "en": "to request, to ask a favor",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 부탁해요.",
+    "ex": "저는 오늘 부탁해요.",
+    "exEn": "Today I request.",
+    "irr": "hada"
+  },
+  {
+    "ko": "약속하다",
+    "rom": "yaksokhada",
+    "en": "to promise, to make plans",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 약속해요.",
+    "ex": "저는 오늘 약속해요.",
+    "exEn": "Today I promise.",
+    "irr": "hada"
+  },
+  {
+    "ko": "거절하다",
+    "rom": "geojeolhada",
+    "en": "to refuse, to reject",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 거절해요.",
+    "ex": "저는 오늘 거절해요.",
+    "exEn": "Today I refuse.",
+    "irr": "hada"
+  },
+  {
+    "ko": "허락하다",
+    "rom": "heorakhada",
+    "en": "to allow, to permit",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 허락해요.",
+    "ex": "저는 오늘 허락해요.",
+    "exEn": "Today I allow.",
+    "irr": "hada"
+  },
+  {
+    "ko": "사과하다",
+    "rom": "sagwahada",
+    "en": "to apologize",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 사과해요.",
+    "ex": "저는 오늘 사과해요.",
+    "exEn": "Today I apologize.",
+    "irr": "hada"
+  },
+  {
+    "ko": "용서하다",
+    "rom": "yongseohada",
+    "en": "to forgive",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 용서해요.",
+    "ex": "저는 실수를 용서해요.",
+    "exEn": "I forgive the mistake.",
+    "irr": "hada"
+  },
+  {
+    "ko": "감사하다",
+    "rom": "gamsahada",
+    "en": "to thank, to appreciate",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 감사해요.",
+    "ex": "저는 오늘 감사해요.",
+    "exEn": "Today I thank.",
+    "irr": "hada"
+  },
+  {
+    "ko": "축하하다",
+    "rom": "chukhahada",
+    "en": "to congratulate",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 축하해요.",
+    "ex": "저는 오늘 축하해요.",
+    "exEn": "Today I congratulate.",
+    "irr": "hada"
+  },
+  {
+    "ko": "칭찬하다",
+    "rom": "chingchanhada",
+    "en": "to praise, to compliment",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 칭찬해요.",
+    "ex": "저는 아이를 칭찬해요.",
+    "exEn": "I praise the child.",
+    "irr": "hada"
+  },
+  {
+    "ko": "응원하다",
+    "rom": "eungwonhada",
+    "en": "to cheer on, to support",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 응원해요.",
+    "ex": "저는 친구를 응원해요.",
+    "exEn": "I cheer on a friend.",
+    "irr": "hada"
+  },
+  {
+    "ko": "초대하다",
+    "rom": "chodaehada",
+    "en": "to invite",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 초대해요.",
+    "ex": "저는 친구를 초대해요.",
+    "exEn": "I invite a friend.",
+    "irr": "hada"
+  },
+  {
+    "ko": "방문하다",
+    "rom": "bangmunhada",
+    "en": "to visit",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 방문해요.",
+    "ex": "저는 박물관을 방문해요.",
+    "exEn": "I visit the museum.",
+    "irr": "hada"
+  },
+  {
+    "ko": "연락하다",
+    "rom": "yeonrakhada",
+    "en": "to contact, to reach out",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 연락해요.",
+    "ex": "저는 오늘 연락해요.",
+    "exEn": "Today I contact.",
+    "irr": "hada"
+  },
+  {
+    "ko": "전화하다",
+    "rom": "jeonhwahada",
+    "en": "to call on the phone",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 전화해요.",
+    "ex": "저는 오늘 전화해요.",
+    "exEn": "Today I call on the phone.",
+    "irr": "hada"
+  },
+  {
+    "ko": "확인하다",
+    "rom": "hwaginhada",
+    "en": "to check, to confirm",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 확인해요.",
+    "ex": "저는 시간을 확인해요.",
+    "exEn": "I check the time.",
+    "irr": "hada"
+  },
+  {
+    "ko": "예약하다",
+    "rom": "yeyakhada",
+    "en": "to reserve, to book",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 예약해요.",
+    "ex": "저는 호텔을 예약해요.",
+    "exEn": "I reserve a hotel.",
+    "irr": "hada"
+  },
+  {
+    "ko": "취소하다",
+    "rom": "chwisohada",
+    "en": "to cancel",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 취소해요.",
+    "ex": "저는 약속을 취소해요.",
+    "exEn": "I cancel the appointment.",
+    "irr": "hada"
+  },
+  {
+    "ko": "변경하다",
+    "rom": "byeongyeonghada",
+    "en": "to modify, to change",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 변경해요.",
+    "ex": "저는 계획을 변경해요.",
+    "exEn": "I modify the plan.",
+    "irr": "hada"
+  },
+  {
+    "ko": "신청하다",
+    "rom": "sincheonghada",
+    "en": "to apply for, to register",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 신청해요.",
+    "ex": "저는 수업을 신청해요.",
+    "exEn": "I apply for the class.",
+    "irr": "hada"
+  },
+  {
+    "ko": "등록하다",
+    "rom": "deungrokhada",
+    "en": "to register, to enroll",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 등록해요.",
+    "ex": "저는 오늘 등록해요.",
+    "exEn": "Today I register.",
+    "irr": "hada"
+  },
+  {
+    "ko": "참석하다",
+    "rom": "chamseokhada",
+    "en": "to attend (an event)",
+    "usage": "Movement verb: pairs with destination particle 에. 하다 rule: 하 becomes 해 + 요 → 참석해요.",
+    "ex": "저는 회의에 참석해요.",
+    "exEn": "I attend (an event) to the meeting.",
+    "irr": "hada"
+  },
+  {
+    "ko": "참여하다",
+    "rom": "chamyeohada",
+    "en": "to participate",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 참여해요.",
+    "ex": "저는 오늘 참여해요.",
+    "exEn": "Today I participate.",
+    "irr": "hada"
+  },
+  {
+    "ko": "준비하다",
+    "rom": "junbihada",
+    "en": "to prepare",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 준비해요.",
+    "ex": "저는 시험을 준비해요.",
+    "exEn": "I prepare the exam.",
+    "irr": "hada"
+  },
+  {
+    "ko": "계획하다",
+    "rom": "gyehoekhada",
+    "en": "to plan",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 계획해요.",
+    "ex": "저는 여행을 계획해요.",
+    "exEn": "I plan a trip.",
+    "irr": "hada"
+  },
+  {
+    "ko": "결정하다",
+    "rom": "gyeoljeonghada",
+    "en": "to decide",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 결정해요.",
+    "ex": "저는 메뉴를 결정해요.",
+    "exEn": "I decide the menu.",
+    "irr": "hada"
+  },
+  {
+    "ko": "선택하다",
+    "rom": "seontaekhada",
+    "en": "to choose, to select",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 선택해요.",
+    "ex": "저는 방법을 선택해요.",
+    "exEn": "I choose a method.",
+    "irr": "hada"
+  },
+  {
+    "ko": "비교하다",
+    "rom": "bigyohada",
+    "en": "to compare",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 비교해요.",
+    "ex": "저는 가격을 비교해요.",
+    "exEn": "I compare prices.",
+    "irr": "hada"
+  },
+  {
+    "ko": "정리하다",
+    "rom": "jeongrihada",
+    "en": "to organize, to tidy up",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 정리해요.",
+    "ex": "저는 책상을 정리해요.",
+    "exEn": "I organize the desk.",
+    "irr": "hada"
+  },
+  {
+    "ko": "기억하다",
+    "rom": "gieokhada",
+    "en": "to remember",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 기억해요.",
+    "ex": "저는 이름을 기억해요.",
+    "exEn": "I remember the name.",
+    "irr": "hada"
+  },
+  {
+    "ko": "잊다",
+    "rom": "itda",
+    "en": "to forget",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 잊어요.",
+    "ex": "저는 약속을 잊어요.",
+    "exEn": "I forget the promise."
+  },
+  {
+    "ko": "잊어버리다",
+    "rom": "iteobeorida",
+    "en": "to completely forget",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 잊어버려요.",
+    "ex": "저는 비밀번호를 잊어버려요.",
+    "exEn": "I completely forget the password."
+  },
+  {
+    "ko": "이해하다",
+    "rom": "ihaehada",
+    "en": "to understand",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 이해해요.",
+    "ex": "저는 문제를 이해해요.",
+    "exEn": "I understand the problem.",
+    "irr": "hada"
+  },
+  {
+    "ko": "깨닫다",
+    "rom": "kkaedatda",
+    "en": "to realize",
+    "usage": "Action verb: typically takes an object with 을/를. ㄷ-irregular: ㄷ changes to ㄹ before vowel + 아요 → 깨달아요.",
+    "ex": "저는 사실을 깨달아요.",
+    "exEn": "I realize the truth.",
+    "irr": "d"
+  },
+  {
+    "ko": "믿다",
+    "rom": "mitda",
+    "en": "to believe, to trust",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 믿어요.",
+    "ex": "저는 친구를 믿어요.",
+    "exEn": "I believe a friend."
+  },
+  {
+    "ko": "의심하다",
+    "rom": "uisimhada",
+    "en": "to doubt, to suspect",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 의심해요.",
+    "ex": "저는 오늘 의심해요.",
+    "exEn": "Today I doubt.",
+    "irr": "hada"
+  },
+  {
+    "ko": "걱정하다",
+    "rom": "geokjeonghada",
+    "en": "to worry",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 걱정해요.",
+    "ex": "저는 오늘 걱정해요.",
+    "exEn": "Today I worry.",
+    "irr": "hada"
+  },
+  {
+    "ko": "기대하다",
+    "rom": "gidaehada",
+    "en": "to look forward to, to expect",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 기대해요.",
+    "ex": "저는 결과를 기대해요.",
+    "exEn": "I look forward to the result.",
+    "irr": "hada"
+  },
+  {
+    "ko": "바라다",
+    "rom": "barada",
+    "en": "to wish, to hope",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '라' merges with 아/어 → 바라요.",
+    "ex": "저는 행복을 바라요.",
+    "exEn": "I wish happiness."
+  },
+  {
+    "ko": "원하다",
+    "rom": "wonhada",
+    "en": "to want, to desire",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 원해요.",
+    "ex": "저는 평화를 원해요.",
+    "exEn": "I want peace.",
+    "irr": "hada"
+  },
+  {
+    "ko": "느끼다",
+    "rom": "neukkida",
+    "en": "to feel",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 느껴요.",
+    "ex": "저는 바람을 느껴요.",
+    "exEn": "I feel the wind."
+  },
+  {
+    "ko": "놀라다",
+    "rom": "nolrada",
+    "en": "to be surprised",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '라' merges with 아/어 → 놀라요.",
+    "ex": "저는 오늘 놀라요.",
+    "exEn": "Today I be surprised."
+  },
+  {
+    "ko": "화나다",
+    "rom": "hwanada",
+    "en": "to get angry",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '나' merges with 아/어 → 화나요.",
+    "ex": "저는 오늘 화나요.",
+    "exEn": "Today I get angry."
+  },
+  {
+    "ko": "후회하다",
+    "rom": "huhoehada",
+    "en": "to regret",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 후회해요.",
+    "ex": "저는 오늘 후회해요.",
+    "exEn": "Today I regret.",
+    "irr": "hada"
+  },
+  {
+    "ko": "포기하다",
+    "rom": "pogihada",
+    "en": "to give up",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 포기해요.",
+    "ex": "저는 오늘 포기해요.",
+    "exEn": "Today I give up.",
+    "irr": "hada"
+  },
+  {
+    "ko": "노력하다",
+    "rom": "noryeokhada",
+    "en": "to try hard, to make an effort",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 노력해요.",
+    "ex": "저는 오늘 노력해요.",
+    "exEn": "Today I try hard.",
+    "irr": "hada"
+  },
+  {
+    "ko": "연습하다",
+    "rom": "yeonseuphada",
+    "en": "to practice",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 연습해요.",
+    "ex": "저는 한국어를 연습해요.",
+    "exEn": "I practice Korean.",
+    "irr": "hada"
+  },
+  {
+    "ko": "복습하다",
+    "rom": "bokseuphada",
+    "en": "to review (studies)",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 복습해요.",
+    "ex": "저는 단어를 복습해요.",
+    "exEn": "I review (studies) vocabulary.",
+    "irr": "hada"
+  },
+  {
+    "ko": "예습하다",
+    "rom": "yeseuphada",
+    "en": "to preview (lessons)",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 예습해요.",
+    "ex": "저는 오늘 예습해요.",
+    "exEn": "Today I preview (lessons).",
+    "irr": "hada"
+  },
+  {
+    "ko": "외우다",
+    "rom": "oeuda",
+    "en": "to memorize",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 외워요.",
+    "ex": "저는 단어를 외워요.",
+    "exEn": "I memorize words."
+  },
+  {
+    "ko": "풀다",
+    "rom": "pulda",
+    "en": "to solve, to untie",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 풀어요.",
+    "ex": "저는 문제를 풀어요.",
+    "exEn": "I solve the problem."
+  },
+  {
+    "ko": "맞추다",
+    "rom": "matchuda",
+    "en": "to match, to guess right, to set",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 맞춰요.",
+    "ex": "저는 답을 맞춰요.",
+    "exEn": "I match the answer."
+  },
+  {
+    "ko": "틀리다",
+    "rom": "teulrida",
+    "en": "to be wrong, to make a mistake",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 틀려요.",
+    "ex": "저는 오늘 틀려요.",
+    "exEn": "Today I be wrong."
+  },
+  {
+    "ko": "실수하다",
+    "rom": "silsuhada",
+    "en": "to make a mistake",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 실수해요.",
+    "ex": "저는 오늘 실수해요.",
+    "exEn": "Today I make a mistake.",
+    "irr": "hada"
+  },
+  {
+    "ko": "성공하다",
+    "rom": "seonggonghada",
+    "en": "to succeed",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 성공해요.",
+    "ex": "저는 오늘 성공해요.",
+    "exEn": "Today I succeed.",
+    "irr": "hada"
+  },
+  {
+    "ko": "실패하다",
+    "rom": "silpaehada",
+    "en": "to fail",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 실패해요.",
+    "ex": "저는 오늘 실패해요.",
+    "exEn": "Today I fail.",
+    "irr": "hada"
+  },
+  {
+    "ko": "이기다",
+    "rom": "igida",
+    "en": "to win",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 이겨요.",
+    "ex": "저는 오늘 이겨요.",
+    "exEn": "Today I win."
+  },
+  {
+    "ko": "지다",
+    "rom": "jida",
+    "en": "to lose (a game), to set (sun)",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 져요.",
+    "ex": "저는 오늘 져요.",
+    "exEn": "Today I lose (a game)."
+  },
+  {
+    "ko": "싸우다",
+    "rom": "ssauda",
+    "en": "to fight, to argue",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅜ + 어 contracts to ㅝ → 싸워요.",
+    "ex": "저는 오늘 싸워요.",
+    "exEn": "Today I fight."
+  },
+  {
+    "ko": "화해하다",
+    "rom": "hwahaehada",
+    "en": "to reconcile, to make up",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 화해해요.",
+    "ex": "저는 오늘 화해해요.",
+    "exEn": "Today I reconcile.",
+    "irr": "hada"
+  },
+  {
+    "ko": "사귀다",
+    "rom": "sagwida",
+    "en": "to date, to make friends",
+    "usage": "Action verb: typically takes an object with 을/를. Attach 어요 to '사귀' → 사귀어요.",
+    "ex": "저는 친구를 사귀어요.",
+    "exEn": "I date friends."
+  },
+  {
+    "ko": "결혼하다",
+    "rom": "gyeolhonhada",
+    "en": "to marry, to get married",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 결혼해요.",
+    "ex": "저는 오늘 결혼해요.",
+    "exEn": "Today I marry.",
+    "irr": "hada"
+  },
+  {
+    "ko": "헤어지다",
+    "rom": "heeojida",
+    "en": "to break up, to part ways",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 헤어져요.",
+    "ex": "저는 오늘 헤어져요.",
+    "exEn": "Today I break up."
+  },
+  {
+    "ko": "태어나다",
+    "rom": "taeeonada",
+    "en": "to be born",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '나' merges with 아/어 → 태어나요.",
+    "ex": "저는 오늘 태어나요.",
+    "exEn": "Today I be born."
+  },
+  {
+    "ko": "자라다",
+    "rom": "jarada",
+    "en": "to grow up",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '라' merges with 아/어 → 자라요.",
+    "ex": "저는 오늘 자라요.",
+    "exEn": "Today I grow up."
+  },
+  {
+    "ko": "죽다",
+    "rom": "jukda",
+    "en": "to die",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is dark (other): attach 어요 → 죽어요.",
+    "ex": "저는 오늘 죽어요.",
+    "exEn": "Today I die."
+  },
+  {
+    "ko": "살아가다",
+    "rom": "saragada",
+    "en": "to live on, to go through life",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '가' merges with 아/어 → 살아가요.",
+    "ex": "저는 오늘 살아가요.",
+    "exEn": "Today I live on."
+  },
+  {
+    "ko": "지내다",
+    "rom": "jinaeda",
+    "en": "to spend time, to get along",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '내' merges with 아/어 → 지내요.",
+    "ex": "저는 오늘 지내요.",
+    "exEn": "Today I spend time."
+  },
+  {
+    "ko": "보이다",
+    "rom": "boida",
+    "en": "to be seen, to look like",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 보여요.",
+    "ex": "저는 오늘 보여요.",
+    "exEn": "Today I be seen."
+  },
+  {
+    "ko": "들리다",
+    "rom": "deulrida",
+    "en": "to be heard",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 들려요.",
+    "ex": "저는 오늘 들려요.",
+    "exEn": "Today I be heard."
+  },
+  {
+    "ko": "알아보다",
+    "rom": "araboda",
+    "en": "to look into, to recognize",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅗ + 아 contracts to ㅘ → 알아봐요.",
+    "ex": "저는 가격을 알아봐요.",
+    "exEn": "I look into the price."
+  },
+  {
+    "ko": "알려주다",
+    "rom": "alryeojuda",
+    "en": "to let know, to inform",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 알려줘요.",
+    "ex": "저는 주소를 알려줘요.",
+    "exEn": "I let know the address."
+  },
+  {
+    "ko": "보여주다",
+    "rom": "boyeojuda",
+    "en": "to show",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 보여줘요.",
+    "ex": "저는 사진을 보여줘요.",
+    "exEn": "I show a photo."
+  },
+  {
+    "ko": "들려주다",
+    "rom": "deulryeojuda",
+    "en": "to let someone hear, to tell",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 들려줘요.",
+    "ex": "저는 이야기를 들려줘요.",
+    "exEn": "I let someone hear a story."
+  },
+  {
+    "ko": "물어보다",
+    "rom": "mureoboda",
+    "en": "to ask (someone)",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅗ + 아 contracts to ㅘ → 물어봐요.",
+    "ex": "저는 길을 물어봐요.",
+    "exEn": "I ask (someone) directions."
+  },
+  {
+    "ko": "생기다",
+    "rom": "saenggida",
+    "en": "to arise, to come into being",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 생겨요.",
+    "ex": "저는 오늘 생겨요.",
+    "exEn": "Today I arise."
+  },
+  {
+    "ko": "벌어지다",
+    "rom": "beoreojida",
+    "en": "to happen, to widen",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 벌어져요.",
+    "ex": "저는 오늘 벌어져요.",
+    "exEn": "Today I happen."
+  },
+  {
+    "ko": "변하다",
+    "rom": "byeonhada",
+    "en": "to change, to transform",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 변해요.",
+    "ex": "저는 오늘 변해요.",
+    "exEn": "Today I change.",
+    "irr": "hada"
+  },
+  {
+    "ko": "줄어들다",
+    "rom": "jureodeulda",
+    "en": "to decrease, to shrink",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is dark (other): attach 어요 → 줄어들어요.",
+    "ex": "저는 오늘 줄어들어요.",
+    "exEn": "Today I decrease."
+  },
+  {
+    "ko": "늘어나다",
+    "rom": "neureonada",
+    "en": "to increase, to grow",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '나' merges with 아/어 → 늘어나요.",
+    "ex": "저는 오늘 늘어나요.",
+    "exEn": "Today I increase."
+  },
+  {
+    "ko": "남다",
+    "rom": "namda",
+    "en": "to remain, to be left over",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 남아요.",
+    "ex": "저는 오늘 남아요.",
+    "exEn": "Today I remain."
+  },
+  {
+    "ko": "남기다",
+    "rom": "namgida",
+    "en": "to leave behind",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 남겨요.",
+    "ex": "저는 음식을 남겨요.",
+    "exEn": "I leave behind food."
+  },
+  {
+    "ko": "모자라다",
+    "rom": "mojarada",
+    "en": "to be lacking, to be insufficient",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '라' merges with 아/어 → 모자라요.",
+    "ex": "저는 오늘 모자라요.",
+    "exEn": "Today I be lacking."
+  },
+  {
+    "ko": "넘다",
+    "rom": "neomda",
+    "en": "to exceed, to cross over",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is dark (other): attach 어요 → 넘어요.",
+    "ex": "저는 오늘 넘어요.",
+    "exEn": "Today I exceed."
+  },
+  {
+    "ko": "걸리다",
+    "rom": "geolrida",
+    "en": "to take (time), to catch (a cold)",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 걸려요.",
+    "ex": "저는 오늘 걸려요.",
+    "exEn": "Today I take (time)."
+  },
+  {
+    "ko": "지나다",
+    "rom": "jinada",
+    "en": "to pass (time/place)",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '나' merges with 아/어 → 지나요.",
+    "ex": "저는 오늘 지나요.",
+    "exEn": "Today I pass (time/place)."
+  },
+  {
+    "ko": "늦다",
+    "rom": "neutda",
+    "en": "to be late",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is dark (other): attach 어요 → 늦어요.",
+    "ex": "저는 오늘 늦어요.",
+    "exEn": "Today I be late."
+  },
+  {
+    "ko": "서두르다",
+    "rom": "seodureuda",
+    "en": "to hurry, to rush",
+    "usage": "Verb: conjugate the stem before attaching endings. 르-irregular: drop ㅡ, add ㄹ to '두', attach 러요 → 서둘러요.",
+    "ex": "저는 오늘 서둘러요.",
+    "exEn": "Today I hurry.",
+    "irr": "reu"
+  },
+  {
+    "ko": "멈추다",
+    "rom": "meomchuda",
+    "en": "to stop",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅜ + 어 contracts to ㅝ → 멈춰요.",
+    "ex": "저는 오늘 멈춰요.",
+    "exEn": "Today I stop."
+  },
+  {
+    "ko": "계속하다",
+    "rom": "gyesokhada",
+    "en": "to continue",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 계속해요.",
+    "ex": "저는 오늘 계속해요.",
+    "exEn": "Today I continue.",
+    "irr": "hada"
+  },
+  {
+    "ko": "쉬어가다",
+    "rom": "swieogada",
+    "en": "to take a break",
+    "usage": "Verb: conjugate the stem before attaching endings. Open vowel on '가' merges with 아/어 → 쉬어가요.",
+    "ex": "저는 오늘 쉬어가요.",
+    "exEn": "Today I take a break."
+  },
+  {
+    "ko": "사용하다",
+    "rom": "sayonghada",
+    "en": "to use, to utilize",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 사용해요.",
+    "ex": "저는 컴퓨터를 사용해요.",
+    "exEn": "I use a computer.",
+    "irr": "hada"
+  },
+  {
+    "ko": "이용하다",
+    "rom": "iyonghada",
+    "en": "to use (a service/facility)",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 이용해요.",
+    "ex": "저는 지하철을 이용해요.",
+    "exEn": "I use (a service/facility) the subway.",
+    "irr": "hada"
+  },
+  {
+    "ko": "저장하다",
+    "rom": "jeojanghada",
+    "en": "to save (a file/data)",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 저장해요.",
+    "ex": "저는 사진을 저장해요.",
+    "exEn": "I save (a file/data) the photo.",
+    "irr": "hada"
+  },
+  {
+    "ko": "찍다",
+    "rom": "jjikda",
+    "en": "to take (a photo), to stamp",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 찍어요.",
+    "ex": "저는 사진을 찍어요.",
+    "exEn": "I take (a photo) a photo."
+  },
+  {
+    "ko": "그리다",
+    "rom": "geurida",
+    "en": "to draw, to paint",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 그려요.",
+    "ex": "저는 그림을 그려요.",
+    "exEn": "I draw a picture."
+  },
+  {
+    "ko": "노래하다",
+    "rom": "noraehada",
+    "en": "to sing",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 노래해요.",
+    "ex": "저는 오늘 노래해요.",
+    "exEn": "Today I sing.",
+    "irr": "hada"
+  },
+  {
+    "ko": "춤추다",
+    "rom": "chumchuda",
+    "en": "to dance",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅜ + 어 contracts to ㅝ → 춤춰요.",
+    "ex": "저는 오늘 춤춰요.",
+    "exEn": "Today I dance."
+  },
+  {
+    "ko": "연주하다",
+    "rom": "yeonjuhada",
+    "en": "to play (an instrument)",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 연주해요.",
+    "ex": "저는 음악을 연주해요.",
+    "exEn": "I play (an instrument) music.",
+    "irr": "hada"
+  },
+  {
+    "ko": "구경하다",
+    "rom": "gugyeonghada",
+    "en": "to look around, to sightsee",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 구경해요.",
+    "ex": "저는 시장을 구경해요.",
+    "exEn": "I look around the market.",
+    "irr": "hada"
+  },
+  {
+    "ko": "여행하다",
+    "rom": "yeohaenghada",
+    "en": "to travel",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 여행해요.",
+    "ex": "저는 오늘 여행해요.",
+    "exEn": "Today I travel.",
+    "irr": "hada"
+  },
+  {
+    "ko": "등산하다",
+    "rom": "deungsanhada",
+    "en": "to hike, to climb a mountain",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 등산해요.",
+    "ex": "저는 오늘 등산해요.",
+    "exEn": "Today I hike.",
+    "irr": "hada"
+  },
+  {
+    "ko": "낚시하다",
+    "rom": "naksihada",
+    "en": "to go fishing",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 낚시해요.",
+    "ex": "저는 오늘 낚시해요.",
+    "exEn": "Today I go fishing.",
+    "irr": "hada"
+  },
+  {
+    "ko": "즐기다",
+    "rom": "jeulgida",
+    "en": "to enjoy",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 즐겨요.",
+    "ex": "저는 주말을 즐겨요.",
+    "exEn": "I enjoy the weekend."
+  },
+  {
+    "ko": "굽다",
+    "rom": "gupda",
+    "en": "to grill, to bake",
+    "usage": "Action verb: typically takes an object with 을/를. ㅂ-irregular: drop ㅂ from '굽', add 우 + 어요 (워요) → 구워요.",
+    "ex": "저는 고기를 구워요.",
+    "exEn": "I grill meat.",
+    "irr": "b"
+  },
+  {
+    "ko": "끓이다",
+    "rom": "kkeulida",
+    "en": "to boil",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 끓여요.",
+    "ex": "저는 물을 끓여요.",
+    "exEn": "I boil water."
+  },
+  {
+    "ko": "볶다",
+    "rom": "bokda",
+    "en": "to stir-fry",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 볶아요.",
+    "ex": "저는 야채를 볶아요.",
+    "exEn": "I stir-fry vegetables."
+  },
+  {
+    "ko": "튀기다",
+    "rom": "twigida",
+    "en": "to deep-fry",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 튀겨요.",
+    "ex": "저는 감자를 튀겨요.",
+    "exEn": "I deep-fry potatoes."
+  },
+  {
+    "ko": "썰다",
+    "rom": "sseolda",
+    "en": "to chop, to slice",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 썰어요.",
+    "ex": "저는 양파를 썰어요.",
+    "exEn": "I chop onions."
+  },
+  {
+    "ko": "섞다",
+    "rom": "seokda",
+    "en": "to mix",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 섞어요.",
+    "ex": "저는 재료를 섞어요.",
+    "exEn": "I mix ingredients."
+  },
+  {
+    "ko": "붓다",
+    "rom": "butda",
+    "en": "to pour",
+    "usage": "Action verb: typically takes an object with 을/를. ㅅ-irregular: drop ㅅ before vowel + 어요 (no contraction) → 부어요.",
+    "ex": "저는 물을 부어요.",
+    "exEn": "I pour water.",
+    "irr": "s"
+  },
+  {
+    "ko": "젓다",
+    "rom": "jeotda",
+    "en": "to stir",
+    "usage": "Action verb: typically takes an object with 을/를. ㅅ-irregular: drop ㅅ before vowel + 어요 (no contraction) → 저어요.",
+    "ex": "저는 국을 저어요.",
+    "exEn": "I stir the soup.",
+    "irr": "s"
+  },
+  {
+    "ko": "짓다",
+    "rom": "jitda",
+    "en": "to cook (rice), to build, to name",
+    "usage": "Action verb: typically takes an object with 을/를. ㅅ-irregular: drop ㅅ before vowel + 어요 (no contraction) → 지어요.",
+    "ex": "저는 밥을 지어요.",
+    "exEn": "I cook (rice) rice.",
+    "irr": "s"
+  },
+  {
+    "ko": "씹다",
+    "rom": "ssipda",
+    "en": "to chew",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 씹어요.",
+    "ex": "저는 음식을 씹어요.",
+    "exEn": "I chew food."
+  },
+  {
+    "ko": "삼키다",
+    "rom": "samkida",
+    "en": "to swallow",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 삼켜요.",
+    "ex": "저는 약을 삼켜요.",
+    "exEn": "I swallow medicine."
+  },
+  {
+    "ko": "맛보다",
+    "rom": "matboda",
+    "en": "to taste, to sample",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅗ + 아 contracts to ㅘ → 맛봐요.",
+    "ex": "저는 음식을 맛봐요.",
+    "exEn": "I taste the food."
+  },
+  {
+    "ko": "다치다",
+    "rom": "dachida",
+    "en": "to get hurt, to be injured",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 다쳐요.",
+    "ex": "저는 오늘 다쳐요.",
+    "exEn": "Today I get hurt."
+  },
+  {
+    "ko": "낫다",
+    "rom": "natda",
+    "en": "to recover, to get better",
+    "usage": "Verb: conjugate the stem before attaching endings. ㅅ-irregular: drop ㅅ before vowel + 아요 (no contraction) → 나아요.",
+    "ex": "저는 오늘 나아요.",
+    "exEn": "Today I recover.",
+    "irr": "s"
+  },
+  {
+    "ko": "치료하다",
+    "rom": "chiryohada",
+    "en": "to treat (medically)",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 치료해요.",
+    "ex": "저는 상처를 치료해요.",
+    "exEn": "I treat (medically) the wound.",
+    "irr": "hada"
+  },
+  {
+    "ko": "기침하다",
+    "rom": "gichimhada",
+    "en": "to cough",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 기침해요.",
+    "ex": "저는 오늘 기침해요.",
+    "exEn": "Today I cough.",
+    "irr": "hada"
+  },
+  {
+    "ko": "넘어지다",
+    "rom": "neomeojida",
+    "en": "to fall down, to trip",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 넘어져요.",
+    "ex": "저는 오늘 넘어져요.",
+    "exEn": "Today I fall down."
+  },
+  {
+    "ko": "미끄러지다",
+    "rom": "mikkeureojida",
+    "en": "to slip, to slide",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 미끄러져요.",
+    "ex": "저는 오늘 미끄러져요.",
+    "exEn": "Today I slip."
+  },
+  {
+    "ko": "떨어지다",
+    "rom": "tteoreojida",
+    "en": "to fall, to drop, to fail",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 떨어져요.",
+    "ex": "저는 오늘 떨어져요.",
+    "exEn": "Today I fall."
+  },
+  {
+    "ko": "올리다",
+    "rom": "olrida",
+    "en": "to raise, to upload",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 올려요.",
+    "ex": "저는 사진을 올려요.",
+    "exEn": "I raise a photo."
+  },
+  {
+    "ko": "내려놓다",
+    "rom": "naeryeonotda",
+    "en": "to set down, to put down",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 내려놓아요.",
+    "ex": "저는 가방을 내려놓아요.",
+    "exEn": "I set down the bag."
+  },
+  {
+    "ko": "줍다",
+    "rom": "jupda",
+    "en": "to pick up (from ground)",
+    "usage": "Action verb: typically takes an object with 을/를. ㅂ-irregular: drop ㅂ from '줍', add 우 + 어요 (워요) → 주워요.",
+    "ex": "저는 쓰레기를 주워요.",
+    "exEn": "I pick up (from ground) trash.",
+    "irr": "b"
+  },
+  {
+    "ko": "걸다",
+    "rom": "geolda",
+    "en": "to hang, to make (a phone call)",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 걸어요.",
+    "ex": "저는 전화를 걸어요.",
+    "exEn": "I hang a call."
+  },
+  {
+    "ko": "매다",
+    "rom": "maeda",
+    "en": "to tie, to fasten",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '매' merges with 아/어 → 매요.",
+    "ex": "저는 벨트를 매요.",
+    "exEn": "I tie the belt."
+  },
+  {
+    "ko": "묶다",
+    "rom": "mukda",
+    "en": "to tie up, to bind",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 묶어요.",
+    "ex": "저는 머리를 묶어요.",
+    "exEn": "I tie up hair."
+  },
+  {
+    "ko": "잠그다",
+    "rom": "jamgeuda",
+    "en": "to lock",
+    "usage": "Action verb: typically takes an object with 을/를. ㅡ-drop rule: drop ㅡ and attach 아 based on preceding vowel → 잠가요.",
+    "ex": "저는 문을 잠가요.",
+    "exEn": "I lock the door.",
+    "irr": "eu"
+  },
+  {
+    "ko": "두드리다",
+    "rom": "dudeurida",
+    "en": "to knock, to tap",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 두드려요.",
+    "ex": "저는 문을 두드려요.",
+    "exEn": "I knock the door."
+  },
+  {
+    "ko": "지키다",
+    "rom": "jikida",
+    "en": "to protect, to keep (a promise/rule)",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 지켜요.",
+    "ex": "저는 약속을 지켜요.",
+    "exEn": "I protect a promise."
+  },
+  {
+    "ko": "피하다",
+    "rom": "pihada",
+    "en": "to avoid",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 피해요.",
+    "ex": "저는 비를 피해요.",
+    "exEn": "I avoid the rain.",
+    "irr": "hada"
+  },
+  {
+    "ko": "숨다",
+    "rom": "sumda",
+    "en": "to hide (oneself)",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is dark (other): attach 어요 → 숨어요.",
+    "ex": "저는 오늘 숨어요.",
+    "exEn": "Today I hide (oneself)."
+  },
+  {
+    "ko": "숨기다",
+    "rom": "sumgida",
+    "en": "to hide (something)",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅣ + 어 contracts to ㅕ → 숨겨요.",
+    "ex": "저는 비밀을 숨겨요.",
+    "exEn": "I hide (something) a secret."
+  },
+  {
+    "ko": "찾아가다",
+    "rom": "chatagada",
+    "en": "to go visit, to go find",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '가' merges with 아/어 → 찾아가요.",
+    "ex": "저는 선생님을 찾아가요.",
+    "exEn": "I go visit the teacher."
+  },
+  {
+    "ko": "데려가다",
+    "rom": "deryeogada",
+    "en": "to take (someone) along",
+    "usage": "Action verb: typically takes an object with 을/를. Open vowel on '가' merges with 아/어 → 데려가요.",
+    "ex": "저는 강아지를 데려가요.",
+    "exEn": "I take (someone) along the puppy."
+  },
+  {
+    "ko": "데려오다",
+    "rom": "deryeooda",
+    "en": "to bring (someone) along",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅗ + 아 contracts to ㅘ → 데려와요.",
+    "ex": "저는 친구를 데려와요.",
+    "exEn": "I bring (someone) along a friend."
+  },
+  {
+    "ko": "기르다",
+    "rom": "gireuda",
+    "en": "to raise, to grow (pet/plant)",
+    "usage": "Action verb: typically takes an object with 을/를. 르-irregular: drop ㅡ, add ㄹ to '기', attach 러요 → 길러요.",
+    "ex": "저는 고양이를 길러요.",
+    "exEn": "I raise a cat.",
+    "irr": "reu"
+  },
+  {
+    "ko": "키우다",
+    "rom": "kiuda",
+    "en": "to raise, to nurture",
+    "usage": "Action verb: typically takes an object with 을/를. Vowel ㅜ + 어 contracts to ㅝ → 키워요.",
+    "ex": "저는 강아지를 키워요.",
+    "exEn": "I raise a puppy."
+  },
+  {
+    "ko": "심다",
+    "rom": "simda",
+    "en": "to plant",
+    "usage": "Action verb: typically takes an object with 을/를. Stem vowel is dark (other): attach 어요 → 심어요.",
+    "ex": "저는 나무를 심어요.",
+    "exEn": "I plant a tree."
+  },
+  {
+    "ko": "피다",
+    "rom": "pida",
+    "en": "to bloom",
+    "usage": "Verb: conjugate the stem before attaching endings. Vowel ㅣ + 어 contracts to ㅕ → 펴요.",
+    "ex": "저는 오늘 펴요.",
+    "exEn": "Today I bloom."
+  },
+  {
+    "ko": "흐르다",
+    "rom": "heureuda",
+    "en": "to flow, to pass",
+    "usage": "Verb: conjugate the stem before attaching endings. 르-irregular: drop ㅡ, add ㄹ to '흐', attach 러요 → 흘러요.",
+    "ex": "저는 오늘 흘러요.",
+    "exEn": "Today I flow.",
+    "irr": "reu"
+  },
+  {
+    "ko": "불다",
+    "rom": "bulda",
+    "en": "to blow (wind)",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is dark (other): attach 어요 → 불어요.",
+    "ex": "저는 오늘 불어요.",
+    "exEn": "Today I blow (wind)."
+  },
+  {
+    "ko": "오르다",
+    "rom": "oreuda",
+    "en": "to rise, to climb",
+    "usage": "Verb: conjugate the stem before attaching endings. 르-irregular: drop ㅡ, add ㄹ to '오', attach 라요 → 올라요.",
+    "ex": "저는 오늘 올라요.",
+    "exEn": "Today I rise.",
+    "irr": "reu"
+  },
+  {
+    "ko": "녹다",
+    "rom": "nokda",
+    "en": "to melt",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 녹아요.",
+    "ex": "저는 오늘 녹아요.",
+    "exEn": "Today I melt."
+  },
+  {
+    "ko": "얼다",
+    "rom": "eolda",
+    "en": "to freeze",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is dark (other): attach 어요 → 얼어요.",
+    "ex": "저는 오늘 얼어요.",
+    "exEn": "Today I freeze."
+  },
+  {
+    "ko": "마르다",
+    "rom": "mareuda",
+    "en": "to dry, to become thin",
+    "usage": "Verb: conjugate the stem before attaching endings. 르-irregular: drop ㅡ, add ㄹ to '마', attach 라요 → 말라요.",
+    "ex": "저는 오늘 말라요.",
+    "exEn": "Today I dry.",
+    "irr": "reu"
+  },
+  {
+    "ko": "젖다",
+    "rom": "jeotda",
+    "en": "to get wet",
+    "usage": "Verb: conjugate the stem before attaching endings. Stem vowel is dark (other): attach 어요 → 젖어요.",
+    "ex": "저는 오늘 젖어요.",
+    "exEn": "Today I get wet."
+  },
+  {
+    "ko": "타오르다",
+    "rom": "taoreuda",
+    "en": "to burn up, to flare up",
+    "usage": "Verb: conjugate the stem before attaching endings. 르-irregular: drop ㅡ, add ㄹ to '오', attach 라요 → 타올라요.",
+    "ex": "저는 오늘 타올라요.",
+    "exEn": "Today I burn up.",
+    "irr": "reu"
+  },
+  {
+    "ko": "출근하다",
+    "rom": "chulgeunhada",
+    "en": "to go to work, to commute",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 출근해요.",
+    "ex": "저는 오늘 출근해요.",
+    "exEn": "Today I go to work.",
+    "irr": "hada"
+  },
+  {
+    "ko": "퇴근하다",
+    "rom": "toegeunhada",
+    "en": "to leave work, to get off work",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 퇴근해요.",
+    "ex": "저는 오늘 퇴근해요.",
+    "exEn": "Today I leave work.",
+    "irr": "hada"
+  },
+  {
+    "ko": "졸업하다",
+    "rom": "joreophada",
+    "en": "to graduate",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 졸업해요.",
+    "ex": "저는 오늘 졸업해요.",
+    "exEn": "Today I graduate.",
+    "irr": "hada"
+  },
+  {
+    "ko": "입학하다",
+    "rom": "iphakhada",
+    "en": "to enter school, to matriculate",
+    "usage": "Verb: conjugate the stem before attaching endings. 하다 rule: 하 becomes 해 + 요 → 입학해요.",
+    "ex": "저는 오늘 입학해요.",
+    "exEn": "Today I enter school.",
+    "irr": "hada"
+  },
+  {
+    "ko": "검색하다",
+    "rom": "geomsaekhada",
+    "en": "to search (online)",
+    "usage": "Action verb: typically takes an object with 을/를. 하다 rule: 하 becomes 해 + 요 → 검색해요.",
+    "ex": "저는 정보를 검색해요.",
+    "exEn": "I search (online) information.",
+    "irr": "hada"
+  }
+]

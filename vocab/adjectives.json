@@ -1,0 +1,1755 @@
+[
+  {
+    "ko": "좋다",
+    "rom": "jotda",
+    "en": "to be good, nice",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 좋아요.",
+    "ex": "오늘 날씨가 좋아요.",
+    "exEn": "Today's weather is good."
+  },
+  {
+    "ko": "나쁘다",
+    "rom": "nappeuda",
+    "en": "to be bad",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅡ-drop rule: drop ㅡ and attach 아 based on preceding vowel → 나빠요.",
+    "ex": "오늘 기분이 나빠요.",
+    "exEn": "Today's mood is bad.",
+    "irr": "eu"
+  },
+  {
+    "ko": "크다",
+    "rom": "keuda",
+    "en": "to be big, large, tall",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅡ-drop rule: drop ㅡ and attach 어 based on preceding vowel → 커요.",
+    "ex": "이 방이 커요.",
+    "exEn": "This room is big.",
+    "irr": "eu"
+  },
+  {
+    "ko": "작다",
+    "rom": "jakda",
+    "en": "to be small, little",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 작아요.",
+    "ex": "이 가방이 작아요.",
+    "exEn": "This bag is small."
+  },
+  {
+    "ko": "많다",
+    "rom": "manda",
+    "en": "to be many, much",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 많아요.",
+    "ex": "여기에 사람이 많아요.",
+    "exEn": "People here is many."
+  },
+  {
+    "ko": "적다",
+    "rom": "jeokda",
+    "en": "to be few, little",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 적어요.",
+    "ex": "시간이 적어요.",
+    "exEn": "Time is few."
+  },
+  {
+    "ko": "길다",
+    "rom": "gilda",
+    "en": "to be long",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 길어요.",
+    "ex": "이 길이 길어요.",
+    "exEn": "This road is long."
+  },
+  {
+    "ko": "짧다",
+    "rom": "jjalda",
+    "en": "to be short (length)",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 짧아요.",
+    "ex": "이 바지가 짧아요.",
+    "exEn": "These pants is short (length)."
+  },
+  {
+    "ko": "높다",
+    "rom": "nopda",
+    "en": "to be high, tall",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 높아요.",
+    "ex": "저 산이 높아요.",
+    "exEn": "That mountain is high."
+  },
+  {
+    "ko": "낮다",
+    "rom": "natda",
+    "en": "to be low",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 낮아요.",
+    "ex": "온도가 낮아요.",
+    "exEn": "The temperature is low."
+  },
+  {
+    "ko": "넓다",
+    "rom": "neolda",
+    "en": "to be wide, spacious",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 넓어요.",
+    "ex": "거실이 넓어요.",
+    "exEn": "The living room is wide."
+  },
+  {
+    "ko": "좁다",
+    "rom": "jopda",
+    "en": "to be narrow, tight",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 좁아요.",
+    "ex": "이 골목이 좁아요.",
+    "exEn": "This alley is narrow."
+  },
+  {
+    "ko": "멀다",
+    "rom": "meolda",
+    "en": "to be far",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 멀어요.",
+    "ex": "공항이 멀어요.",
+    "exEn": "The airport is far."
+  },
+  {
+    "ko": "가깝다",
+    "rom": "gakkapda",
+    "en": "to be close, near",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '깝', add 우 + 어요 (워요) → 가까워요.",
+    "ex": "지하철역이 가까워요.",
+    "exEn": "The subway station is close.",
+    "irr": "b"
+  },
+  {
+    "ko": "빠르다",
+    "rom": "ppareuda",
+    "en": "to be fast, quick",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 르-irregular: drop ㅡ, add ㄹ to '빠', attach 라요 → 빨라요.",
+    "ex": "이 기차가 빨라요.",
+    "exEn": "This train is fast.",
+    "irr": "reu"
+  },
+  {
+    "ko": "느리다",
+    "rom": "neurida",
+    "en": "to be slow",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Vowel ㅣ + 어 contracts to ㅕ → 느려요.",
+    "ex": "인터넷이 느려요.",
+    "exEn": "The internet is slow."
+  },
+  {
+    "ko": "비싸다",
+    "rom": "bissada",
+    "en": "to be expensive",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Open vowel on '싸' merges with 아/어 → 비싸요.",
+    "ex": "이 코트가 비싸요.",
+    "exEn": "This coat is expensive."
+  },
+  {
+    "ko": "싸다",
+    "rom": "ssada",
+    "en": "to be cheap, inexpensive",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Open vowel on '싸' merges with 아/어 → 싸요.",
+    "ex": "이 과일이 싸요.",
+    "exEn": "This fruit is cheap."
+  },
+  {
+    "ko": "어렵다",
+    "rom": "eoryeopda",
+    "en": "to be difficult, hard",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '렵', add 우 + 어요 (워요) → 어려워요.",
+    "ex": "이 문제가 어려워요.",
+    "exEn": "This problem is difficult.",
+    "irr": "b"
+  },
+  {
+    "ko": "쉽다",
+    "rom": "swipda",
+    "en": "to be easy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '쉽', add 우 + 어요 (워요) → 쉬워요.",
+    "ex": "이 시험이 쉬워요.",
+    "exEn": "This exam is easy.",
+    "irr": "b"
+  },
+  {
+    "ko": "재미있다",
+    "rom": "jaemiitda",
+    "en": "to be fun, interesting",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 재미있어요.",
+    "ex": "이 영화가 재미있어요.",
+    "exEn": "This movie is fun."
+  },
+  {
+    "ko": "재미없다",
+    "rom": "jaemieopda",
+    "en": "to be boring, not fun",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 재미없어요.",
+    "ex": "이 책이 재미없어요.",
+    "exEn": "This book is boring."
+  },
+  {
+    "ko": "맛있다",
+    "rom": "masitda",
+    "en": "to be delicious, tasty",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 맛있어요.",
+    "ex": "한국 음식이 맛있어요.",
+    "exEn": "Korean food is delicious."
+  },
+  {
+    "ko": "맛없다",
+    "rom": "maseopda",
+    "en": "to be tasteless, not delicious",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 맛없어요.",
+    "ex": "이 커피가 맛없어요.",
+    "exEn": "This coffee is tasteless."
+  },
+  {
+    "ko": "예쁘다",
+    "rom": "yeppeuda",
+    "en": "to be pretty",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅡ-drop rule: drop ㅡ and attach 어 based on preceding vowel → 예뻐요.",
+    "ex": "저 꽃이 예뻐요.",
+    "exEn": "That flower is pretty.",
+    "irr": "eu"
+  },
+  {
+    "ko": "아름답다",
+    "rom": "areumdapda",
+    "en": "to be beautiful",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '답', add 우 + 어요 (워요) → 아름다워요.",
+    "ex": "바다가 아름다워요.",
+    "exEn": "The sea is beautiful.",
+    "irr": "b"
+  },
+  {
+    "ko": "멋있다",
+    "rom": "meositda",
+    "en": "to be cool, stylish",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 멋있어요.",
+    "ex": "저 건물이 멋있어요.",
+    "exEn": "That building is cool."
+  },
+  {
+    "ko": "귀엽다",
+    "rom": "gwiyeopda",
+    "en": "to be cute",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '엽', add 우 + 어요 (워요) → 귀여워요.",
+    "ex": "강아지가 귀여워요.",
+    "exEn": "The puppy is cute.",
+    "irr": "b"
+  },
+  {
+    "ko": "덥다",
+    "rom": "deopda",
+    "en": "to be hot (weather)",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '덥', add 우 + 어요 (워요) → 더워요.",
+    "ex": "오늘 날씨가 더워요.",
+    "exEn": "Today's weather is hot (weather).",
+    "irr": "b"
+  },
+  {
+    "ko": "춥다",
+    "rom": "chupda",
+    "en": "to be cold (weather)",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '춥', add 우 + 어요 (워요) → 추워요.",
+    "ex": "겨울 날씨가 추워요.",
+    "exEn": "Winter weather is cold (weather).",
+    "irr": "b"
+  },
+  {
+    "ko": "따뜻하다",
+    "rom": "ttatteuthada",
+    "en": "to be warm",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 따뜻해요.",
+    "ex": "봄 바람이 따뜻해요.",
+    "exEn": "The spring breeze is warm.",
+    "irr": "hada"
+  },
+  {
+    "ko": "시원하다",
+    "rom": "siwonhada",
+    "en": "to be cool, refreshing",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 시원해요.",
+    "ex": "차가운 물이 시원해요.",
+    "exEn": "Cold water is cool.",
+    "irr": "hada"
+  },
+  {
+    "ko": "뜨겁다",
+    "rom": "tteugeopda",
+    "en": "to be hot (to the touch)",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '겁', add 우 + 어요 (워요) → 뜨거워요.",
+    "ex": "이 국이 뜨거워요.",
+    "exEn": "This soup is hot (to the touch).",
+    "irr": "b"
+  },
+  {
+    "ko": "차갑다",
+    "rom": "chagapda",
+    "en": "to be cold (to the touch)",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '갑', add 우 + 어요 (워요) → 차가워요.",
+    "ex": "얼음이 차가워요.",
+    "exEn": "The ice is cold (to the touch).",
+    "irr": "b"
+  },
+  {
+    "ko": "바쁘다",
+    "rom": "bappeuda",
+    "en": "to be busy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅡ-drop rule: drop ㅡ and attach 아 based on preceding vowel → 바빠요.",
+    "ex": "요즘 제가 바빠요.",
+    "exEn": "Lately I am busy.",
+    "irr": "eu"
+  },
+  {
+    "ko": "한가하다",
+    "rom": "hangahada",
+    "en": "to be free, not busy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 한가해요.",
+    "ex": "이번 주말에 한가해요.",
+    "exEn": "This weekend is free.",
+    "irr": "hada"
+  },
+  {
+    "ko": "피곤하다",
+    "rom": "pigonhada",
+    "en": "to be tired, exhausted",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 피곤해요.",
+    "ex": "오늘 조금 피곤해요.",
+    "exEn": "Today I am tired.",
+    "irr": "hada"
+  },
+  {
+    "ko": "아프다",
+    "rom": "apeuda",
+    "en": "to be sick, painful",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅡ-drop rule: drop ㅡ and attach 아 based on preceding vowel → 아파요.",
+    "ex": "머리가 아파요.",
+    "exEn": "My head is sick.",
+    "irr": "eu"
+  },
+  {
+    "ko": "건강하다",
+    "rom": "geonganghada",
+    "en": "to be healthy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 건강해요.",
+    "ex": "우리 할머니가 건강해요.",
+    "exEn": "My grandmother is healthy.",
+    "irr": "hada"
+  },
+  {
+    "ko": "행복하다",
+    "rom": "haengbokhada",
+    "en": "to be happy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 행복해요.",
+    "ex": "저는 지금 행복해요.",
+    "exEn": "Right now I am happy.",
+    "irr": "hada"
+  },
+  {
+    "ko": "기쁘다",
+    "rom": "gippeuda",
+    "en": "to be glad, joyful",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅡ-drop rule: drop ㅡ and attach 어 based on preceding vowel → 기뻐요.",
+    "ex": "만나서 정말 기뻐요.",
+    "exEn": "I am so glad to meet you (glad).",
+    "irr": "eu"
+  },
+  {
+    "ko": "슬프다",
+    "rom": "seulpeuda",
+    "en": "to be sad",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅡ-drop rule: drop ㅡ and attach 어 based on preceding vowel → 슬퍼요.",
+    "ex": "이 영화가 슬퍼요.",
+    "exEn": "This movie is sad.",
+    "irr": "eu"
+  },
+  {
+    "ko": "즐겁다",
+    "rom": "jeulgeopda",
+    "en": "to be enjoyable, pleasant",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '겁', add 우 + 어요 (워요) → 즐거워요.",
+    "ex": "여행이 즐거워요.",
+    "exEn": "The trip is enjoyable.",
+    "irr": "b"
+  },
+  {
+    "ko": "심심하다",
+    "rom": "simsimhada",
+    "en": "to be bored",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 심심해요.",
+    "ex": "집에 있어서 심심해요.",
+    "exEn": "Staying at home, I am bored.",
+    "irr": "hada"
+  },
+  {
+    "ko": "외롭다",
+    "rom": "oeropda",
+    "en": "to be lonely",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '롭', add 우 + 어요 (워요) → 외로워요.",
+    "ex": "혼자 있어서 외로워요.",
+    "exEn": "Being alone, I am lonely.",
+    "irr": "b"
+  },
+  {
+    "ko": "무섭다",
+    "rom": "museopda",
+    "en": "to be scary, afraid",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '섭', add 우 + 어요 (워요) → 무서워요.",
+    "ex": "어두운 밤이 무서워요.",
+    "exEn": "The dark night is scary.",
+    "irr": "b"
+  },
+  {
+    "ko": "고맙다",
+    "rom": "gomapda",
+    "en": "to be thankful, grateful",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '맙', add 우 + 어요 (워요) → 고마워요.",
+    "ex": "도와줘서 정말 고마워요.",
+    "exEn": "Thank you so much for helping (thankful).",
+    "irr": "b"
+  },
+  {
+    "ko": "미안하다",
+    "rom": "mianhada",
+    "en": "to be sorry",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 미안해요.",
+    "ex": "늦어서 정말 미안해요.",
+    "exEn": "I am really sorry for being late (sorry).",
+    "irr": "hada"
+  },
+  {
+    "ko": "괜찮다",
+    "rom": "gwaenchanda",
+    "en": "to be okay, fine",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 괜찮아요.",
+    "ex": "저는 정말 괜찮아요.",
+    "exEn": "I am okay."
+  },
+  {
+    "ko": "중요하다",
+    "rom": "jungyohada",
+    "en": "to be important",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 중요해요.",
+    "ex": "이 약속이 중요해요.",
+    "exEn": "This appointment is important.",
+    "irr": "hada"
+  },
+  {
+    "ko": "필요하다",
+    "rom": "piryohada",
+    "en": "to be necessary, needed",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 필요해요.",
+    "ex": "시간이 필요해요.",
+    "exEn": "Time is necessary.",
+    "irr": "hada"
+  },
+  {
+    "ko": "가능하다",
+    "rom": "ganeunghada",
+    "en": "to be possible",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 가능해요.",
+    "ex": "내일 만남이 가능해요.",
+    "exEn": "Meeting tomorrow is possible.",
+    "irr": "hada"
+  },
+  {
+    "ko": "불가능하다",
+    "rom": "bulganeunghada",
+    "en": "to be impossible",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 불가능해요.",
+    "ex": "그 일이 불가능해요.",
+    "exEn": "That task is impossible.",
+    "irr": "hada"
+  },
+  {
+    "ko": "편하다",
+    "rom": "pyeonhada",
+    "en": "to be comfortable",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 편해요.",
+    "ex": "이 의자가 편해요.",
+    "exEn": "This chair is comfortable.",
+    "irr": "hada"
+  },
+  {
+    "ko": "불편하다",
+    "rom": "bulpyeonhada",
+    "en": "to be uncomfortable, inconvenient",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 불편해요.",
+    "ex": "이 신발이 불편해요.",
+    "exEn": "These shoes is uncomfortable.",
+    "irr": "hada"
+  },
+  {
+    "ko": "편리하다",
+    "rom": "pyeonrihada",
+    "en": "to be convenient",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 편리해요.",
+    "ex": "지하철이 편리해요.",
+    "exEn": "The subway is convenient.",
+    "irr": "hada"
+  },
+  {
+    "ko": "안전하다",
+    "rom": "anjeonhada",
+    "en": "to be safe",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 안전해요.",
+    "ex": "이 동네가 안전해요.",
+    "exEn": "This neighborhood is safe.",
+    "irr": "hada"
+  },
+  {
+    "ko": "위험하다",
+    "rom": "wiheomhada",
+    "en": "to be dangerous",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 위험해요.",
+    "ex": "밤길이 위험해요.",
+    "exEn": "The road at night is dangerous.",
+    "irr": "hada"
+  },
+  {
+    "ko": "깨끗하다",
+    "rom": "kkaekkeuthada",
+    "en": "to be clean",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 깨끗해요.",
+    "ex": "방이 깨끗해요.",
+    "exEn": "The room is clean.",
+    "irr": "hada"
+  },
+  {
+    "ko": "더럽다",
+    "rom": "deoreopda",
+    "en": "to be dirty",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '럽', add 우 + 어요 (워요) → 더러워요.",
+    "ex": "신발이 더러워요.",
+    "exEn": "The shoes is dirty.",
+    "irr": "b"
+  },
+  {
+    "ko": "조용하다",
+    "rom": "joyonghada",
+    "en": "to be quiet",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 조용해요.",
+    "ex": "도서관이 조용해요.",
+    "exEn": "The library is quiet.",
+    "irr": "hada"
+  },
+  {
+    "ko": "시끄럽다",
+    "rom": "sikkeureopda",
+    "en": "to be noisy, loud",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '럽', add 우 + 어요 (워요) → 시끄러워요.",
+    "ex": "밖이 시끄러워요.",
+    "exEn": "Outside is noisy.",
+    "irr": "b"
+  },
+  {
+    "ko": "밝다",
+    "rom": "bakda",
+    "en": "to be bright",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 밝아요.",
+    "ex": "이 방이 밝아요.",
+    "exEn": "This room is bright."
+  },
+  {
+    "ko": "어둡다",
+    "rom": "eodupda",
+    "en": "to be dark",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '둡', add 우 + 어요 (워요) → 어두워요.",
+    "ex": "하늘이 어두워요.",
+    "exEn": "The sky is dark.",
+    "irr": "b"
+  },
+  {
+    "ko": "무겁다",
+    "rom": "mugeopda",
+    "en": "to be heavy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '겁', add 우 + 어요 (워요) → 무거워요.",
+    "ex": "이 상자가 무거워요.",
+    "exEn": "This box is heavy.",
+    "irr": "b"
+  },
+  {
+    "ko": "가볍다",
+    "rom": "gabyeopda",
+    "en": "to be light (weight)",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '볍', add 우 + 어요 (워요) → 가벼워요.",
+    "ex": "이 가방이 가벼워요.",
+    "exEn": "This bag is light (weight).",
+    "irr": "b"
+  },
+  {
+    "ko": "두껍다",
+    "rom": "dukkeopda",
+    "en": "to be thick",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '껍', add 우 + 어요 (워요) → 두꺼워요.",
+    "ex": "이 책이 두꺼워요.",
+    "exEn": "This book is thick.",
+    "irr": "b"
+  },
+  {
+    "ko": "얇다",
+    "rom": "yalda",
+    "en": "to be thin (flat object)",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅑ/ㅗ): attach 아요 → 얇아요.",
+    "ex": "이 종이가 얇아요.",
+    "exEn": "This paper is thin (flat object)."
+  },
+  {
+    "ko": "굵다",
+    "rom": "gukda",
+    "en": "to be thick (cylindrical)",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 굵어요.",
+    "ex": "나무가 굵어요.",
+    "exEn": "The tree trunk is thick (cylindrical)."
+  },
+  {
+    "ko": "가늘다",
+    "rom": "ganeulda",
+    "en": "to be thin, slender",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 가늘어요.",
+    "ex": "손가락이 가늘어요.",
+    "exEn": "The fingers is thin."
+  },
+  {
+    "ko": "깊다",
+    "rom": "gipda",
+    "en": "to be deep",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 깊어요.",
+    "ex": "이 호수가 깊어요.",
+    "exEn": "This lake is deep."
+  },
+  {
+    "ko": "얕다",
+    "rom": "yatda",
+    "en": "to be shallow",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅑ/ㅗ): attach 아요 → 얕아요.",
+    "ex": "이 강이 얕아요.",
+    "exEn": "This river is shallow."
+  },
+  {
+    "ko": "단단하다",
+    "rom": "dandanhada",
+    "en": "to be hard, solid",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 단단해요.",
+    "ex": "이 돌이 단단해요.",
+    "exEn": "This stone is hard.",
+    "irr": "hada"
+  },
+  {
+    "ko": "딱딱하다",
+    "rom": "ttakttakhada",
+    "en": "to be hard, stiff",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 딱딱해요.",
+    "ex": "이 빵이 딱딱해요.",
+    "exEn": "This bread is hard.",
+    "irr": "hada"
+  },
+  {
+    "ko": "부드럽다",
+    "rom": "budeureopda",
+    "en": "to be soft, gentle",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '럽', add 우 + 어요 (워요) → 부드러워요.",
+    "ex": "이 이불이 부드러워요.",
+    "exEn": "This blanket is soft.",
+    "irr": "b"
+  },
+  {
+    "ko": "말랑하다",
+    "rom": "malranghada",
+    "en": "to be soft, squishy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 말랑해요.",
+    "ex": "이 떡이 말랑해요.",
+    "exEn": "This rice cake is soft.",
+    "irr": "hada"
+  },
+  {
+    "ko": "거칠다",
+    "rom": "geochilda",
+    "en": "to be rough",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 거칠어요.",
+    "ex": "피부가 거칠어요.",
+    "exEn": "The skin is rough."
+  },
+  {
+    "ko": "매끄럽다",
+    "rom": "maekkeureopda",
+    "en": "to be smooth, sleek",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '럽', add 우 + 어요 (워요) → 매끄러워요.",
+    "ex": "바닥이 매끄러워요.",
+    "exEn": "The floor is smooth.",
+    "irr": "b"
+  },
+  {
+    "ko": "맵다",
+    "rom": "maepda",
+    "en": "to be spicy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '맵', add 우 + 어요 (워요) → 매워요.",
+    "ex": "이 김치가 매워요.",
+    "exEn": "This kimchi is spicy.",
+    "irr": "b"
+  },
+  {
+    "ko": "달다",
+    "rom": "dalda",
+    "en": "to be sweet",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 달아요.",
+    "ex": "이 케이크가 달아요.",
+    "exEn": "This cake is sweet."
+  },
+  {
+    "ko": "짜다",
+    "rom": "jjada",
+    "en": "to be salty",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Open vowel on '짜' merges with 아/어 → 짜요.",
+    "ex": "이 찌개가 짜요.",
+    "exEn": "This stew is salty."
+  },
+  {
+    "ko": "시다",
+    "rom": "sida",
+    "en": "to be sour",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Vowel ㅣ + 어 contracts to ㅕ → 셔요.",
+    "ex": "이 귤이 셔요.",
+    "exEn": "This tangerine is sour."
+  },
+  {
+    "ko": "진하다",
+    "rom": "jinhada",
+    "en": "to be strong, rich (flavor/color)",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 진해요.",
+    "ex": "이 커피가 진해요.",
+    "exEn": "This coffee is strong.",
+    "irr": "hada"
+  },
+  {
+    "ko": "싱겁다",
+    "rom": "singgeopda",
+    "en": "to be bland, not salty enough",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '겁', add 우 + 어요 (워요) → 싱거워요.",
+    "ex": "이 국이 싱거워요.",
+    "exEn": "This soup is bland.",
+    "irr": "b"
+  },
+  {
+    "ko": "고소하다",
+    "rom": "gosohada",
+    "en": "to be nutty, savory",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 고소해요.",
+    "ex": "이 빵이 고소해요.",
+    "exEn": "This bread is nutty.",
+    "irr": "hada"
+  },
+  {
+    "ko": "담백하다",
+    "rom": "dambaekhada",
+    "en": "to be mild, light (taste)",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 담백해요.",
+    "ex": "이 요리가 담백해요.",
+    "exEn": "This dish is mild.",
+    "irr": "hada"
+  },
+  {
+    "ko": "신선하다",
+    "rom": "sinseonhada",
+    "en": "to be fresh",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 신선해요.",
+    "ex": "이 채소가 신선해요.",
+    "exEn": "These vegetables is fresh.",
+    "irr": "hada"
+  },
+  {
+    "ko": "배고프다",
+    "rom": "baegopeuda",
+    "en": "to be hungry",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅡ-drop rule: drop ㅡ and attach 아 based on preceding vowel → 배고파요.",
+    "ex": "지금 너무 배고파요.",
+    "exEn": "Right now I am hungry.",
+    "irr": "eu"
+  },
+  {
+    "ko": "배부르다",
+    "rom": "baebureuda",
+    "en": "to be full (stomach)",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 르-irregular: drop ㅡ, add ㄹ to '부', attach 러요 → 배불러요.",
+    "ex": "밥을 먹어서 배불러요.",
+    "exEn": "After eating, I am full (stomach).",
+    "irr": "reu"
+  },
+  {
+    "ko": "목마르다",
+    "rom": "mokmareuda",
+    "en": "to be thirsty",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 르-irregular: drop ㅡ, add ㄹ to '마', attach 라요 → 목말라요.",
+    "ex": "운동해서 목말라요.",
+    "exEn": "After exercising, I am thirsty.",
+    "irr": "reu"
+  },
+  {
+    "ko": "졸리다",
+    "rom": "jolrida",
+    "en": "to be sleepy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Vowel ㅣ + 어 contracts to ㅕ → 졸려요.",
+    "ex": "밤이 늦어서 졸려요.",
+    "exEn": "It is late so I am sleepy."
+  },
+  {
+    "ko": "친절하다",
+    "rom": "chinjeolhada",
+    "en": "to be kind, friendly",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 친절해요.",
+    "ex": "선생님이 친절해요.",
+    "exEn": "The teacher is kind.",
+    "irr": "hada"
+  },
+  {
+    "ko": "착하다",
+    "rom": "chakhada",
+    "en": "to be kind-hearted, nice",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 착해요.",
+    "ex": "그 친구가 착해요.",
+    "exEn": "That friend is kind-hearted.",
+    "irr": "hada"
+  },
+  {
+    "ko": "똑똑하다",
+    "rom": "ttokttokhada",
+    "en": "to be smart, intelligent",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 똑똑해요.",
+    "ex": "그 학생이 똑똑해요.",
+    "exEn": "That student is smart.",
+    "irr": "hada"
+  },
+  {
+    "ko": "현명하다",
+    "rom": "hyeonmyeonghada",
+    "en": "to be wise",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 현명해요.",
+    "ex": "할아버지가 현명해요.",
+    "exEn": "Grandfather is wise.",
+    "irr": "hada"
+  },
+  {
+    "ko": "부지런하다",
+    "rom": "bujireonhada",
+    "en": "to be diligent, hardworking",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 부지런해요.",
+    "ex": "동생이 부지런해요.",
+    "exEn": "My younger sibling is diligent.",
+    "irr": "hada"
+  },
+  {
+    "ko": "게으르다",
+    "rom": "geeureuda",
+    "en": "to be lazy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 르-irregular: drop ㅡ, add ㄹ to '으', attach 러요 → 게을러요.",
+    "ex": "주말에 제가 게을러요.",
+    "exEn": "On weekends I am lazy.",
+    "irr": "reu"
+  },
+  {
+    "ko": "성실하다",
+    "rom": "seongsilhada",
+    "en": "to be sincere, earnest",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 성실해요.",
+    "ex": "그 직원이 성실해요.",
+    "exEn": "That employee is sincere.",
+    "irr": "hada"
+  },
+  {
+    "ko": "솔직하다",
+    "rom": "soljikhada",
+    "en": "to be honest, frank",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 솔직해요.",
+    "ex": "그 사람의 말이 솔직해요.",
+    "exEn": "That person's words is honest.",
+    "irr": "hada"
+  },
+  {
+    "ko": "정직하다",
+    "rom": "jeongjikhada",
+    "en": "to be honest, upright",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 정직해요.",
+    "ex": "그 사람이 정직해요.",
+    "exEn": "That person is honest.",
+    "irr": "hada"
+  },
+  {
+    "ko": "용감하다",
+    "rom": "yonggamhada",
+    "en": "to be brave, courageous",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 용감해요.",
+    "ex": "그 아이가 용감해요.",
+    "exEn": "That child is brave.",
+    "irr": "hada"
+  },
+  {
+    "ko": "조심스럽다",
+    "rom": "josimseureopda",
+    "en": "to be careful, cautious",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '럽', add 우 + 어요 (워요) → 조심스러워요.",
+    "ex": "그 사람이 조심스러워요.",
+    "exEn": "That person is careful.",
+    "irr": "b"
+  },
+  {
+    "ko": "꼼꼼하다",
+    "rom": "kkomkkomhada",
+    "en": "to be meticulous, thorough",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 꼼꼼해요.",
+    "ex": "친구 성격이 꼼꼼해요.",
+    "exEn": "My friend's personality is meticulous.",
+    "irr": "hada"
+  },
+  {
+    "ko": "다정하다",
+    "rom": "dajeonghada",
+    "en": "to be affectionate, warm",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 다정해요.",
+    "ex": "목소리가 다정해요.",
+    "exEn": "The voice is affectionate.",
+    "irr": "hada"
+  },
+  {
+    "ko": "활발하다",
+    "rom": "hwalbalhada",
+    "en": "to be lively, active",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 활발해요.",
+    "ex": "우리 강아지가 활발해요.",
+    "exEn": "Our puppy is lively.",
+    "irr": "hada"
+  },
+  {
+    "ko": "소심하다",
+    "rom": "sosimhada",
+    "en": "to be timid, shy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 소심해요.",
+    "ex": "성격이 조금 소심해요.",
+    "exEn": "Personality is a bit (timid).",
+    "irr": "hada"
+  },
+  {
+    "ko": "수줍다",
+    "rom": "sujupda",
+    "en": "to be shy, bashful",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 수줍어요.",
+    "ex": "미소가 수줍어요.",
+    "exEn": "The smile is shy."
+  },
+  {
+    "ko": "부끄럽다",
+    "rom": "bukkeureopda",
+    "en": "to be embarrassed, shy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '럽', add 우 + 어요 (워요) → 부끄러워요.",
+    "ex": "실수해서 조금 부끄러워요.",
+    "exEn": "I made a mistake so I am embarrassed.",
+    "irr": "b"
+  },
+  {
+    "ko": "자랑스럽다",
+    "rom": "jarangseureopda",
+    "en": "to be proud",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '럽', add 우 + 어요 (워요) → 자랑스러워요.",
+    "ex": "우리 가족이 자랑스러워요.",
+    "exEn": "Our family is proud.",
+    "irr": "b"
+  },
+  {
+    "ko": "부럽다",
+    "rom": "bureopda",
+    "en": "to be envious, jealous",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '럽', add 우 + 어요 (워요) → 부러워요.",
+    "ex": "친구가 정말 부러워요.",
+    "exEn": "I really envy my friend (envious).",
+    "irr": "b"
+  },
+  {
+    "ko": "그립다",
+    "rom": "geuripda",
+    "en": "to be missed, longed for",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '립', add 우 + 어요 (워요) → 그리워요.",
+    "ex": "고향이 그리워요.",
+    "exEn": "My hometown is missed.",
+    "irr": "b"
+  },
+  {
+    "ko": "반갑다",
+    "rom": "bangapda",
+    "en": "to be glad to see someone",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '갑', add 우 + 어요 (워요) → 반가워요.",
+    "ex": "친구를 만나서 반가워요.",
+    "exEn": "Meeting my friend, I am glad to see someone.",
+    "irr": "b"
+  },
+  {
+    "ko": "안타깝다",
+    "rom": "antakkapda",
+    "en": "to be pitiful, regrettable",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '깝', add 우 + 어요 (워요) → 안타까워요.",
+    "ex": "그 소식이 안타까워요.",
+    "exEn": "That news is pitiful.",
+    "irr": "b"
+  },
+  {
+    "ko": "아쉽다",
+    "rom": "aswipda",
+    "en": "to be regrettable, disappointing",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '쉽', add 우 + 어요 (워요) → 아쉬워요.",
+    "ex": "시간이 짧아서 아쉬워요.",
+    "exEn": "Time was short so it is regrettable.",
+    "irr": "b"
+  },
+  {
+    "ko": "섭섭하다",
+    "rom": "seopseophada",
+    "en": "to be disappointed, sad",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 섭섭해요.",
+    "ex": "헤어져서 조금 섭섭해요.",
+    "exEn": "Parting ways, I am disappointed.",
+    "irr": "hada"
+  },
+  {
+    "ko": "답답하다",
+    "rom": "dapdaphada",
+    "en": "to be frustrated, stuffy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 답답해요.",
+    "ex": "방 공기가 답답해요.",
+    "exEn": "The room air is frustrated.",
+    "irr": "hada"
+  },
+  {
+    "ko": "우울하다",
+    "rom": "uulhada",
+    "en": "to be depressed, gloomy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 우울해요.",
+    "ex": "비가 와서 우울해요.",
+    "exEn": "Because of the rain, I am depressed.",
+    "irr": "hada"
+  },
+  {
+    "ko": "불안하다",
+    "rom": "buranhada",
+    "en": "to be anxious, uneasy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 불안해요.",
+    "ex": "시험 전에 불안해요.",
+    "exEn": "Before the exam, I am anxious.",
+    "irr": "hada"
+  },
+  {
+    "ko": "편안하다",
+    "rom": "pyeonanhada",
+    "en": "to be peaceful, at ease",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 편안해요.",
+    "ex": "집에 있으면 편안해요.",
+    "exEn": "When I am home, I am peaceful.",
+    "irr": "hada"
+  },
+  {
+    "ko": "든든하다",
+    "rom": "deundeunhada",
+    "en": "to be reassuring, filling",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 든든해요.",
+    "ex": "아침을 먹어서 든든해요.",
+    "exEn": "Eating breakfast makes me (reassuring).",
+    "irr": "hada"
+  },
+  {
+    "ko": "상쾌하다",
+    "rom": "sangkwaehada",
+    "en": "to be refreshing, brisk",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 상쾌해요.",
+    "ex": "아침 공기가 상쾌해요.",
+    "exEn": "The morning air is refreshing.",
+    "irr": "hada"
+  },
+  {
+    "ko": "개운하다",
+    "rom": "gaeunhada",
+    "en": "to feel refreshed",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 개운해요.",
+    "ex": "샤워하니까 개운해요.",
+    "exEn": "After showering, I am to feel refreshed.",
+    "irr": "hada"
+  },
+  {
+    "ko": "신나다",
+    "rom": "sinnada",
+    "en": "to be excited, thrilled",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Open vowel on '나' merges with 아/어 → 신나요.",
+    "ex": "여행 생각에 신나요.",
+    "exEn": "Thinking of the trip, I am excited."
+  },
+  {
+    "ko": "신기하다",
+    "rom": "singihada",
+    "en": "to be amazing, fascinating",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 신기해요.",
+    "ex": "이 앱이 신기해요.",
+    "exEn": "This app is amazing.",
+    "irr": "hada"
+  },
+  {
+    "ko": "놀랍다",
+    "rom": "nolrapda",
+    "en": "to be surprising, astonishing",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '랍', add 우 + 어요 (워요) → 놀라워요.",
+    "ex": "그 결과가 놀라워요.",
+    "exEn": "That result is surprising.",
+    "irr": "b"
+  },
+  {
+    "ko": "같다",
+    "rom": "gatda",
+    "en": "to be the same, like",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 같아요.",
+    "ex": "우리 생각이 같아요.",
+    "exEn": "Our thoughts is the same."
+  },
+  {
+    "ko": "다르다",
+    "rom": "dareuda",
+    "en": "to be different",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 르-irregular: drop ㅡ, add ㄹ to '다', attach 라요 → 달라요.",
+    "ex": "문화가 달라요.",
+    "exEn": "The culture is different.",
+    "irr": "reu"
+  },
+  {
+    "ko": "비슷하다",
+    "rom": "biseuthada",
+    "en": "to be similar",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 비슷해요.",
+    "ex": "두 사진이 비슷해요.",
+    "exEn": "The two photos is similar.",
+    "irr": "hada"
+  },
+  {
+    "ko": "똑같다",
+    "rom": "ttokgatda",
+    "en": "to be identical, exactly the same",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 똑같아요.",
+    "ex": "색깔이 똑같아요.",
+    "exEn": "The colors is identical."
+  },
+  {
+    "ko": "새롭다",
+    "rom": "saeropda",
+    "en": "to be new",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '롭', add 우 + 어요 (워요) → 새로워요.",
+    "ex": "이 경험이 새로워요.",
+    "exEn": "This experience is new.",
+    "irr": "b"
+  },
+  {
+    "ko": "오래되다",
+    "rom": "oraedoeda",
+    "en": "to be old (objects/places)",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Vowel ㅚ + 어 contracts to ㅙ → 오래돼요.",
+    "ex": "이 건물이 오래돼요.",
+    "exEn": "This building is old (objects/places)."
+  },
+  {
+    "ko": "젊다",
+    "rom": "jeomda",
+    "en": "to be young",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 젊어요.",
+    "ex": "그 선생님이 젊어요.",
+    "exEn": "That teacher is young."
+  },
+  {
+    "ko": "어리다",
+    "rom": "eorida",
+    "en": "to be young (childlike)",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Vowel ㅣ + 어 contracts to ㅕ → 어려요.",
+    "ex": "동생이 아직 어려요.",
+    "exEn": "My younger sibling is still (young (childlike))."
+  },
+  {
+    "ko": "늙다",
+    "rom": "neukda",
+    "en": "to be old (age)",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 늙어요.",
+    "ex": "세월이 흘러 늙어요.",
+    "exEn": "As years pass is old (age)."
+  },
+  {
+    "ko": "맑다",
+    "rom": "makda",
+    "en": "to be clear, sunny",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 맑아요.",
+    "ex": "오늘 하늘이 맑아요.",
+    "exEn": "Today's sky is clear."
+  },
+  {
+    "ko": "흐리다",
+    "rom": "heurida",
+    "en": "to be cloudy, overcast",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Vowel ㅣ + 어 contracts to ㅕ → 흐려요.",
+    "ex": "오후 날씨가 흐려요.",
+    "exEn": "Afternoon weather is cloudy."
+  },
+  {
+    "ko": "습하다",
+    "rom": "seuphada",
+    "en": "to be humid",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 습해요.",
+    "ex": "여름 날씨가 습해요.",
+    "exEn": "Summer weather is humid.",
+    "irr": "hada"
+  },
+  {
+    "ko": "건조하다",
+    "rom": "geonjohada",
+    "en": "to be dry",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 건조해요.",
+    "ex": "겨울 공기가 건조해요.",
+    "exEn": "Winter air is dry.",
+    "irr": "hada"
+  },
+  {
+    "ko": "포근하다",
+    "rom": "pogeunhada",
+    "en": "to be cozy, mild",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 포근해요.",
+    "ex": "이불이 포근해요.",
+    "exEn": "The blanket is cozy.",
+    "irr": "hada"
+  },
+  {
+    "ko": "쌀쌀하다",
+    "rom": "ssalssalhada",
+    "en": "to be chilly",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 쌀쌀해요.",
+    "ex": "저녁 바람이 쌀쌀해요.",
+    "exEn": "The evening wind is chilly.",
+    "irr": "hada"
+  },
+  {
+    "ko": "서늘하다",
+    "rom": "seoneulhada",
+    "en": "to be cool, chilly",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 서늘해요.",
+    "ex": "가을 바람이 서늘해요.",
+    "exEn": "The autumn breeze is cool.",
+    "irr": "hada"
+  },
+  {
+    "ko": "빨갛다",
+    "rom": "ppalgatda",
+    "en": "to be red",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅎ-irregular: drop ㅎ and merge vowel into 애/얘 → 빨개요.",
+    "ex": "이 사과가 빨개요.",
+    "exEn": "This apple is red.",
+    "irr": "h"
+  },
+  {
+    "ko": "파랗다",
+    "rom": "paratda",
+    "en": "to be blue",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅎ-irregular: drop ㅎ and merge vowel into 애/얘 → 파래요.",
+    "ex": "오늘 하늘이 파래요.",
+    "exEn": "Today's sky is blue.",
+    "irr": "h"
+  },
+  {
+    "ko": "노랗다",
+    "rom": "noratda",
+    "en": "to be yellow",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅎ-irregular: drop ㅎ and merge vowel into 애/얘 → 노래요.",
+    "ex": "저 꽃이 노래요.",
+    "exEn": "That flower is yellow.",
+    "irr": "h"
+  },
+  {
+    "ko": "하얗다",
+    "rom": "hayatda",
+    "en": "to be white",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅎ-irregular: drop ㅎ and merge vowel into 애/얘 → 하얘요.",
+    "ex": "겨울 눈이 하얘요.",
+    "exEn": "Winter snow is white.",
+    "irr": "h"
+  },
+  {
+    "ko": "까맣다",
+    "rom": "kkamatda",
+    "en": "to be black",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅎ-irregular: drop ㅎ and merge vowel into 애/얘 → 까매요.",
+    "ex": "밤하늘이 까매요.",
+    "exEn": "The night sky is black.",
+    "irr": "h"
+  },
+  {
+    "ko": "둥글다",
+    "rom": "dunggeulda",
+    "en": "to be round",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 둥글어요.",
+    "ex": "달이 둥글어요.",
+    "exEn": "The moon is round."
+  },
+  {
+    "ko": "네모나다",
+    "rom": "nemonada",
+    "en": "to be square",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Open vowel on '나' merges with 아/어 → 네모나요.",
+    "ex": "이 상자가 네모나요.",
+    "exEn": "This box is square."
+  },
+  {
+    "ko": "뾰족하다",
+    "rom": "ppyojokhada",
+    "en": "to be sharp, pointed",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 뾰족해요.",
+    "ex": "연필 끝이 뾰족해요.",
+    "exEn": "The pencil tip is sharp.",
+    "irr": "hada"
+  },
+  {
+    "ko": "평평하다",
+    "rom": "pyeongpyeonghada",
+    "en": "to be flat, level",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 평평해요.",
+    "ex": "이 땅이 평평해요.",
+    "exEn": "This ground is flat.",
+    "irr": "hada"
+  },
+  {
+    "ko": "곧다",
+    "rom": "gotda",
+    "en": "to be straight",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is bright (ㅏ/ㅗ): attach 아요 → 곧아요.",
+    "ex": "이 길이 곧아요.",
+    "exEn": "This road is straight."
+  },
+  {
+    "ko": "바르다",
+    "rom": "bareuda",
+    "en": "to be right, proper, straight",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 르-irregular: drop ㅡ, add ㄹ to '바', attach 라요 → 발라요.",
+    "ex": "자세가 발라요.",
+    "exEn": "The posture is right.",
+    "irr": "reu"
+  },
+  {
+    "ko": "정확하다",
+    "rom": "jeonghwakhada",
+    "en": "to be accurate, exact",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 정확해요.",
+    "ex": "시계가 정확해요.",
+    "exEn": "The clock is accurate.",
+    "irr": "hada"
+  },
+  {
+    "ko": "분명하다",
+    "rom": "bunmyeonghada",
+    "en": "to be clear, obvious",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 분명해요.",
+    "ex": "이유가 분명해요.",
+    "exEn": "The reason is clear.",
+    "irr": "hada"
+  },
+  {
+    "ko": "확실하다",
+    "rom": "hwaksilhada",
+    "en": "to be certain, sure",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 확실해요.",
+    "ex": "이 정보가 확실해요.",
+    "exEn": "This information is certain.",
+    "irr": "hada"
+  },
+  {
+    "ko": "간단하다",
+    "rom": "gandanhada",
+    "en": "to be simple",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 간단해요.",
+    "ex": "요리 방법이 간단해요.",
+    "exEn": "The cooking method is simple.",
+    "irr": "hada"
+  },
+  {
+    "ko": "단순하다",
+    "rom": "dansunhada",
+    "en": "to be simple, plain",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 단순해요.",
+    "ex": "이 규칙이 단순해요.",
+    "exEn": "This rule is simple.",
+    "irr": "hada"
+  },
+  {
+    "ko": "복잡하다",
+    "rom": "bokjaphada",
+    "en": "to be complicated, crowded",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 복잡해요.",
+    "ex": "지하철이 복잡해요.",
+    "exEn": "The subway is complicated.",
+    "irr": "hada"
+  },
+  {
+    "ko": "특별하다",
+    "rom": "teukbyeolhada",
+    "en": "to be special",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 특별해요.",
+    "ex": "오늘이 특별해요.",
+    "exEn": "Today is special.",
+    "irr": "hada"
+  },
+  {
+    "ko": "평범하다",
+    "rom": "pyeongbeomhada",
+    "en": "to be ordinary, average",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 평범해요.",
+    "ex": "하루가 평범해요.",
+    "exEn": "The day is ordinary.",
+    "irr": "hada"
+  },
+  {
+    "ko": "유명하다",
+    "rom": "yumyeonghada",
+    "en": "to be famous",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 유명해요.",
+    "ex": "이 식당이 유명해요.",
+    "exEn": "This restaurant is famous.",
+    "irr": "hada"
+  },
+  {
+    "ko": "흥미롭다",
+    "rom": "heungmiropda",
+    "en": "to be interesting, intriguing",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '롭', add 우 + 어요 (워요) → 흥미로워요.",
+    "ex": "이 이야기가 흥미로워요.",
+    "exEn": "This story is interesting.",
+    "irr": "b"
+  },
+  {
+    "ko": "익숙하다",
+    "rom": "iksukhada",
+    "en": "to be familiar, used to",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 익숙해요.",
+    "ex": "이 노래가 익숙해요.",
+    "exEn": "This song is familiar.",
+    "irr": "hada"
+  },
+  {
+    "ko": "낯설다",
+    "rom": "natseolda",
+    "en": "to be unfamiliar, strange",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 낯설어요.",
+    "ex": "새 도시가 낯설어요.",
+    "exEn": "The new city is unfamiliar."
+  },
+  {
+    "ko": "이상하다",
+    "rom": "isanghada",
+    "en": "to be strange, weird",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 이상해요.",
+    "ex": "날씨가 조금 이상해요.",
+    "exEn": "The weather is a bit (strange).",
+    "irr": "hada"
+  },
+  {
+    "ko": "어색하다",
+    "rom": "eosaekhada",
+    "en": "to be awkward",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 어색해요.",
+    "ex": "첫 만남이 어색해요.",
+    "exEn": "The first meeting is awkward.",
+    "irr": "hada"
+  },
+  {
+    "ko": "자연스럽다",
+    "rom": "jayeonseureopda",
+    "en": "to be natural",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '럽', add 우 + 어요 (워요) → 자연스러워요.",
+    "ex": "한국어 발음이 자연스러워요.",
+    "exEn": "The Korean pronunciation is natural.",
+    "irr": "b"
+  },
+  {
+    "ko": "당연하다",
+    "rom": "dangyeonhada",
+    "en": "to be natural, obvious",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 당연해요.",
+    "ex": "그 결과가 당연해요.",
+    "exEn": "That result is natural.",
+    "irr": "hada"
+  },
+  {
+    "ko": "충분하다",
+    "rom": "chungbunhada",
+    "en": "to be enough, sufficient",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 충분해요.",
+    "ex": "시간이 충분해요.",
+    "exEn": "Time is enough.",
+    "irr": "hada"
+  },
+  {
+    "ko": "부족하다",
+    "rom": "bujokhada",
+    "en": "to be insufficient, lacking",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 부족해요.",
+    "ex": "잠이 부족해요.",
+    "exEn": "Sleep is insufficient.",
+    "irr": "hada"
+  },
+  {
+    "ko": "풍부하다",
+    "rom": "pungbuhada",
+    "en": "to be abundant, rich",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 풍부해요.",
+    "ex": "경험이 풍부해요.",
+    "exEn": "Experience is abundant.",
+    "irr": "hada"
+  },
+  {
+    "ko": "가득하다",
+    "rom": "gadeukhada",
+    "en": "to be full, packed",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 가득해요.",
+    "ex": "방에 향기가 가득해요.",
+    "exEn": "The room is full of scent (full).",
+    "irr": "hada"
+  },
+  {
+    "ko": "넉넉하다",
+    "rom": "neokneokhada",
+    "en": "to be generous, ample",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 넉넉해요.",
+    "ex": "시간이 넉넉해요.",
+    "exEn": "Time is generous.",
+    "irr": "hada"
+  },
+  {
+    "ko": "완벽하다",
+    "rom": "wanbyeokhada",
+    "en": "to be perfect",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 완벽해요.",
+    "ex": "이 계획이 완벽해요.",
+    "exEn": "This plan is perfect.",
+    "irr": "hada"
+  },
+  {
+    "ko": "훌륭하다",
+    "rom": "hulryunghada",
+    "en": "to be wonderful, great",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 훌륭해요.",
+    "ex": "그 작품이 훌륭해요.",
+    "exEn": "That work is wonderful.",
+    "irr": "hada"
+  },
+  {
+    "ko": "대단하다",
+    "rom": "daedanhada",
+    "en": "to be amazing, remarkable",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 대단해요.",
+    "ex": "실력이 정말 대단해요.",
+    "exEn": "The skill is really (amazing).",
+    "irr": "hada"
+  },
+  {
+    "ko": "뛰어나다",
+    "rom": "ttwieonada",
+    "en": "to be outstanding, excellent",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Open vowel on '나' merges with 아/어 → 뛰어나요.",
+    "ex": "능력이 뛰어나요.",
+    "exEn": "The ability is outstanding."
+  },
+  {
+    "ko": "소중하다",
+    "rom": "sojunghada",
+    "en": "to be precious, valuable",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 소중해요.",
+    "ex": "가족이 소중해요.",
+    "exEn": "Family is precious.",
+    "irr": "hada"
+  },
+  {
+    "ko": "귀하다",
+    "rom": "gwihada",
+    "en": "to be rare, precious",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 귀해요.",
+    "ex": "이 시간이 귀해요.",
+    "exEn": "This time is rare.",
+    "irr": "hada"
+  },
+  {
+    "ko": "흔하다",
+    "rom": "heunhada",
+    "en": "to be common",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 흔해요.",
+    "ex": "이 이름이 흔해요.",
+    "exEn": "This name is common.",
+    "irr": "hada"
+  },
+  {
+    "ko": "드물다",
+    "rom": "deumulda",
+    "en": "to be rare, uncommon",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. Stem vowel is dark (other): attach 어요 → 드물어요.",
+    "ex": "그런 경우가 드물어요.",
+    "exEn": "Such a case is rare."
+  },
+  {
+    "ko": "유용하다",
+    "rom": "yuyonghada",
+    "en": "to be useful, helpful",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 유용해요.",
+    "ex": "이 앱이 유용해요.",
+    "exEn": "This app is useful.",
+    "irr": "hada"
+  },
+  {
+    "ko": "튼튼하다",
+    "rom": "teunteunhada",
+    "en": "to be sturdy, strong",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 튼튼해요.",
+    "ex": "이 의자가 튼튼해요.",
+    "exEn": "This chair is sturdy.",
+    "irr": "hada"
+  },
+  {
+    "ko": "강하다",
+    "rom": "ganghada",
+    "en": "to be strong",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 강해요.",
+    "ex": "오늘 바람이 강해요.",
+    "exEn": "Today's wind is strong.",
+    "irr": "hada"
+  },
+  {
+    "ko": "약하다",
+    "rom": "yakhada",
+    "en": "to be weak",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 약해요.",
+    "ex": "신호가 약해요.",
+    "exEn": "The signal is weak.",
+    "irr": "hada"
+  },
+  {
+    "ko": "단정하다",
+    "rom": "danjeonghada",
+    "en": "to be neat, tidy",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 단정해요.",
+    "ex": "옷차림이 단정해요.",
+    "exEn": "The attire is neat.",
+    "irr": "hada"
+  },
+  {
+    "ko": "화려하다",
+    "rom": "hwaryeohada",
+    "en": "to be fancy, gorgeous",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 화려해요.",
+    "ex": "야경이 화려해요.",
+    "exEn": "The night view is fancy.",
+    "irr": "hada"
+  },
+  {
+    "ko": "깔끔하다",
+    "rom": "kkalkkeumhada",
+    "en": "to be neat, clean-cut",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 깔끔해요.",
+    "ex": "정리가 깔끔해요.",
+    "exEn": "The organization is neat.",
+    "irr": "hada"
+  },
+  {
+    "ko": "우아하다",
+    "rom": "uahada",
+    "en": "to be elegant, graceful",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 우아해요.",
+    "ex": "분위기가 우아해요.",
+    "exEn": "The atmosphere is elegant.",
+    "irr": "hada"
+  },
+  {
+    "ko": "촌스럽다",
+    "rom": "chonseureopda",
+    "en": "to be old-fashioned, tacky",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '럽', add 우 + 어요 (워요) → 촌스러워요.",
+    "ex": "이 색깔이 촌스러워요.",
+    "exEn": "This color is old-fashioned.",
+    "irr": "b"
+  },
+  {
+    "ko": "괴롭다",
+    "rom": "goeropda",
+    "en": "to be painful, distressed",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅂ-irregular: drop ㅂ from '롭', add 우 + 어요 (워요) → 괴로워요.",
+    "ex": "마음이 괴로워요.",
+    "exEn": "My heart is painful.",
+    "irr": "b"
+  },
+  {
+    "ko": "날씬하다",
+    "rom": "nalssinhada",
+    "en": "to be slim, slender",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 날씬해요.",
+    "ex": "모습이 날씬해요.",
+    "exEn": "The figure is slim.",
+    "irr": "hada"
+  },
+  {
+    "ko": "통통하다",
+    "rom": "tongtonghada",
+    "en": "to be chubby, plump",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 통통해요.",
+    "ex": "고양이가 통통해요.",
+    "exEn": "The cat is chubby.",
+    "irr": "hada"
+  },
+  {
+    "ko": "심하다",
+    "rom": "simhada",
+    "en": "to be severe, intense",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 심해요.",
+    "ex": "감기가 심해요.",
+    "exEn": "The cold is severe.",
+    "irr": "hada"
+  },
+  {
+    "ko": "급하다",
+    "rom": "geuphada",
+    "en": "to be urgent, hasty",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 급해요.",
+    "ex": "이 일이 급해요.",
+    "exEn": "This matter is urgent.",
+    "irr": "hada"
+  },
+  {
+    "ko": "이르다",
+    "rom": "ireuda",
+    "en": "to be early",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 르-irregular: drop ㅡ, add ㄹ to '이', attach 러요 → 일러요.",
+    "ex": "아직 시간이 일러요.",
+    "exEn": "The time is still (early).",
+    "irr": "reu"
+  },
+  {
+    "ko": "그렇다",
+    "rom": "geureotda",
+    "en": "to be so, like that",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅎ-irregular: drop ㅎ and merge vowel into 애/얘 → 그래요.",
+    "ex": "사실이 그래요.",
+    "exEn": "The fact is so.",
+    "irr": "h"
+  },
+  {
+    "ko": "이렇다",
+    "rom": "ireotda",
+    "en": "to be like this",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅎ-irregular: drop ㅎ and merge vowel into 애/얘 → 이래요.",
+    "ex": "상황이 이래요.",
+    "exEn": "The situation is like this.",
+    "irr": "h"
+  },
+  {
+    "ko": "어떻다",
+    "rom": "eotteotda",
+    "en": "to be how, what like",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. ㅎ-irregular: drop ㅎ and merge vowel into 애/얘 → 어때요.",
+    "ex": "오늘 날씨가 어때요?",
+    "exEn": "How is today's weather?",
+    "irr": "h"
+  },
+  {
+    "ko": "진지하다",
+    "rom": "jinjihada",
+    "en": "to be serious, earnest",
+    "usage": "Descriptive verb (adjective): conjugates like a verb and pairs with subject particle 이/가. 하다 rule: 하 becomes 해 + 요 → 진지해요.",
+    "ex": "대화가 진지해요.",
+    "exEn": "The conversation is serious.",
+    "irr": "hada"
+  }
+]

@@ -1,0 +1,4502 @@
+[
+  {
+    "ko": "사람",
+    "rom": "saram",
+    "en": "person",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 사람을 만나요.",
+    "exEn": "I am meeting person today."
+  },
+  {
+    "ko": "시간",
+    "rom": "sigan",
+    "en": "time, hour",
+    "cat": "time",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "시간에 한국어를 공부해요.",
+    "exEn": "I study Korean in the time."
+  },
+  {
+    "ko": "집",
+    "rom": "jip",
+    "en": "house, home",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 집에 가요.",
+    "exEn": "I am going to the house now."
+  },
+  {
+    "ko": "오늘",
+    "rom": "oneul",
+    "en": "today",
+    "cat": "time",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 친구를 만나요.",
+    "exEn": "I meet a friend today."
+  },
+  {
+    "ko": "친구",
+    "rom": "chingu",
+    "en": "friend",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 친구를 만나요.",
+    "exEn": "I am meeting friend today."
+  },
+  {
+    "ko": "물",
+    "rom": "mul",
+    "en": "water",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "저는 물을 마셔요.",
+    "exEn": "I drink water."
+  },
+  {
+    "ko": "밥",
+    "rom": "bap",
+    "en": "rice, meal",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 밥을 먹어요.",
+    "exEn": "I am eating rice today."
+  },
+  {
+    "ko": "일",
+    "rom": "il",
+    "en": "work, matter, day",
+    "cat": "work",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 일이 정말 중요해요.",
+    "exEn": "This work is really important."
+  },
+  {
+    "ko": "말",
+    "rom": "mal",
+    "en": "word, language, speech",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 말이 정말 중요해요.",
+    "exEn": "This word is really important."
+  },
+  {
+    "ko": "돈",
+    "rom": "don",
+    "en": "money",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 돈이 있어요.",
+    "exEn": "There is a money here."
+  },
+  {
+    "ko": "학교",
+    "rom": "hakgyo",
+    "en": "school",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 학교에 가요.",
+    "exEn": "I am going to the school now."
+  },
+  {
+    "ko": "가족",
+    "rom": "gajok",
+    "en": "family",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 가족을 만나요.",
+    "exEn": "I am meeting family today."
+  },
+  {
+    "ko": "엄마",
+    "rom": "eomma",
+    "en": "mom",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 엄마를 만나요.",
+    "exEn": "I am meeting mom today."
+  },
+  {
+    "ko": "아빠",
+    "rom": "appa",
+    "en": "dad",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 아빠를 만나요.",
+    "exEn": "I am meeting dad today."
+  },
+  {
+    "ko": "선생님",
+    "rom": "seonsaengnim",
+    "en": "teacher",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 선생님을 만나요.",
+    "exEn": "I am meeting teacher today."
+  },
+  {
+    "ko": "학생",
+    "rom": "haksaeng",
+    "en": "student",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 학생을 만나요.",
+    "exEn": "I am meeting student today."
+  },
+  {
+    "ko": "회사",
+    "rom": "hoesa",
+    "en": "company, office",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 회사에 가요.",
+    "exEn": "I am going to the company now."
+  },
+  {
+    "ko": "한국",
+    "rom": "hanguk",
+    "en": "Korea",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 한국에 가요.",
+    "exEn": "I am going to the Korea now."
+  },
+  {
+    "ko": "서울",
+    "rom": "seoul",
+    "en": "Seoul",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 서울에 가요.",
+    "exEn": "I am going to the Seoul now."
+  },
+  {
+    "ko": "나라",
+    "rom": "nara",
+    "en": "country, nation",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 나라에 가요.",
+    "exEn": "I am going to the country now."
+  },
+  {
+    "ko": "어제",
+    "rom": "eoje",
+    "en": "yesterday",
+    "cat": "time",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "어제 친구를 만나요.",
+    "exEn": "I meet a friend yesterday."
+  },
+  {
+    "ko": "내일",
+    "rom": "naeil",
+    "en": "tomorrow",
+    "cat": "time",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "내일 친구를 만나요.",
+    "exEn": "I meet a friend tomorrow."
+  },
+  {
+    "ko": "지금",
+    "rom": "jigeum",
+    "en": "now",
+    "cat": "time",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 친구를 만나요.",
+    "exEn": "I meet a friend now."
+  },
+  {
+    "ko": "아침",
+    "rom": "achim",
+    "en": "morning, breakfast",
+    "cat": "time",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "아침에 한국어를 공부해요.",
+    "exEn": "I study Korean in the morning."
+  },
+  {
+    "ko": "점심",
+    "rom": "jeomsim",
+    "en": "lunch, noon",
+    "cat": "time",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "점심에 한국어를 공부해요.",
+    "exEn": "I study Korean in the lunch."
+  },
+  {
+    "ko": "저녁",
+    "rom": "jeonyeok",
+    "en": "evening, dinner",
+    "cat": "time",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "저녁에 한국어를 공부해요.",
+    "exEn": "I study Korean in the evening."
+  },
+  {
+    "ko": "밤",
+    "rom": "bam",
+    "en": "night",
+    "cat": "time",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "밤에 한국어를 공부해요.",
+    "exEn": "I study Korean in the night."
+  },
+  {
+    "ko": "주말",
+    "rom": "jumal",
+    "en": "weekend",
+    "cat": "time",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "주말에 한국어를 공부해요.",
+    "exEn": "I study Korean in the weekend."
+  },
+  {
+    "ko": "년",
+    "rom": "nyeon",
+    "en": "year",
+    "cat": "time",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이번 년이 정말 중요해요.",
+    "exEn": "This year is really important."
+  },
+  {
+    "ko": "월",
+    "rom": "wol",
+    "en": "month",
+    "cat": "time",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이번 월이 정말 중요해요.",
+    "exEn": "This month is really important."
+  },
+  {
+    "ko": "주",
+    "rom": "ju",
+    "en": "week",
+    "cat": "time",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이번 주가 정말 중요해요.",
+    "exEn": "This week is really important."
+  },
+  {
+    "ko": "분",
+    "rom": "bun",
+    "en": "minute",
+    "cat": "time",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이번 분이 정말 중요해요.",
+    "exEn": "This minute is really important."
+  },
+  {
+    "ko": "초",
+    "rom": "cho",
+    "en": "second",
+    "cat": "time",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이번 초가 정말 중요해요.",
+    "exEn": "This second is really important."
+  },
+  {
+    "ko": "날",
+    "rom": "nal",
+    "en": "day",
+    "cat": "time",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이번 날이 정말 중요해요.",
+    "exEn": "This day is really important."
+  },
+  {
+    "ko": "날씨",
+    "rom": "nalssi",
+    "en": "weather",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 날씨가 정말 좋아요.",
+    "exEn": "The weather is really nice today."
+  },
+  {
+    "ko": "비",
+    "rom": "bi",
+    "en": "rain",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 밖에 비가 와요.",
+    "exEn": "It is raining outside today."
+  },
+  {
+    "ko": "눈",
+    "rom": "nun",
+    "en": "snow, eye",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 밖에 눈이 와요.",
+    "exEn": "It is snowing outside today."
+  },
+  {
+    "ko": "바람",
+    "rom": "baram",
+    "en": "wind",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 바람이 정말 좋아요.",
+    "exEn": "The wind is really nice today."
+  },
+  {
+    "ko": "하늘",
+    "rom": "haneul",
+    "en": "sky",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 하늘이 정말 좋아요.",
+    "exEn": "The sky is really nice today."
+  },
+  {
+    "ko": "해",
+    "rom": "hae",
+    "en": "sun, year",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 해가 정말 좋아요.",
+    "exEn": "The sun is really nice today."
+  },
+  {
+    "ko": "달",
+    "rom": "dal",
+    "en": "moon, month",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 달이 정말 좋아요.",
+    "exEn": "The moon is really nice today."
+  },
+  {
+    "ko": "별",
+    "rom": "byeol",
+    "en": "star",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 별이 정말 좋아요.",
+    "exEn": "The star is really nice today."
+  },
+  {
+    "ko": "산",
+    "rom": "san",
+    "en": "mountain",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 산이 정말 좋아요.",
+    "exEn": "The mountain is really nice today."
+  },
+  {
+    "ko": "바다",
+    "rom": "bada",
+    "en": "sea, ocean",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 바다가 정말 좋아요.",
+    "exEn": "The sea is really nice today."
+  },
+  {
+    "ko": "강",
+    "rom": "gang",
+    "en": "river",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 강이 정말 좋아요.",
+    "exEn": "The river is really nice today."
+  },
+  {
+    "ko": "나무",
+    "rom": "namu",
+    "en": "tree, wood",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 나무가 정말 좋아요.",
+    "exEn": "The tree is really nice today."
+  },
+  {
+    "ko": "꽃",
+    "rom": "kkot",
+    "en": "flower",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 꽃이 정말 좋아요.",
+    "exEn": "The flower is really nice today."
+  },
+  {
+    "ko": "길",
+    "rom": "gil",
+    "en": "road, way, street",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 길에 가요.",
+    "exEn": "I am going to the road now."
+  },
+  {
+    "ko": "방",
+    "rom": "bang",
+    "en": "room",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 방이 있어요.",
+    "exEn": "There is a room here."
+  },
+  {
+    "ko": "문",
+    "rom": "mun",
+    "en": "door, gate",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 문이 있어요.",
+    "exEn": "There is a door here."
+  },
+  {
+    "ko": "창문",
+    "rom": "changmun",
+    "en": "window",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 창문이 있어요.",
+    "exEn": "There is a window here."
+  },
+  {
+    "ko": "책",
+    "rom": "chaek",
+    "en": "book",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 책이 있어요.",
+    "exEn": "There is a book here."
+  },
+  {
+    "ko": "책상",
+    "rom": "chaeksang",
+    "en": "desk",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 책상이 있어요.",
+    "exEn": "There is a desk here."
+  },
+  {
+    "ko": "의자",
+    "rom": "uija",
+    "en": "chair",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 의자가 있어요.",
+    "exEn": "There is a chair here."
+  },
+  {
+    "ko": "침대",
+    "rom": "chimdae",
+    "en": "bed",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 침대가 있어요.",
+    "exEn": "There is a bed here."
+  },
+  {
+    "ko": "전화",
+    "rom": "jeonhwa",
+    "en": "phone call",
+    "cat": "tech",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 전화가 있어요.",
+    "exEn": "There is a phone call here."
+  },
+  {
+    "ko": "핸드폰",
+    "rom": "haendeupon",
+    "en": "cell phone",
+    "cat": "tech",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 핸드폰이 있어요.",
+    "exEn": "There is a cell phone here."
+  },
+  {
+    "ko": "컴퓨터",
+    "rom": "keompyuteo",
+    "en": "computer",
+    "cat": "tech",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 컴퓨터가 있어요.",
+    "exEn": "There is a computer here."
+  },
+  {
+    "ko": "사진",
+    "rom": "sajin",
+    "en": "photo, picture",
+    "cat": "hobby",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "저는 사진을 좋아해요.",
+    "exEn": "I like photo."
+  },
+  {
+    "ko": "음악",
+    "rom": "eumak",
+    "en": "music",
+    "cat": "hobby",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "저는 음악을 좋아해요.",
+    "exEn": "I like music."
+  },
+  {
+    "ko": "남자",
+    "rom": "namja",
+    "en": "man",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 남자를 만나요.",
+    "exEn": "I am meeting man today."
+  },
+  {
+    "ko": "여자",
+    "rom": "yeoja",
+    "en": "woman",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 여자를 만나요.",
+    "exEn": "I am meeting woman today."
+  },
+  {
+    "ko": "아이",
+    "rom": "ai",
+    "en": "child",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 아이를 만나요.",
+    "exEn": "I am meeting child today."
+  },
+  {
+    "ko": "아기",
+    "rom": "agi",
+    "en": "baby",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 아기를 만나요.",
+    "exEn": "I am meeting baby today."
+  },
+  {
+    "ko": "어른",
+    "rom": "eoreun",
+    "en": "adult",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 어른을 만나요.",
+    "exEn": "I am meeting adult today."
+  },
+  {
+    "ko": "부모님",
+    "rom": "bumonim",
+    "en": "parents",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 부모님을 만나요.",
+    "exEn": "I am meeting parents today."
+  },
+  {
+    "ko": "어머니",
+    "rom": "eomeoni",
+    "en": "mother",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 어머니를 만나요.",
+    "exEn": "I am meeting mother today."
+  },
+  {
+    "ko": "아버지",
+    "rom": "abeoji",
+    "en": "father",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 아버지를 만나요.",
+    "exEn": "I am meeting father today."
+  },
+  {
+    "ko": "형",
+    "rom": "hyeong",
+    "en": "older brother (for male)",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 형을 만나요.",
+    "exEn": "I am meeting older brother (for male) today."
+  },
+  {
+    "ko": "오빠",
+    "rom": "oppa",
+    "en": "older brother (for female)",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 오빠를 만나요.",
+    "exEn": "I am meeting older brother (for female) today."
+  },
+  {
+    "ko": "누나",
+    "rom": "nuna",
+    "en": "older sister (for male)",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 누나를 만나요.",
+    "exEn": "I am meeting older sister (for male) today."
+  },
+  {
+    "ko": "언니",
+    "rom": "eonni",
+    "en": "older sister (for female)",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 언니를 만나요.",
+    "exEn": "I am meeting older sister (for female) today."
+  },
+  {
+    "ko": "동생",
+    "rom": "dongsaeng",
+    "en": "younger sibling",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 동생을 만나요.",
+    "exEn": "I am meeting younger sibling today."
+  },
+  {
+    "ko": "남동생",
+    "rom": "namdongsaeng",
+    "en": "younger brother",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 남동생을 만나요.",
+    "exEn": "I am meeting younger brother today."
+  },
+  {
+    "ko": "여동생",
+    "rom": "yeodongsaeng",
+    "en": "younger sister",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 여동생을 만나요.",
+    "exEn": "I am meeting younger sister today."
+  },
+  {
+    "ko": "할아버지",
+    "rom": "harabeoji",
+    "en": "grandfather",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 할아버지를 만나요.",
+    "exEn": "I am meeting grandfather today."
+  },
+  {
+    "ko": "할머니",
+    "rom": "halmeoni",
+    "en": "grandmother",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 할머니를 만나요.",
+    "exEn": "I am meeting grandmother today."
+  },
+  {
+    "ko": "아들",
+    "rom": "adeul",
+    "en": "son",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 아들을 만나요.",
+    "exEn": "I am meeting son today."
+  },
+  {
+    "ko": "딸",
+    "rom": "ttal",
+    "en": "daughter",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 딸을 만나요.",
+    "exEn": "I am meeting daughter today."
+  },
+  {
+    "ko": "남편",
+    "rom": "nampyeon",
+    "en": "husband",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 남편을 만나요.",
+    "exEn": "I am meeting husband today."
+  },
+  {
+    "ko": "아내",
+    "rom": "anae",
+    "en": "wife",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 아내를 만나요.",
+    "exEn": "I am meeting wife today."
+  },
+  {
+    "ko": "부부",
+    "rom": "bubu",
+    "en": "married couple",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 부부를 만나요.",
+    "exEn": "I am meeting married couple today."
+  },
+  {
+    "ko": "결혼",
+    "rom": "gyeolhon",
+    "en": "marriage, wedding",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 결혼이 정말 중요해요.",
+    "exEn": "This marriage is really important."
+  },
+  {
+    "ko": "남자친구",
+    "rom": "namjachingu",
+    "en": "boyfriend",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 남자친구를 만나요.",
+    "exEn": "I am meeting boyfriend today."
+  },
+  {
+    "ko": "여자친구",
+    "rom": "yeojachingu",
+    "en": "girlfriend",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 여자친구를 만나요.",
+    "exEn": "I am meeting girlfriend today."
+  },
+  {
+    "ko": "연인",
+    "rom": "yeonin",
+    "en": "lover, couple",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 연인을 만나요.",
+    "exEn": "I am meeting lover today."
+  },
+  {
+    "ko": "손님",
+    "rom": "sonnim",
+    "en": "guest, customer",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 손님을 만나요.",
+    "exEn": "I am meeting guest today."
+  },
+  {
+    "ko": "이웃",
+    "rom": "iut",
+    "en": "neighbor",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 이웃을 만나요.",
+    "exEn": "I am meeting neighbor today."
+  },
+  {
+    "ko": "동료",
+    "rom": "dongryo",
+    "en": "colleague",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 동료를 만나요.",
+    "exEn": "I am meeting colleague today."
+  },
+  {
+    "ko": "사장님",
+    "rom": "sajangnim",
+    "en": "boss, CEO",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 사장님을 만나요.",
+    "exEn": "I am meeting boss today."
+  },
+  {
+    "ko": "직원",
+    "rom": "jigwon",
+    "en": "employee, staff",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 직원을 만나요.",
+    "exEn": "I am meeting employee today."
+  },
+  {
+    "ko": "의사",
+    "rom": "uisa",
+    "en": "doctor",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 의사를 만나요.",
+    "exEn": "I am meeting doctor today."
+  },
+  {
+    "ko": "간호사",
+    "rom": "ganhosa",
+    "en": "nurse",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 간호사를 만나요.",
+    "exEn": "I am meeting nurse today."
+  },
+  {
+    "ko": "경찰",
+    "rom": "gyeongchal",
+    "en": "police",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 경찰을 만나요.",
+    "exEn": "I am meeting police today."
+  },
+  {
+    "ko": "요리사",
+    "rom": "yorisa",
+    "en": "chef, cook",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 요리사를 만나요.",
+    "exEn": "I am meeting chef today."
+  },
+  {
+    "ko": "가수",
+    "rom": "gasu",
+    "en": "singer",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 가수를 만나요.",
+    "exEn": "I am meeting singer today."
+  },
+  {
+    "ko": "배우",
+    "rom": "baeu",
+    "en": "actor, actress",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 배우를 만나요.",
+    "exEn": "I am meeting actor today."
+  },
+  {
+    "ko": "작가",
+    "rom": "jakga",
+    "en": "writer, author",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 작가를 만나요.",
+    "exEn": "I am meeting writer today."
+  },
+  {
+    "ko": "기자",
+    "rom": "gija",
+    "en": "reporter, journalist",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 기자를 만나요.",
+    "exEn": "I am meeting reporter today."
+  },
+  {
+    "ko": "변호사",
+    "rom": "byeonhosa",
+    "en": "lawyer",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 변호사를 만나요.",
+    "exEn": "I am meeting lawyer today."
+  },
+  {
+    "ko": "교수",
+    "rom": "gyosu",
+    "en": "professor",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 교수를 만나요.",
+    "exEn": "I am meeting professor today."
+  },
+  {
+    "ko": "기사",
+    "rom": "gisa",
+    "en": "driver, engineer, article",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 기사를 만나요.",
+    "exEn": "I am meeting driver today."
+  },
+  {
+    "ko": "외국인",
+    "rom": "oegugin",
+    "en": "foreigner",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 외국인을 만나요.",
+    "exEn": "I am meeting foreigner today."
+  },
+  {
+    "ko": "주인",
+    "rom": "juin",
+    "en": "owner, host",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 주인을 만나요.",
+    "exEn": "I am meeting owner today."
+  },
+  {
+    "ko": "선배",
+    "rom": "seonbae",
+    "en": "senior (school/work)",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 선배를 만나요.",
+    "exEn": "I am meeting senior (school/work) today."
+  },
+  {
+    "ko": "후배",
+    "rom": "hubae",
+    "en": "junior (school/work)",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 후배를 만나요.",
+    "exEn": "I am meeting junior (school/work) today."
+  },
+  {
+    "ko": "인간",
+    "rom": "ingan",
+    "en": "human being",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 인간을 만나요.",
+    "exEn": "I am meeting human being today."
+  },
+  {
+    "ko": "국민",
+    "rom": "gukmin",
+    "en": "citizen, nationals",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 국민을 만나요.",
+    "exEn": "I am meeting citizen today."
+  },
+  {
+    "ko": "시민",
+    "rom": "simin",
+    "en": "citizen, resident",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 시민을 만나요.",
+    "exEn": "I am meeting citizen today."
+  },
+  {
+    "ko": "모두",
+    "rom": "modu",
+    "en": "everyone, all",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "모두는 한국어를 공부해요.",
+    "exEn": "Everyone study Korean."
+  },
+  {
+    "ko": "우리",
+    "rom": "uri",
+    "en": "we, us, our",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "우리는 한국어를 공부해요.",
+    "exEn": "We study Korean."
+  },
+  {
+    "ko": "자신",
+    "rom": "jasin",
+    "en": "oneself",
+    "cat": "people",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "자신은 한국어를 공부해요.",
+    "exEn": "Oneself study Korean."
+  },
+  {
+    "ko": "상대",
+    "rom": "sangdae",
+    "en": "partner, opponent",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 상대를 만나요.",
+    "exEn": "I am meeting partner today."
+  },
+  {
+    "ko": "누구",
+    "rom": "nugu",
+    "en": "who",
+    "cat": "people",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저 사람은 누구예요?",
+    "exEn": "Who is that person?"
+  },
+  {
+    "ko": "이름",
+    "rom": "ireum",
+    "en": "name",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 이름이 정말 중요해요.",
+    "exEn": "This name is really important."
+  },
+  {
+    "ko": "음식",
+    "rom": "eumsik",
+    "en": "food",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 음식을 먹어요.",
+    "exEn": "I am eating food today."
+  },
+  {
+    "ko": "요리",
+    "rom": "yori",
+    "en": "cooking, dish",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 요리를 먹어요.",
+    "exEn": "I am eating cooking today."
+  },
+  {
+    "ko": "식사",
+    "rom": "siksa",
+    "en": "meal",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 식사를 먹어요.",
+    "exEn": "I am eating meal today."
+  },
+  {
+    "ko": "반찬",
+    "rom": "banchan",
+    "en": "side dish",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 반찬을 먹어요.",
+    "exEn": "I am eating side dish today."
+  },
+  {
+    "ko": "김치",
+    "rom": "gimchi",
+    "en": "kimchi",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 김치를 먹어요.",
+    "exEn": "I am eating kimchi today."
+  },
+  {
+    "ko": "국",
+    "rom": "guk",
+    "en": "soup",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 국을 먹어요.",
+    "exEn": "I am eating soup today."
+  },
+  {
+    "ko": "찌개",
+    "rom": "jjigae",
+    "en": "stew",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 찌개를 먹어요.",
+    "exEn": "I am eating stew today."
+  },
+  {
+    "ko": "고기",
+    "rom": "gogi",
+    "en": "meat",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 고기를 먹어요.",
+    "exEn": "I am eating meat today."
+  },
+  {
+    "ko": "소고기",
+    "rom": "sogogi",
+    "en": "beef",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 소고기를 먹어요.",
+    "exEn": "I am eating beef today."
+  },
+  {
+    "ko": "돼지고기",
+    "rom": "dwaejigogi",
+    "en": "pork",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 돼지고기를 먹어요.",
+    "exEn": "I am eating pork today."
+  },
+  {
+    "ko": "닭고기",
+    "rom": "dakgogi",
+    "en": "chicken meat",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 닭고기를 먹어요.",
+    "exEn": "I am eating chicken meat today."
+  },
+  {
+    "ko": "생선",
+    "rom": "saengseon",
+    "en": "fish (food)",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 생선을 먹어요.",
+    "exEn": "I am eating fish (food) today."
+  },
+  {
+    "ko": "계란",
+    "rom": "gyeran",
+    "en": "egg",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 계란을 먹어요.",
+    "exEn": "I am eating egg today."
+  },
+  {
+    "ko": "두부",
+    "rom": "dubu",
+    "en": "tofu",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 두부를 먹어요.",
+    "exEn": "I am eating tofu today."
+  },
+  {
+    "ko": "빵",
+    "rom": "ppang",
+    "en": "bread",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 빵을 먹어요.",
+    "exEn": "I am eating bread today."
+  },
+  {
+    "ko": "라면",
+    "rom": "ramyeon",
+    "en": "ramen, instant noodles",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 라면을 먹어요.",
+    "exEn": "I am eating ramen today."
+  },
+  {
+    "ko": "국수",
+    "rom": "guksu",
+    "en": "noodles",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 국수를 먹어요.",
+    "exEn": "I am eating noodles today."
+  },
+  {
+    "ko": "만두",
+    "rom": "mandu",
+    "en": "dumpling",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 만두를 먹어요.",
+    "exEn": "I am eating dumpling today."
+  },
+  {
+    "ko": "떡",
+    "rom": "tteok",
+    "en": "rice cake",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 떡을 먹어요.",
+    "exEn": "I am eating rice cake today."
+  },
+  {
+    "ko": "과자",
+    "rom": "gwaja",
+    "en": "snack, cookie",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 과자를 먹어요.",
+    "exEn": "I am eating snack today."
+  },
+  {
+    "ko": "케이크",
+    "rom": "keikeu",
+    "en": "cake",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 케이크를 먹어요.",
+    "exEn": "I am eating cake today."
+  },
+  {
+    "ko": "아이스크림",
+    "rom": "aiseukeurim",
+    "en": "ice cream",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 아이스크림을 먹어요.",
+    "exEn": "I am eating ice cream today."
+  },
+  {
+    "ko": "초콜릿",
+    "rom": "chokolrit",
+    "en": "chocolate",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 초콜릿을 먹어요.",
+    "exEn": "I am eating chocolate today."
+  },
+  {
+    "ko": "사탕",
+    "rom": "satang",
+    "en": "candy",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 사탕을 먹어요.",
+    "exEn": "I am eating candy today."
+  },
+  {
+    "ko": "과일",
+    "rom": "gwail",
+    "en": "fruit",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 과일을 먹어요.",
+    "exEn": "I am eating fruit today."
+  },
+  {
+    "ko": "사과",
+    "rom": "sagwa",
+    "en": "apple",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 사과를 먹어요.",
+    "exEn": "I am eating apple today."
+  },
+  {
+    "ko": "배",
+    "rom": "bae",
+    "en": "pear, stomach, boat",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 배를 먹어요.",
+    "exEn": "I am eating pear today."
+  },
+  {
+    "ko": "바나나",
+    "rom": "banana",
+    "en": "banana",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 바나나를 먹어요.",
+    "exEn": "I am eating banana today."
+  },
+  {
+    "ko": "딸기",
+    "rom": "ttalgi",
+    "en": "strawberry",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 딸기를 먹어요.",
+    "exEn": "I am eating strawberry today."
+  },
+  {
+    "ko": "포도",
+    "rom": "podo",
+    "en": "grape",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 포도를 먹어요.",
+    "exEn": "I am eating grape today."
+  },
+  {
+    "ko": "수박",
+    "rom": "subak",
+    "en": "watermelon",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 수박을 먹어요.",
+    "exEn": "I am eating watermelon today."
+  },
+  {
+    "ko": "오렌지",
+    "rom": "orenji",
+    "en": "orange",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 오렌지를 먹어요.",
+    "exEn": "I am eating orange today."
+  },
+  {
+    "ko": "귤",
+    "rom": "gyul",
+    "en": "tangerine",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 귤을 먹어요.",
+    "exEn": "I am eating tangerine today."
+  },
+  {
+    "ko": "채소",
+    "rom": "chaeso",
+    "en": "vegetable",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 채소를 먹어요.",
+    "exEn": "I am eating vegetable today."
+  },
+  {
+    "ko": "야채",
+    "rom": "yachae",
+    "en": "vegetables",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 야채를 먹어요.",
+    "exEn": "I am eating vegetables today."
+  },
+  {
+    "ko": "감자",
+    "rom": "gamja",
+    "en": "potato",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 감자를 먹어요.",
+    "exEn": "I am eating potato today."
+  },
+  {
+    "ko": "고구마",
+    "rom": "goguma",
+    "en": "sweet potato",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 고구마를 먹어요.",
+    "exEn": "I am eating sweet potato today."
+  },
+  {
+    "ko": "양파",
+    "rom": "yangpa",
+    "en": "onion",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 양파를 먹어요.",
+    "exEn": "I am eating onion today."
+  },
+  {
+    "ko": "마늘",
+    "rom": "maneul",
+    "en": "garlic",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 마늘을 먹어요.",
+    "exEn": "I am eating garlic today."
+  },
+  {
+    "ko": "당근",
+    "rom": "danggeun",
+    "en": "carrot",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 당근을 먹어요.",
+    "exEn": "I am eating carrot today."
+  },
+  {
+    "ko": "토마토",
+    "rom": "tomato",
+    "en": "tomato",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 토마토를 먹어요.",
+    "exEn": "I am eating tomato today."
+  },
+  {
+    "ko": "오이",
+    "rom": "oi",
+    "en": "cucumber",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 오이를 먹어요.",
+    "exEn": "I am eating cucumber today."
+  },
+  {
+    "ko": "배추",
+    "rom": "baechu",
+    "en": "napa cabbage",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 배추를 먹어요.",
+    "exEn": "I am eating napa cabbage today."
+  },
+  {
+    "ko": "파",
+    "rom": "pa",
+    "en": "green onion",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 파를 먹어요.",
+    "exEn": "I am eating green onion today."
+  },
+  {
+    "ko": "버섯",
+    "rom": "beoseot",
+    "en": "mushroom",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 버섯을 먹어요.",
+    "exEn": "I am eating mushroom today."
+  },
+  {
+    "ko": "콩",
+    "rom": "kong",
+    "en": "bean",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 콩을 먹어요.",
+    "exEn": "I am eating bean today."
+  },
+  {
+    "ko": "쌀",
+    "rom": "ssal",
+    "en": "uncooked rice",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "요리에 쌀이 필요해요.",
+    "exEn": "I need uncooked rice for cooking."
+  },
+  {
+    "ko": "소금",
+    "rom": "sogeum",
+    "en": "salt",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "요리에 소금이 필요해요.",
+    "exEn": "I need salt for cooking."
+  },
+  {
+    "ko": "설탕",
+    "rom": "seoltang",
+    "en": "sugar",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "요리에 설탕이 필요해요.",
+    "exEn": "I need sugar for cooking."
+  },
+  {
+    "ko": "간장",
+    "rom": "ganjang",
+    "en": "soy sauce",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "요리에 간장이 필요해요.",
+    "exEn": "I need soy sauce for cooking."
+  },
+  {
+    "ko": "고추장",
+    "rom": "gochujang",
+    "en": "red chili paste",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "요리에 고추장이 필요해요.",
+    "exEn": "I need red chili paste for cooking."
+  },
+  {
+    "ko": "된장",
+    "rom": "doenjang",
+    "en": "soybean paste",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "요리에 된장이 필요해요.",
+    "exEn": "I need soybean paste for cooking."
+  },
+  {
+    "ko": "기름",
+    "rom": "gireum",
+    "en": "oil",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "요리에 기름이 필요해요.",
+    "exEn": "I need oil for cooking."
+  },
+  {
+    "ko": "식초",
+    "rom": "sikcho",
+    "en": "vinegar",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "요리에 식초가 필요해요.",
+    "exEn": "I need vinegar for cooking."
+  },
+  {
+    "ko": "후추",
+    "rom": "huchu",
+    "en": "black pepper",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "요리에 후추가 필요해요.",
+    "exEn": "I need black pepper for cooking."
+  },
+  {
+    "ko": "커피",
+    "rom": "keopi",
+    "en": "coffee",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 커피를 마셔요.",
+    "exEn": "I drink coffee."
+  },
+  {
+    "ko": "차",
+    "rom": "cha",
+    "en": "tea, car",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 차를 마셔요.",
+    "exEn": "I drink tea."
+  },
+  {
+    "ko": "우유",
+    "rom": "uyu",
+    "en": "milk",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 우유를 마셔요.",
+    "exEn": "I drink milk."
+  },
+  {
+    "ko": "주스",
+    "rom": "juseu",
+    "en": "juice",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 주스를 마셔요.",
+    "exEn": "I drink juice."
+  },
+  {
+    "ko": "음료수",
+    "rom": "eumryosu",
+    "en": "beverage, soft drink",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 음료수를 마셔요.",
+    "exEn": "I drink beverage."
+  },
+  {
+    "ko": "술",
+    "rom": "sul",
+    "en": "alcohol, liquor",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "저는 술을 마셔요.",
+    "exEn": "I drink alcohol."
+  },
+  {
+    "ko": "맥주",
+    "rom": "maekju",
+    "en": "beer",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 맥주를 마셔요.",
+    "exEn": "I drink beer."
+  },
+  {
+    "ko": "소주",
+    "rom": "soju",
+    "en": "soju",
+    "cat": "food",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 소주를 마셔요.",
+    "exEn": "I drink soju."
+  },
+  {
+    "ko": "와인",
+    "rom": "wain",
+    "en": "wine",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "저는 와인을 마셔요.",
+    "exEn": "I drink wine."
+  },
+  {
+    "ko": "얼음",
+    "rom": "eoreum",
+    "en": "ice",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "요리에 얼음이 필요해요.",
+    "exEn": "I need ice for cooking."
+  },
+  {
+    "ko": "맛",
+    "rom": "mat",
+    "en": "taste, flavor",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 맛이 정말 중요해요.",
+    "exEn": "This taste is really important."
+  },
+  {
+    "ko": "냄새",
+    "rom": "naemsae",
+    "en": "smell, scent",
+    "cat": "abstract",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 냄새가 정말 중요해요.",
+    "exEn": "This smell is really important."
+  },
+  {
+    "ko": "간식",
+    "rom": "gansik",
+    "en": "snack",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 간식을 먹어요.",
+    "exEn": "I am eating snack today."
+  },
+  {
+    "ko": "후식",
+    "rom": "husik",
+    "en": "dessert",
+    "cat": "food",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 후식을 먹어요.",
+    "exEn": "I am eating dessert today."
+  },
+  {
+    "ko": "메뉴",
+    "rom": "menyu",
+    "en": "menu",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 메뉴가 있어요.",
+    "exEn": "There is a menu here."
+  },
+  {
+    "ko": "도시",
+    "rom": "dosi",
+    "en": "city",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 도시에 가요.",
+    "exEn": "I am going to the city now."
+  },
+  {
+    "ko": "동네",
+    "rom": "dongne",
+    "en": "neighborhood",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 동네에 가요.",
+    "exEn": "I am going to the neighborhood now."
+  },
+  {
+    "ko": "마을",
+    "rom": "maeul",
+    "en": "village, town",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 마을에 가요.",
+    "exEn": "I am going to the village now."
+  },
+  {
+    "ko": "시골",
+    "rom": "sigol",
+    "en": "countryside",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 시골에 가요.",
+    "exEn": "I am going to the countryside now."
+  },
+  {
+    "ko": "장소",
+    "rom": "jangso",
+    "en": "place, location",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 장소에 가요.",
+    "exEn": "I am going to the place now."
+  },
+  {
+    "ko": "곳",
+    "rom": "got",
+    "en": "place, spot",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 곳에 가요.",
+    "exEn": "I am going to the place now."
+  },
+  {
+    "ko": "건물",
+    "rom": "geonmul",
+    "en": "building",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 건물에 가요.",
+    "exEn": "I am going to the building now."
+  },
+  {
+    "ko": "아파트",
+    "rom": "apateu",
+    "en": "apartment",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 아파트에 가요.",
+    "exEn": "I am going to the apartment now."
+  },
+  {
+    "ko": "기숙사",
+    "rom": "gisuksa",
+    "en": "dormitory",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 기숙사에 가요.",
+    "exEn": "I am going to the dormitory now."
+  },
+  {
+    "ko": "호텔",
+    "rom": "hotel",
+    "en": "hotel",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 호텔에 가요.",
+    "exEn": "I am going to the hotel now."
+  },
+  {
+    "ko": "식당",
+    "rom": "sikdang",
+    "en": "restaurant",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 식당에 가요.",
+    "exEn": "I am going to the restaurant now."
+  },
+  {
+    "ko": "카페",
+    "rom": "kape",
+    "en": "cafe, coffee shop",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 카페에 가요.",
+    "exEn": "I am going to the cafe now."
+  },
+  {
+    "ko": "빵집",
+    "rom": "ppangjip",
+    "en": "bakery",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 빵집에 가요.",
+    "exEn": "I am going to the bakery now."
+  },
+  {
+    "ko": "가게",
+    "rom": "gage",
+    "en": "shop, store",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 가게에 가요.",
+    "exEn": "I am going to the shop now."
+  },
+  {
+    "ko": "시장",
+    "rom": "sijang",
+    "en": "market, mayor",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 시장에 가요.",
+    "exEn": "I am going to the market now."
+  },
+  {
+    "ko": "마트",
+    "rom": "mateu",
+    "en": "supermarket, mart",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 마트에 가요.",
+    "exEn": "I am going to the supermarket now."
+  },
+  {
+    "ko": "편의점",
+    "rom": "pyeonuijeom",
+    "en": "convenience store",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 편의점에 가요.",
+    "exEn": "I am going to the convenience store now."
+  },
+  {
+    "ko": "백화점",
+    "rom": "baekhwajeom",
+    "en": "department store",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 백화점에 가요.",
+    "exEn": "I am going to the department store now."
+  },
+  {
+    "ko": "서점",
+    "rom": "seojeom",
+    "en": "bookstore",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 서점에 가요.",
+    "exEn": "I am going to the bookstore now."
+  },
+  {
+    "ko": "약국",
+    "rom": "yakguk",
+    "en": "pharmacy",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 약국에 가요.",
+    "exEn": "I am going to the pharmacy now."
+  },
+  {
+    "ko": "병원",
+    "rom": "byeongwon",
+    "en": "hospital",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 병원에 가요.",
+    "exEn": "I am going to the hospital now."
+  },
+  {
+    "ko": "은행",
+    "rom": "eunhaeng",
+    "en": "bank",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 은행에 가요.",
+    "exEn": "I am going to the bank now."
+  },
+  {
+    "ko": "우체국",
+    "rom": "ucheguk",
+    "en": "post office",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 우체국에 가요.",
+    "exEn": "I am going to the post office now."
+  },
+  {
+    "ko": "경찰서",
+    "rom": "gyeongchalseo",
+    "en": "police station",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 경찰서에 가요.",
+    "exEn": "I am going to the police station now."
+  },
+  {
+    "ko": "도서관",
+    "rom": "doseogwan",
+    "en": "library",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 도서관에 가요.",
+    "exEn": "I am going to the library now."
+  },
+  {
+    "ko": "박물관",
+    "rom": "bakmulgwan",
+    "en": "museum",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 박물관에 가요.",
+    "exEn": "I am going to the museum now."
+  },
+  {
+    "ko": "미술관",
+    "rom": "misulgwan",
+    "en": "art museum",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 미술관에 가요.",
+    "exEn": "I am going to the art museum now."
+  },
+  {
+    "ko": "영화관",
+    "rom": "yeonghwagwan",
+    "en": "movie theater",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 영화관에 가요.",
+    "exEn": "I am going to the movie theater now."
+  },
+  {
+    "ko": "극장",
+    "rom": "geukjang",
+    "en": "theater",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 극장에 가요.",
+    "exEn": "I am going to the theater now."
+  },
+  {
+    "ko": "공원",
+    "rom": "gongwon",
+    "en": "park",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 공원에 가요.",
+    "exEn": "I am going to the park now."
+  },
+  {
+    "ko": "운동장",
+    "rom": "undongjang",
+    "en": "playground, sports field",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 운동장에 가요.",
+    "exEn": "I am going to the playground now."
+  },
+  {
+    "ko": "수영장",
+    "rom": "suyeongjang",
+    "en": "swimming pool",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 수영장에 가요.",
+    "exEn": "I am going to the swimming pool now."
+  },
+  {
+    "ko": "헬스장",
+    "rom": "helseujang",
+    "en": "gym, fitness center",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 헬스장에 가요.",
+    "exEn": "I am going to the gym now."
+  },
+  {
+    "ko": "미용실",
+    "rom": "miyongsil",
+    "en": "hair salon",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 미용실에 가요.",
+    "exEn": "I am going to the hair salon now."
+  },
+  {
+    "ko": "세탁소",
+    "rom": "setakso",
+    "en": "laundromat",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 세탁소에 가요.",
+    "exEn": "I am going to the laundromat now."
+  },
+  {
+    "ko": "화장실",
+    "rom": "hwajangsil",
+    "en": "restroom, bathroom",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 화장실에 가요.",
+    "exEn": "I am going to the restroom now."
+  },
+  {
+    "ko": "부엌",
+    "rom": "bueok",
+    "en": "kitchen",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 부엌이 있어요.",
+    "exEn": "There is a kitchen here."
+  },
+  {
+    "ko": "거실",
+    "rom": "geosil",
+    "en": "living room",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 거실이 있어요.",
+    "exEn": "There is a living room here."
+  },
+  {
+    "ko": "현관",
+    "rom": "hyeongwan",
+    "en": "entranceway, foyer",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 현관이 있어요.",
+    "exEn": "There is a entranceway here."
+  },
+  {
+    "ko": "계단",
+    "rom": "gyedan",
+    "en": "stairs",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 계단에 가요.",
+    "exEn": "I am going to the stairs now."
+  },
+  {
+    "ko": "엘리베이터",
+    "rom": "elribeiteo",
+    "en": "elevator",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 엘리베이터에 가요.",
+    "exEn": "I am going to the elevator now."
+  },
+  {
+    "ko": "주차장",
+    "rom": "juchajang",
+    "en": "parking lot",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 주차장에 가요.",
+    "exEn": "I am going to the parking lot now."
+  },
+  {
+    "ko": "공항",
+    "rom": "gonghang",
+    "en": "airport",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 공항에 가요.",
+    "exEn": "I am going to the airport now."
+  },
+  {
+    "ko": "역",
+    "rom": "yeok",
+    "en": "station",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 역에 가요.",
+    "exEn": "I am going to the station now."
+  },
+  {
+    "ko": "정류장",
+    "rom": "jeongryujang",
+    "en": "bus stop",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 정류장에 가요.",
+    "exEn": "I am going to the bus stop now."
+  },
+  {
+    "ko": "터미널",
+    "rom": "teomineol",
+    "en": "terminal",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "지금 터미널에 가요.",
+    "exEn": "I am going to the terminal now."
+  },
+  {
+    "ko": "항구",
+    "rom": "hanggu",
+    "en": "port, harbor",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 항구에 가요.",
+    "exEn": "I am going to the port now."
+  },
+  {
+    "ko": "다리",
+    "rom": "dari",
+    "en": "bridge, leg",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 다리에 가요.",
+    "exEn": "I am going to the bridge now."
+  },
+  {
+    "ko": "사거리",
+    "rom": "sageori",
+    "en": "intersection",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 사거리에 가요.",
+    "exEn": "I am going to the intersection now."
+  },
+  {
+    "ko": "횡단보도",
+    "rom": "hoengdanbodo",
+    "en": "crosswalk",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "지금 횡단보도에 가요.",
+    "exEn": "I am going to the crosswalk now."
+  },
+  {
+    "ko": "신호등",
+    "rom": "sinhodeung",
+    "en": "traffic light",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 신호등이 있어요.",
+    "exEn": "There is a traffic light here."
+  },
+  {
+    "ko": "지하철",
+    "rom": "jihacheol",
+    "en": "subway",
+    "cat": "travel",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "저는 지하철을 타요.",
+    "exEn": "I take the subway."
+  },
+  {
+    "ko": "버스",
+    "rom": "beoseu",
+    "en": "bus",
+    "cat": "travel",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 버스를 타요.",
+    "exEn": "I take the bus."
+  },
+  {
+    "ko": "택시",
+    "rom": "taeksi",
+    "en": "taxi",
+    "cat": "travel",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 택시를 타요.",
+    "exEn": "I take the taxi."
+  },
+  {
+    "ko": "기차",
+    "rom": "gicha",
+    "en": "train",
+    "cat": "travel",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 기차를 타요.",
+    "exEn": "I take the train."
+  },
+  {
+    "ko": "비행기",
+    "rom": "bihaenggi",
+    "en": "airplane",
+    "cat": "travel",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 비행기를 타요.",
+    "exEn": "I take the airplane."
+  },
+  {
+    "ko": "자동차",
+    "rom": "jadongcha",
+    "en": "car, automobile",
+    "cat": "travel",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 자동차를 타요.",
+    "exEn": "I take the car."
+  },
+  {
+    "ko": "자전거",
+    "rom": "jajeongeo",
+    "en": "bicycle",
+    "cat": "travel",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 자전거를 타요.",
+    "exEn": "I take the bicycle."
+  },
+  {
+    "ko": "오토바이",
+    "rom": "otobai",
+    "en": "motorcycle",
+    "cat": "travel",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 오토바이를 타요.",
+    "exEn": "I take the motorcycle."
+  },
+  {
+    "ko": "트럭",
+    "rom": "teureok",
+    "en": "truck",
+    "cat": "travel",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "저는 트럭을 타요.",
+    "exEn": "I take the truck."
+  },
+  {
+    "ko": "교통",
+    "rom": "gyotong",
+    "en": "traffic, transportation",
+    "cat": "travel",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이번 교통이 정말 즐거워요.",
+    "exEn": "This traffic is really enjoyable."
+  },
+  {
+    "ko": "여행",
+    "rom": "yeohaeng",
+    "en": "travel, trip",
+    "cat": "travel",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이번 여행이 정말 즐거워요.",
+    "exEn": "This travel is really enjoyable."
+  },
+  {
+    "ko": "출장",
+    "rom": "chuljang",
+    "en": "business trip",
+    "cat": "work",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 출장이 정말 중요해요.",
+    "exEn": "This business trip is really important."
+  },
+  {
+    "ko": "휴가",
+    "rom": "hyuga",
+    "en": "vacation",
+    "cat": "travel",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이번 휴가가 정말 즐거워요.",
+    "exEn": "This vacation is really enjoyable."
+  },
+  {
+    "ko": "여권",
+    "rom": "yeogwon",
+    "en": "passport",
+    "cat": "travel",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이번 여권이 정말 즐거워요.",
+    "exEn": "This passport is really enjoyable."
+  },
+  {
+    "ko": "표",
+    "rom": "pyo",
+    "en": "ticket, table",
+    "cat": "travel",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이번 표가 정말 즐거워요.",
+    "exEn": "This ticket is really enjoyable."
+  },
+  {
+    "ko": "지도",
+    "rom": "jido",
+    "en": "map",
+    "cat": "travel",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이번 지도가 정말 즐거워요.",
+    "exEn": "This map is really enjoyable."
+  },
+  {
+    "ko": "주소",
+    "rom": "juso",
+    "en": "address",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 주소가 있어요.",
+    "exEn": "There is a address here."
+  },
+  {
+    "ko": "위치",
+    "rom": "wichi",
+    "en": "location, position",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "위치 쪽으로 가요.",
+    "exEn": "Go toward the location."
+  },
+  {
+    "ko": "방향",
+    "rom": "banghyang",
+    "en": "direction",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "방향 쪽으로 가요.",
+    "exEn": "Go toward the direction."
+  },
+  {
+    "ko": "거리",
+    "rom": "geori",
+    "en": "street, distance",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "거리 쪽으로 가요.",
+    "exEn": "Go toward the street."
+  },
+  {
+    "ko": "앞",
+    "rom": "ap",
+    "en": "front",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "앞 쪽으로 가요.",
+    "exEn": "Go toward the front."
+  },
+  {
+    "ko": "뒤",
+    "rom": "dwi",
+    "en": "back, behind",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "뒤 쪽으로 가요.",
+    "exEn": "Go toward the back."
+  },
+  {
+    "ko": "옆",
+    "rom": "yeop",
+    "en": "side, next to",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "옆 쪽으로 가요.",
+    "exEn": "Go toward the side."
+  },
+  {
+    "ko": "위",
+    "rom": "wi",
+    "en": "up, top, above",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "위 쪽으로 가요.",
+    "exEn": "Go toward the up."
+  },
+  {
+    "ko": "아래",
+    "rom": "arae",
+    "en": "down, below, under",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "아래 쪽으로 가요.",
+    "exEn": "Go toward the down."
+  },
+  {
+    "ko": "안",
+    "rom": "an",
+    "en": "inside",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "안 쪽으로 가요.",
+    "exEn": "Go toward the inside."
+  },
+  {
+    "ko": "밖",
+    "rom": "bak",
+    "en": "outside",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "밖 쪽으로 가요.",
+    "exEn": "Go toward the outside."
+  },
+  {
+    "ko": "사이",
+    "rom": "sai",
+    "en": "between, relationship",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "사이 쪽으로 가요.",
+    "exEn": "Go toward the between."
+  },
+  {
+    "ko": "가운데",
+    "rom": "gaunde",
+    "en": "middle, center",
+    "cat": "place",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "가운데 쪽으로 가요.",
+    "exEn": "Go toward the middle."
+  },
+  {
+    "ko": "왼쪽",
+    "rom": "oenjjok",
+    "en": "left side",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "왼쪽 쪽으로 가요.",
+    "exEn": "Go toward the left side."
+  },
+  {
+    "ko": "오른쪽",
+    "rom": "oreunjjok",
+    "en": "right side",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오른쪽 쪽으로 가요.",
+    "exEn": "Go toward the right side."
+  },
+  {
+    "ko": "동쪽",
+    "rom": "dongjjok",
+    "en": "east",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "동쪽 쪽으로 가요.",
+    "exEn": "Go toward the east."
+  },
+  {
+    "ko": "서쪽",
+    "rom": "seojjok",
+    "en": "west",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "서쪽 쪽으로 가요.",
+    "exEn": "Go toward the west."
+  },
+  {
+    "ko": "남쪽",
+    "rom": "namjjok",
+    "en": "south",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "남쪽 쪽으로 가요.",
+    "exEn": "Go toward the south."
+  },
+  {
+    "ko": "북쪽",
+    "rom": "bukjjok",
+    "en": "north",
+    "cat": "place",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "북쪽 쪽으로 가요.",
+    "exEn": "Go toward the north."
+  },
+  {
+    "ko": "몸",
+    "rom": "mom",
+    "en": "body",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 몸이 조금 아파요.",
+    "exEn": "My body hurts a little today."
+  },
+  {
+    "ko": "머리",
+    "rom": "meori",
+    "en": "head, hair",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 머리가 조금 아파요.",
+    "exEn": "My head hurts a little today."
+  },
+  {
+    "ko": "얼굴",
+    "rom": "eolgul",
+    "en": "face",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 얼굴이 조금 아파요.",
+    "exEn": "My face hurts a little today."
+  },
+  {
+    "ko": "코",
+    "rom": "ko",
+    "en": "nose",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 코가 조금 아파요.",
+    "exEn": "My nose hurts a little today."
+  },
+  {
+    "ko": "입",
+    "rom": "ip",
+    "en": "mouth",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 입이 조금 아파요.",
+    "exEn": "My mouth hurts a little today."
+  },
+  {
+    "ko": "귀",
+    "rom": "gwi",
+    "en": "ear",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 귀가 조금 아파요.",
+    "exEn": "My ear hurts a little today."
+  },
+  {
+    "ko": "목",
+    "rom": "mok",
+    "en": "neck, throat",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 목이 조금 아파요.",
+    "exEn": "My neck hurts a little today."
+  },
+  {
+    "ko": "어깨",
+    "rom": "eokkae",
+    "en": "shoulder",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 어깨가 조금 아파요.",
+    "exEn": "My shoulder hurts a little today."
+  },
+  {
+    "ko": "팔",
+    "rom": "pal",
+    "en": "arm",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 팔이 조금 아파요.",
+    "exEn": "My arm hurts a little today."
+  },
+  {
+    "ko": "손",
+    "rom": "son",
+    "en": "hand",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 손이 조금 아파요.",
+    "exEn": "My hand hurts a little today."
+  },
+  {
+    "ko": "손가락",
+    "rom": "songarak",
+    "en": "finger",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 손가락이 조금 아파요.",
+    "exEn": "My finger hurts a little today."
+  },
+  {
+    "ko": "가슴",
+    "rom": "gaseum",
+    "en": "chest, heart",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 가슴이 조금 아파요.",
+    "exEn": "My chest hurts a little today."
+  },
+  {
+    "ko": "등",
+    "rom": "deung",
+    "en": "back (body), lamp",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 등이 조금 아파요.",
+    "exEn": "My back (body) hurts a little today."
+  },
+  {
+    "ko": "허리",
+    "rom": "heori",
+    "en": "waist, lower back",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 허리가 조금 아파요.",
+    "exEn": "My waist hurts a little today."
+  },
+  {
+    "ko": "무릎",
+    "rom": "mureup",
+    "en": "knee",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 무릎이 조금 아파요.",
+    "exEn": "My knee hurts a little today."
+  },
+  {
+    "ko": "발",
+    "rom": "bal",
+    "en": "foot",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 발이 조금 아파요.",
+    "exEn": "My foot hurts a little today."
+  },
+  {
+    "ko": "발가락",
+    "rom": "balgarak",
+    "en": "toe",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 발가락이 조금 아파요.",
+    "exEn": "My toe hurts a little today."
+  },
+  {
+    "ko": "피부",
+    "rom": "pibu",
+    "en": "skin",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 피부가 조금 아파요.",
+    "exEn": "My skin hurts a little today."
+  },
+  {
+    "ko": "뼈",
+    "rom": "ppyeo",
+    "en": "bone",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 뼈가 조금 아파요.",
+    "exEn": "My bone hurts a little today."
+  },
+  {
+    "ko": "피",
+    "rom": "pi",
+    "en": "blood",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 피가 조금 아파요.",
+    "exEn": "My blood hurts a little today."
+  },
+  {
+    "ko": "심장",
+    "rom": "simjang",
+    "en": "heart (organ)",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 심장이 조금 아파요.",
+    "exEn": "My heart (organ) hurts a little today."
+  },
+  {
+    "ko": "이",
+    "rom": "i",
+    "en": "tooth",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 이가 조금 아파요.",
+    "exEn": "My tooth hurts a little today."
+  },
+  {
+    "ko": "혀",
+    "rom": "hyeo",
+    "en": "tongue",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 혀가 조금 아파요.",
+    "exEn": "My tongue hurts a little today."
+  },
+  {
+    "ko": "입술",
+    "rom": "ipsul",
+    "en": "lips",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 입술이 조금 아파요.",
+    "exEn": "My lips hurts a little today."
+  },
+  {
+    "ko": "눈썹",
+    "rom": "nunsseop",
+    "en": "eyebrow",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 눈썹이 조금 아파요.",
+    "exEn": "My eyebrow hurts a little today."
+  },
+  {
+    "ko": "이마",
+    "rom": "ima",
+    "en": "forehead",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 이마가 조금 아파요.",
+    "exEn": "My forehead hurts a little today."
+  },
+  {
+    "ko": "볼",
+    "rom": "bol",
+    "en": "cheek",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 볼이 조금 아파요.",
+    "exEn": "My cheek hurts a little today."
+  },
+  {
+    "ko": "턱",
+    "rom": "teok",
+    "en": "chin, jaw",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 턱이 조금 아파요.",
+    "exEn": "My chin hurts a little today."
+  },
+  {
+    "ko": "머리카락",
+    "rom": "meorikarak",
+    "en": "hair strand",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 머리카락이 조금 아파요.",
+    "exEn": "My hair strand hurts a little today."
+  },
+  {
+    "ko": "건강",
+    "rom": "geongang",
+    "en": "health",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "건강이 정말 중요해요.",
+    "exEn": "Health is really important."
+  },
+  {
+    "ko": "병",
+    "rom": "byeong",
+    "en": "illness, bottle",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 병이 조금 심해요.",
+    "exEn": "The illness is a bit severe today."
+  },
+  {
+    "ko": "감기",
+    "rom": "gamgi",
+    "en": "common cold",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 감기가 조금 심해요.",
+    "exEn": "The common cold is a bit severe today."
+  },
+  {
+    "ko": "열",
+    "rom": "yeol",
+    "en": "fever, heat",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 열이 조금 심해요.",
+    "exEn": "The fever is a bit severe today."
+  },
+  {
+    "ko": "기침",
+    "rom": "gichim",
+    "en": "cough",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 기침이 조금 심해요.",
+    "exEn": "The cough is a bit severe today."
+  },
+  {
+    "ko": "두통",
+    "rom": "dutong",
+    "en": "headache",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 두통이 조금 심해요.",
+    "exEn": "The headache is a bit severe today."
+  },
+  {
+    "ko": "약",
+    "rom": "yak",
+    "en": "medicine",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "약이 정말 중요해요.",
+    "exEn": "Medicine is really important."
+  },
+  {
+    "ko": "주사",
+    "rom": "jusa",
+    "en": "injection, shot",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "주사가 정말 중요해요.",
+    "exEn": "Injection is really important."
+  },
+  {
+    "ko": "수술",
+    "rom": "susul",
+    "en": "surgery",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "수술이 정말 중요해요.",
+    "exEn": "Surgery is really important."
+  },
+  {
+    "ko": "치료",
+    "rom": "chiryo",
+    "en": "medical treatment",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "치료가 정말 중요해요.",
+    "exEn": "Medical treatment is really important."
+  },
+  {
+    "ko": "상처",
+    "rom": "sangcheo",
+    "en": "wound, scar",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 상처가 조금 심해요.",
+    "exEn": "The wound is a bit severe today."
+  },
+  {
+    "ko": "피로",
+    "rom": "piro",
+    "en": "fatigue",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 피로가 조금 심해요.",
+    "exEn": "The fatigue is a bit severe today."
+  },
+  {
+    "ko": "잠",
+    "rom": "jam",
+    "en": "sleep",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 잠이 있어요.",
+    "exEn": "There is a sleep here."
+  },
+  {
+    "ko": "꿈",
+    "rom": "kkum",
+    "en": "dream",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 꿈이 정말 중요해요.",
+    "exEn": "This dream is really important."
+  },
+  {
+    "ko": "숨",
+    "rom": "sum",
+    "en": "breath",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 숨이 조금 아파요.",
+    "exEn": "My breath hurts a little today."
+  },
+  {
+    "ko": "목소리",
+    "rom": "moksori",
+    "en": "voice",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 목소리가 조금 아파요.",
+    "exEn": "My voice hurts a little today."
+  },
+  {
+    "ko": "눈물",
+    "rom": "nunmul",
+    "en": "tears",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 눈물이 조금 아파요.",
+    "exEn": "My tears hurts a little today."
+  },
+  {
+    "ko": "땀",
+    "rom": "ttam",
+    "en": "sweat",
+    "cat": "body",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 땀이 조금 아파요.",
+    "exEn": "My sweat hurts a little today."
+  },
+  {
+    "ko": "힘",
+    "rom": "him",
+    "en": "strength, power",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 힘이 정말 중요해요.",
+    "exEn": "This strength is really important."
+  },
+  {
+    "ko": "키",
+    "rom": "ki",
+    "en": "height",
+    "cat": "body",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 키가 조금 아파요.",
+    "exEn": "My height hurts a little today."
+  },
+  {
+    "ko": "옷",
+    "rom": "ot",
+    "en": "clothes",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 옷이 있어요.",
+    "exEn": "There is a clothes here."
+  },
+  {
+    "ko": "셔츠",
+    "rom": "syeocheu",
+    "en": "shirt",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 셔츠가 있어요.",
+    "exEn": "There is a shirt here."
+  },
+  {
+    "ko": "티셔츠",
+    "rom": "tisyeocheu",
+    "en": "T-shirt",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 티셔츠가 있어요.",
+    "exEn": "There is a T-shirt here."
+  },
+  {
+    "ko": "바지",
+    "rom": "baji",
+    "en": "pants, trousers",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 바지가 있어요.",
+    "exEn": "There is a pants here."
+  },
+  {
+    "ko": "청바지",
+    "rom": "cheongbaji",
+    "en": "jeans",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 청바지가 있어요.",
+    "exEn": "There is a jeans here."
+  },
+  {
+    "ko": "치마",
+    "rom": "chima",
+    "en": "skirt",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 치마가 있어요.",
+    "exEn": "There is a skirt here."
+  },
+  {
+    "ko": "원피스",
+    "rom": "wonpiseu",
+    "en": "dress",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 원피스가 있어요.",
+    "exEn": "There is a dress here."
+  },
+  {
+    "ko": "코트",
+    "rom": "koteu",
+    "en": "coat",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 코트가 있어요.",
+    "exEn": "There is a coat here."
+  },
+  {
+    "ko": "자켓",
+    "rom": "jaket",
+    "en": "jacket",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 자켓이 있어요.",
+    "exEn": "There is a jacket here."
+  },
+  {
+    "ko": "스웨터",
+    "rom": "seuweteo",
+    "en": "sweater",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 스웨터가 있어요.",
+    "exEn": "There is a sweater here."
+  },
+  {
+    "ko": "양말",
+    "rom": "yangmal",
+    "en": "socks",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 양말이 있어요.",
+    "exEn": "There is a socks here."
+  },
+  {
+    "ko": "신발",
+    "rom": "sinbal",
+    "en": "shoes",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 신발이 있어요.",
+    "exEn": "There is a shoes here."
+  },
+  {
+    "ko": "운동화",
+    "rom": "undonghwa",
+    "en": "sneakers",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 운동화가 있어요.",
+    "exEn": "There is a sneakers here."
+  },
+  {
+    "ko": "구두",
+    "rom": "gudu",
+    "en": "dress shoes",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 구두가 있어요.",
+    "exEn": "There is a dress shoes here."
+  },
+  {
+    "ko": "모자",
+    "rom": "moja",
+    "en": "hat, cap",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 모자가 있어요.",
+    "exEn": "There is a hat here."
+  },
+  {
+    "ko": "안경",
+    "rom": "angyeong",
+    "en": "glasses",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 안경이 있어요.",
+    "exEn": "There is a glasses here."
+  },
+  {
+    "ko": "장갑",
+    "rom": "janggap",
+    "en": "gloves",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 장갑이 있어요.",
+    "exEn": "There is a gloves here."
+  },
+  {
+    "ko": "목도리",
+    "rom": "mokdori",
+    "en": "scarf",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 목도리가 있어요.",
+    "exEn": "There is a scarf here."
+  },
+  {
+    "ko": "벨트",
+    "rom": "belteu",
+    "en": "belt",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 벨트가 있어요.",
+    "exEn": "There is a belt here."
+  },
+  {
+    "ko": "가방",
+    "rom": "gabang",
+    "en": "bag, backpack",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 가방이 있어요.",
+    "exEn": "There is a bag here."
+  },
+  {
+    "ko": "지갑",
+    "rom": "jigap",
+    "en": "wallet",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 지갑이 있어요.",
+    "exEn": "There is a wallet here."
+  },
+  {
+    "ko": "열쇠",
+    "rom": "yeolsoe",
+    "en": "key",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 열쇠가 있어요.",
+    "exEn": "There is a key here."
+  },
+  {
+    "ko": "우산",
+    "rom": "usan",
+    "en": "umbrella",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 우산이 있어요.",
+    "exEn": "There is a umbrella here."
+  },
+  {
+    "ko": "시계",
+    "rom": "sigye",
+    "en": "clock, watch",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 시계가 있어요.",
+    "exEn": "There is a clock here."
+  },
+  {
+    "ko": "거울",
+    "rom": "geoul",
+    "en": "mirror",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 거울이 있어요.",
+    "exEn": "There is a mirror here."
+  },
+  {
+    "ko": "수건",
+    "rom": "sugeon",
+    "en": "towel",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 수건이 있어요.",
+    "exEn": "There is a towel here."
+  },
+  {
+    "ko": "비누",
+    "rom": "binu",
+    "en": "soap",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 비누가 있어요.",
+    "exEn": "There is a soap here."
+  },
+  {
+    "ko": "샴푸",
+    "rom": "syampu",
+    "en": "shampoo",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 샴푸가 있어요.",
+    "exEn": "There is a shampoo here."
+  },
+  {
+    "ko": "칫솔",
+    "rom": "chitsol",
+    "en": "toothbrush",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 칫솔이 있어요.",
+    "exEn": "There is a toothbrush here."
+  },
+  {
+    "ko": "치약",
+    "rom": "chiyak",
+    "en": "toothpaste",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 치약이 있어요.",
+    "exEn": "There is a toothpaste here."
+  },
+  {
+    "ko": "휴지",
+    "rom": "hyuji",
+    "en": "tissue, toilet paper",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 휴지가 있어요.",
+    "exEn": "There is a tissue here."
+  },
+  {
+    "ko": "이불",
+    "rom": "ibul",
+    "en": "blanket, duvet",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 이불이 있어요.",
+    "exEn": "There is a blanket here."
+  },
+  {
+    "ko": "베개",
+    "rom": "begae",
+    "en": "pillow",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 베개가 있어요.",
+    "exEn": "There is a pillow here."
+  },
+  {
+    "ko": "소파",
+    "rom": "sopa",
+    "en": "sofa, couch",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 소파가 있어요.",
+    "exEn": "There is a sofa here."
+  },
+  {
+    "ko": "식탁",
+    "rom": "siktak",
+    "en": "dining table",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 식탁이 있어요.",
+    "exEn": "There is a dining table here."
+  },
+  {
+    "ko": "옷장",
+    "rom": "otjang",
+    "en": "wardrobe, closet",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 옷장이 있어요.",
+    "exEn": "There is a wardrobe here."
+  },
+  {
+    "ko": "냉장고",
+    "rom": "naengjanggo",
+    "en": "refrigerator",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 냉장고가 있어요.",
+    "exEn": "There is a refrigerator here."
+  },
+  {
+    "ko": "세탁기",
+    "rom": "setakgi",
+    "en": "washing machine",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 세탁기가 있어요.",
+    "exEn": "There is a washing machine here."
+  },
+  {
+    "ko": "에어컨",
+    "rom": "eeokeon",
+    "en": "air conditioner",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 에어컨이 있어요.",
+    "exEn": "There is a air conditioner here."
+  },
+  {
+    "ko": "선풍기",
+    "rom": "seonpunggi",
+    "en": "electric fan",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 선풍기가 있어요.",
+    "exEn": "There is a electric fan here."
+  },
+  {
+    "ko": "청소기",
+    "rom": "cheongsogi",
+    "en": "vacuum cleaner",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 청소기가 있어요.",
+    "exEn": "There is a vacuum cleaner here."
+  },
+  {
+    "ko": "전자레인지",
+    "rom": "jeonjareinji",
+    "en": "microwave",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 전자레인지가 있어요.",
+    "exEn": "There is a microwave here."
+  },
+  {
+    "ko": "텔레비전",
+    "rom": "telrebijeon",
+    "en": "television",
+    "cat": "tech",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 텔레비전이 있어요.",
+    "exEn": "There is a television here."
+  },
+  {
+    "ko": "라디오",
+    "rom": "radio",
+    "en": "radio",
+    "cat": "tech",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 라디오가 있어요.",
+    "exEn": "There is a radio here."
+  },
+  {
+    "ko": "카메라",
+    "rom": "kamera",
+    "en": "camera",
+    "cat": "tech",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 카메라가 있어요.",
+    "exEn": "There is a camera here."
+  },
+  {
+    "ko": "충전기",
+    "rom": "chungjeongi",
+    "en": "charger",
+    "cat": "tech",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 충전기가 있어요.",
+    "exEn": "There is a charger here."
+  },
+  {
+    "ko": "이어폰",
+    "rom": "ieopon",
+    "en": "earphones",
+    "cat": "tech",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 이어폰이 있어요.",
+    "exEn": "There is a earphones here."
+  },
+  {
+    "ko": "배터리",
+    "rom": "baeteori",
+    "en": "battery",
+    "cat": "tech",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 배터리가 있어요.",
+    "exEn": "There is a battery here."
+  },
+  {
+    "ko": "인터넷",
+    "rom": "inteonet",
+    "en": "internet",
+    "cat": "tech",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 인터넷이 있어요.",
+    "exEn": "There is a internet here."
+  },
+  {
+    "ko": "와이파이",
+    "rom": "waipai",
+    "en": "Wi-Fi",
+    "cat": "tech",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 와이파이가 있어요.",
+    "exEn": "There is a Wi-Fi here."
+  },
+  {
+    "ko": "이메일",
+    "rom": "imeil",
+    "en": "email",
+    "cat": "tech",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 이메일이 있어요.",
+    "exEn": "There is a email here."
+  },
+  {
+    "ko": "문자",
+    "rom": "munja",
+    "en": "text message, character",
+    "cat": "tech",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 문자가 있어요.",
+    "exEn": "There is a text message here."
+  },
+  {
+    "ko": "앱",
+    "rom": "aep",
+    "en": "app",
+    "cat": "tech",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 앱이 있어요.",
+    "exEn": "There is a app here."
+  },
+  {
+    "ko": "사이트",
+    "rom": "saiteu",
+    "en": "website",
+    "cat": "tech",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 사이트가 있어요.",
+    "exEn": "There is a website here."
+  },
+  {
+    "ko": "비밀번호",
+    "rom": "bimilbeonho",
+    "en": "password",
+    "cat": "tech",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 비밀번호가 있어요.",
+    "exEn": "There is a password here."
+  },
+  {
+    "ko": "화면",
+    "rom": "hwamyeon",
+    "en": "screen",
+    "cat": "tech",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 화면이 있어요.",
+    "exEn": "There is a screen here."
+  },
+  {
+    "ko": "그릇",
+    "rom": "geureut",
+    "en": "bowl, dish",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 그릇이 있어요.",
+    "exEn": "There is a bowl here."
+  },
+  {
+    "ko": "접시",
+    "rom": "jeopsi",
+    "en": "plate",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 접시가 있어요.",
+    "exEn": "There is a plate here."
+  },
+  {
+    "ko": "컵",
+    "rom": "keop",
+    "en": "cup",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 컵이 있어요.",
+    "exEn": "There is a cup here."
+  },
+  {
+    "ko": "숟가락",
+    "rom": "sutgarak",
+    "en": "spoon",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 숟가락이 있어요.",
+    "exEn": "There is a spoon here."
+  },
+  {
+    "ko": "젓가락",
+    "rom": "jeotgarak",
+    "en": "chopsticks",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 젓가락이 있어요.",
+    "exEn": "There is a chopsticks here."
+  },
+  {
+    "ko": "포크",
+    "rom": "pokeu",
+    "en": "fork",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 포크가 있어요.",
+    "exEn": "There is a fork here."
+  },
+  {
+    "ko": "칼",
+    "rom": "kal",
+    "en": "knife",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 칼이 있어요.",
+    "exEn": "There is a knife here."
+  },
+  {
+    "ko": "냄비",
+    "rom": "naembi",
+    "en": "pot",
+    "cat": "home",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 냄비가 있어요.",
+    "exEn": "There is a pot here."
+  },
+  {
+    "ko": "프라이팬",
+    "rom": "peuraipaen",
+    "en": "frying pan",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 프라이팬이 있어요.",
+    "exEn": "There is a frying pan here."
+  },
+  {
+    "ko": "가위",
+    "rom": "gawi",
+    "en": "scissors",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 가위가 있어요.",
+    "exEn": "There is a scissors here."
+  },
+  {
+    "ko": "종이",
+    "rom": "jongi",
+    "en": "paper",
+    "cat": "school",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 종이가 있어요.",
+    "exEn": "There is a paper here."
+  },
+  {
+    "ko": "공책",
+    "rom": "gongchaek",
+    "en": "notebook",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 공책이 있어요.",
+    "exEn": "There is a notebook here."
+  },
+  {
+    "ko": "연필",
+    "rom": "yeonpil",
+    "en": "pencil",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 연필이 있어요.",
+    "exEn": "There is a pencil here."
+  },
+  {
+    "ko": "볼펜",
+    "rom": "bolpen",
+    "en": "ballpoint pen",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 볼펜이 있어요.",
+    "exEn": "There is a ballpoint pen here."
+  },
+  {
+    "ko": "지우개",
+    "rom": "jiugae",
+    "en": "eraser",
+    "cat": "school",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 지우개가 있어요.",
+    "exEn": "There is a eraser here."
+  },
+  {
+    "ko": "사전",
+    "rom": "sajeon",
+    "en": "dictionary",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 사전이 있어요.",
+    "exEn": "There is a dictionary here."
+  },
+  {
+    "ko": "달력",
+    "rom": "dalryeok",
+    "en": "calendar",
+    "cat": "home",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 달력이 있어요.",
+    "exEn": "There is a calendar here."
+  },
+  {
+    "ko": "편지",
+    "rom": "pyeonji",
+    "en": "letter",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 편지가 있어요.",
+    "exEn": "There is a letter here."
+  },
+  {
+    "ko": "선물",
+    "rom": "seonmul",
+    "en": "gift, present",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 선물이 있어요.",
+    "exEn": "There is a gift here."
+  },
+  {
+    "ko": "상자",
+    "rom": "sangja",
+    "en": "box",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 상자가 있어요.",
+    "exEn": "There is a box here."
+  },
+  {
+    "ko": "봉투",
+    "rom": "bongtu",
+    "en": "envelope, bag",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 봉투가 있어요.",
+    "exEn": "There is a envelope here."
+  },
+  {
+    "ko": "쓰레기",
+    "rom": "sseuregi",
+    "en": "trash, garbage",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 쓰레기가 있어요.",
+    "exEn": "There is a trash here."
+  },
+  {
+    "ko": "불",
+    "rom": "bul",
+    "en": "fire, light",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 불이 정말 좋아요.",
+    "exEn": "The fire is really nice today."
+  },
+  {
+    "ko": "빛",
+    "rom": "bit",
+    "en": "light",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 빛이 정말 좋아요.",
+    "exEn": "The light is really nice today."
+  },
+  {
+    "ko": "소리",
+    "rom": "sori",
+    "en": "sound, noise",
+    "cat": "abstract",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 소리가 정말 중요해요.",
+    "exEn": "This sound is really important."
+  },
+  {
+    "ko": "색",
+    "rom": "saek",
+    "en": "color",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 색이 정말 중요해요.",
+    "exEn": "This color is really important."
+  },
+  {
+    "ko": "색깔",
+    "rom": "saekkkal",
+    "en": "color",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 색깔이 정말 중요해요.",
+    "exEn": "This color is really important."
+  },
+  {
+    "ko": "물건",
+    "rom": "mulgeon",
+    "en": "thing, item, object",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 물건이 있어요.",
+    "exEn": "There is a thing here."
+  },
+  {
+    "ko": "카드",
+    "rom": "kadeu",
+    "en": "card",
+    "cat": "daily",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 카드가 있어요.",
+    "exEn": "There is a card here."
+  },
+  {
+    "ko": "현금",
+    "rom": "hyeongeum",
+    "en": "cash",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 현금이 있어요.",
+    "exEn": "There is a cash here."
+  },
+  {
+    "ko": "가격",
+    "rom": "gagyeok",
+    "en": "price",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 가격이 있어요.",
+    "exEn": "There is a price here."
+  },
+  {
+    "ko": "값",
+    "rom": "gap",
+    "en": "price, value",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 값이 있어요.",
+    "exEn": "There is a price here."
+  },
+  {
+    "ko": "영수증",
+    "rom": "yeongsujeung",
+    "en": "receipt",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 영수증이 있어요.",
+    "exEn": "There is a receipt here."
+  },
+  {
+    "ko": "할인",
+    "rom": "harin",
+    "en": "discount",
+    "cat": "daily",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 할인이 있어요.",
+    "exEn": "There is a discount here."
+  },
+  {
+    "ko": "월급",
+    "rom": "wolgeup",
+    "en": "monthly salary",
+    "cat": "work",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 월급이 정말 중요해요.",
+    "exEn": "This monthly salary is really important."
+  },
+  {
+    "ko": "계절",
+    "rom": "gyejeol",
+    "en": "season",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 계절이 정말 좋아요.",
+    "exEn": "The season is really nice today."
+  },
+  {
+    "ko": "봄",
+    "rom": "bom",
+    "en": "spring",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 봄이 정말 좋아요.",
+    "exEn": "The spring is really nice today."
+  },
+  {
+    "ko": "여름",
+    "rom": "yeoreum",
+    "en": "summer",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 여름이 정말 좋아요.",
+    "exEn": "The summer is really nice today."
+  },
+  {
+    "ko": "가을",
+    "rom": "gaeul",
+    "en": "autumn, fall",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 가을이 정말 좋아요.",
+    "exEn": "The autumn is really nice today."
+  },
+  {
+    "ko": "겨울",
+    "rom": "gyeoul",
+    "en": "winter",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 겨울이 정말 좋아요.",
+    "exEn": "The winter is really nice today."
+  },
+  {
+    "ko": "구름",
+    "rom": "gureum",
+    "en": "cloud",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 구름이 정말 좋아요.",
+    "exEn": "The cloud is really nice today."
+  },
+  {
+    "ko": "안개",
+    "rom": "angae",
+    "en": "fog",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 안개가 정말 좋아요.",
+    "exEn": "The fog is really nice today."
+  },
+  {
+    "ko": "천둥",
+    "rom": "cheondung",
+    "en": "thunder",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 천둥이 정말 좋아요.",
+    "exEn": "The thunder is really nice today."
+  },
+  {
+    "ko": "번개",
+    "rom": "beongae",
+    "en": "lightning",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 번개가 정말 좋아요.",
+    "exEn": "The lightning is really nice today."
+  },
+  {
+    "ko": "기온",
+    "rom": "gion",
+    "en": "temperature",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 기온이 정말 좋아요.",
+    "exEn": "The temperature is really nice today."
+  },
+  {
+    "ko": "온도",
+    "rom": "ondo",
+    "en": "temperature",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 온도가 정말 좋아요.",
+    "exEn": "The temperature is really nice today."
+  },
+  {
+    "ko": "공기",
+    "rom": "gonggi",
+    "en": "air",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 공기가 정말 좋아요.",
+    "exEn": "The air is really nice today."
+  },
+  {
+    "ko": "땅",
+    "rom": "ttang",
+    "en": "land, ground",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 땅이 정말 좋아요.",
+    "exEn": "The land is really nice today."
+  },
+  {
+    "ko": "돌",
+    "rom": "dol",
+    "en": "stone, rock",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 돌이 정말 좋아요.",
+    "exEn": "The stone is really nice today."
+  },
+  {
+    "ko": "모래",
+    "rom": "morae",
+    "en": "sand",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 모래가 정말 좋아요.",
+    "exEn": "The sand is really nice today."
+  },
+  {
+    "ko": "숲",
+    "rom": "sup",
+    "en": "forest",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 숲이 정말 좋아요.",
+    "exEn": "The forest is really nice today."
+  },
+  {
+    "ko": "섬",
+    "rom": "seom",
+    "en": "island",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 섬이 정말 좋아요.",
+    "exEn": "The island is really nice today."
+  },
+  {
+    "ko": "호수",
+    "rom": "hosu",
+    "en": "lake",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 호수가 정말 좋아요.",
+    "exEn": "The lake is really nice today."
+  },
+  {
+    "ko": "풀",
+    "rom": "pul",
+    "en": "grass, glue",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 풀이 정말 좋아요.",
+    "exEn": "The grass is really nice today."
+  },
+  {
+    "ko": "잎",
+    "rom": "ip",
+    "en": "leaf",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 잎이 정말 좋아요.",
+    "exEn": "The leaf is really nice today."
+  },
+  {
+    "ko": "동물",
+    "rom": "dongmul",
+    "en": "animal",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "저 동물이 정말 귀여워요.",
+    "exEn": "That animal is really cute."
+  },
+  {
+    "ko": "강아지",
+    "rom": "gangaji",
+    "en": "puppy, dog",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저 강아지가 정말 귀여워요.",
+    "exEn": "That puppy is really cute."
+  },
+  {
+    "ko": "개",
+    "rom": "gae",
+    "en": "dog",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저 개가 정말 귀여워요.",
+    "exEn": "That dog is really cute."
+  },
+  {
+    "ko": "고양이",
+    "rom": "goyangi",
+    "en": "cat",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저 고양이가 정말 귀여워요.",
+    "exEn": "That cat is really cute."
+  },
+  {
+    "ko": "새",
+    "rom": "sae",
+    "en": "bird",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저 새가 정말 귀여워요.",
+    "exEn": "That bird is really cute."
+  },
+  {
+    "ko": "물고기",
+    "rom": "mulgogi",
+    "en": "fish",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저 물고기가 정말 귀여워요.",
+    "exEn": "That fish is really cute."
+  },
+  {
+    "ko": "소",
+    "rom": "so",
+    "en": "cow",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 소가 정말 좋아요.",
+    "exEn": "The cow is really nice today."
+  },
+  {
+    "ko": "돼지",
+    "rom": "dwaeji",
+    "en": "pig",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 돼지가 정말 좋아요.",
+    "exEn": "The pig is really nice today."
+  },
+  {
+    "ko": "닭",
+    "rom": "dak",
+    "en": "chicken",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 닭이 정말 좋아요.",
+    "exEn": "The chicken is really nice today."
+  },
+  {
+    "ko": "토끼",
+    "rom": "tokki",
+    "en": "rabbit",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저 토끼가 정말 귀여워요.",
+    "exEn": "That rabbit is really cute."
+  },
+  {
+    "ko": "벌레",
+    "rom": "beolre",
+    "en": "bug, insect",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 벌레가 정말 좋아요.",
+    "exEn": "The bug is really nice today."
+  },
+  {
+    "ko": "모기",
+    "rom": "mogi",
+    "en": "mosquito",
+    "cat": "nature",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "오늘 모기가 정말 좋아요.",
+    "exEn": "The mosquito is really nice today."
+  },
+  {
+    "ko": "자연",
+    "rom": "jayeon",
+    "en": "nature",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 자연이 정말 좋아요.",
+    "exEn": "The nature is really nice today."
+  },
+  {
+    "ko": "환경",
+    "rom": "hwangyeong",
+    "en": "environment",
+    "cat": "nature",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "오늘 환경이 정말 좋아요.",
+    "exEn": "The environment is really nice today."
+  },
+  {
+    "ko": "공부",
+    "rom": "gongbu",
+    "en": "study",
+    "cat": "school",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 공부가 있어요.",
+    "exEn": "There is a study here."
+  },
+  {
+    "ko": "수업",
+    "rom": "sueop",
+    "en": "class, lesson",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 수업이 있어요.",
+    "exEn": "There is a class here."
+  },
+  {
+    "ko": "숙제",
+    "rom": "sukje",
+    "en": "homework",
+    "cat": "school",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 숙제가 있어요.",
+    "exEn": "There is a homework here."
+  },
+  {
+    "ko": "시험",
+    "rom": "siheom",
+    "en": "exam, test",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 시험이 있어요.",
+    "exEn": "There is a exam here."
+  },
+  {
+    "ko": "성적",
+    "rom": "seongjeok",
+    "en": "grade, score",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 성적이 있어요.",
+    "exEn": "There is a grade here."
+  },
+  {
+    "ko": "점수",
+    "rom": "jeomsu",
+    "en": "score, points",
+    "cat": "school",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 점수가 있어요.",
+    "exEn": "There is a score here."
+  },
+  {
+    "ko": "문제",
+    "rom": "munje",
+    "en": "problem, question",
+    "cat": "school",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 문제가 있어요.",
+    "exEn": "There is a problem here."
+  },
+  {
+    "ko": "질문",
+    "rom": "jilmun",
+    "en": "question",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 질문이 있어요.",
+    "exEn": "There is a question here."
+  },
+  {
+    "ko": "대답",
+    "rom": "daedap",
+    "en": "answer, reply",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 대답이 있어요.",
+    "exEn": "There is a answer here."
+  },
+  {
+    "ko": "답",
+    "rom": "dap",
+    "en": "answer, solution",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 답이 있어요.",
+    "exEn": "There is a answer here."
+  },
+  {
+    "ko": "교실",
+    "rom": "gyosil",
+    "en": "classroom",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 교실이 있어요.",
+    "exEn": "There is a classroom here."
+  },
+  {
+    "ko": "대학교",
+    "rom": "daehakgyo",
+    "en": "university",
+    "cat": "school",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "여기에 대학교가 있어요.",
+    "exEn": "There is a university here."
+  },
+  {
+    "ko": "전공",
+    "rom": "jeongong",
+    "en": "academic major",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 전공이 있어요.",
+    "exEn": "There is a academic major here."
+  },
+  {
+    "ko": "졸업",
+    "rom": "joreop",
+    "en": "graduation",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 졸업이 있어요.",
+    "exEn": "There is a graduation here."
+  },
+  {
+    "ko": "방학",
+    "rom": "banghak",
+    "en": "school vacation",
+    "cat": "school",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "여기에 방학이 있어요.",
+    "exEn": "There is a school vacation here."
+  },
+  {
+    "ko": "직업",
+    "rom": "jigeop",
+    "en": "job, occupation",
+    "cat": "work",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 직업이 정말 중요해요.",
+    "exEn": "This job is really important."
+  },
+  {
+    "ko": "직장",
+    "rom": "jikjang",
+    "en": "workplace",
+    "cat": "work",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 직장이 정말 중요해요.",
+    "exEn": "This workplace is really important."
+  },
+  {
+    "ko": "사무실",
+    "rom": "samusil",
+    "en": "office",
+    "cat": "work",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 사무실이 정말 중요해요.",
+    "exEn": "This office is really important."
+  },
+  {
+    "ko": "회의",
+    "rom": "hoeui",
+    "en": "meeting",
+    "cat": "work",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 회의가 정말 중요해요.",
+    "exEn": "This meeting is really important."
+  },
+  {
+    "ko": "업무",
+    "rom": "eopmu",
+    "en": "work task, business",
+    "cat": "work",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 업무가 정말 중요해요.",
+    "exEn": "This work task is really important."
+  },
+  {
+    "ko": "계약",
+    "rom": "gyeyak",
+    "en": "contract",
+    "cat": "work",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 계약이 정말 중요해요.",
+    "exEn": "This contract is really important."
+  },
+  {
+    "ko": "계획",
+    "rom": "gyehoek",
+    "en": "plan",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 계획이 정말 중요해요.",
+    "exEn": "This plan is really important."
+  },
+  {
+    "ko": "목표",
+    "rom": "mokpyo",
+    "en": "goal, target",
+    "cat": "abstract",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 목표가 정말 중요해요.",
+    "exEn": "This goal is really important."
+  },
+  {
+    "ko": "결과",
+    "rom": "gyeolgwa",
+    "en": "result, outcome",
+    "cat": "abstract",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 결과가 정말 중요해요.",
+    "exEn": "This result is really important."
+  },
+  {
+    "ko": "이유",
+    "rom": "iyu",
+    "en": "reason",
+    "cat": "abstract",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 이유가 정말 중요해요.",
+    "exEn": "This reason is really important."
+  },
+  {
+    "ko": "방법",
+    "rom": "bangbeop",
+    "en": "method, way",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 방법이 정말 중요해요.",
+    "exEn": "This method is really important."
+  },
+  {
+    "ko": "생각",
+    "rom": "saenggak",
+    "en": "thought, idea",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 생각이 정말 중요해요.",
+    "exEn": "This thought is really important."
+  },
+  {
+    "ko": "마음",
+    "rom": "maeum",
+    "en": "mind, heart, feeling",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 마음이 정말 중요해요.",
+    "exEn": "This mind is really important."
+  },
+  {
+    "ko": "기분",
+    "rom": "gibun",
+    "en": "mood, feeling",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 기분이 정말 중요해요.",
+    "exEn": "This mood is really important."
+  },
+  {
+    "ko": "감정",
+    "rom": "gamjeong",
+    "en": "emotion",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 감정이 정말 중요해요.",
+    "exEn": "This emotion is really important."
+  },
+  {
+    "ko": "사랑",
+    "rom": "sarang",
+    "en": "love",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 사랑이 정말 중요해요.",
+    "exEn": "This love is really important."
+  },
+  {
+    "ko": "행복",
+    "rom": "haengbok",
+    "en": "happiness",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 행복이 정말 중요해요.",
+    "exEn": "This happiness is really important."
+  },
+  {
+    "ko": "기쁨",
+    "rom": "gippeum",
+    "en": "joy",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 기쁨이 정말 중요해요.",
+    "exEn": "This joy is really important."
+  },
+  {
+    "ko": "슬픔",
+    "rom": "seulpeum",
+    "en": "sadness",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 슬픔이 정말 중요해요.",
+    "exEn": "This sadness is really important."
+  },
+  {
+    "ko": "걱정",
+    "rom": "geokjeong",
+    "en": "worry",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 걱정이 정말 중요해요.",
+    "exEn": "This worry is really important."
+  },
+  {
+    "ko": "스트레스",
+    "rom": "seuteureseu",
+    "en": "stress",
+    "cat": "abstract",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 스트레스가 정말 중요해요.",
+    "exEn": "This stress is really important."
+  },
+  {
+    "ko": "희망",
+    "rom": "huimang",
+    "en": "hope",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 희망이 정말 중요해요.",
+    "exEn": "This hope is really important."
+  },
+  {
+    "ko": "기억",
+    "rom": "gieok",
+    "en": "memory",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 기억이 정말 중요해요.",
+    "exEn": "This memory is really important."
+  },
+  {
+    "ko": "경험",
+    "rom": "gyeongheom",
+    "en": "experience",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 경험이 정말 중요해요.",
+    "exEn": "This experience is really important."
+  },
+  {
+    "ko": "약속",
+    "rom": "yaksok",
+    "en": "promise, appointment",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 약속이 정말 중요해요.",
+    "exEn": "This promise is really important."
+  },
+  {
+    "ko": "비밀",
+    "rom": "bimil",
+    "en": "secret",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 비밀이 정말 중요해요.",
+    "exEn": "This secret is really important."
+  },
+  {
+    "ko": "거짓말",
+    "rom": "geojitmal",
+    "en": "lie",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 거짓말이 정말 중요해요.",
+    "exEn": "This lie is really important."
+  },
+  {
+    "ko": "사실",
+    "rom": "sasil",
+    "en": "fact, truth",
+    "cat": "abstract",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "이 사실이 정말 중요해요.",
+    "exEn": "This fact is really important."
+  },
+  {
+    "ko": "이야기",
+    "rom": "iyagi",
+    "en": "story, talk",
+    "cat": "abstract",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 이야기가 정말 중요해요.",
+    "exEn": "This story is really important."
+  },
+  {
+    "ko": "뉴스",
+    "rom": "nyuseu",
+    "en": "news",
+    "cat": "abstract",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 뉴스가 정말 중요해요.",
+    "exEn": "This news is really important."
+  },
+  {
+    "ko": "정보",
+    "rom": "jeongbo",
+    "en": "information",
+    "cat": "abstract",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 정보가 정말 중요해요.",
+    "exEn": "This information is really important."
+  },
+  {
+    "ko": "문화",
+    "rom": "munhwa",
+    "en": "culture",
+    "cat": "abstract",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 문화가 정말 중요해요.",
+    "exEn": "This culture is really important."
+  },
+  {
+    "ko": "역사",
+    "rom": "yeoksa",
+    "en": "history",
+    "cat": "abstract",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 역사가 정말 중요해요.",
+    "exEn": "This history is really important."
+  },
+  {
+    "ko": "사회",
+    "rom": "sahoe",
+    "en": "society",
+    "cat": "abstract",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 사회가 정말 중요해요.",
+    "exEn": "This society is really important."
+  },
+  {
+    "ko": "경제",
+    "rom": "gyeongje",
+    "en": "economy",
+    "cat": "abstract",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 경제가 정말 중요해요.",
+    "exEn": "This economy is really important."
+  },
+  {
+    "ko": "세계",
+    "rom": "segye",
+    "en": "world",
+    "cat": "abstract",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "이 세계가 정말 중요해요.",
+    "exEn": "This world is really important."
+  },
+  {
+    "ko": "영화",
+    "rom": "yeonghwa",
+    "en": "movie, film",
+    "cat": "hobby",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 영화를 좋아해요.",
+    "exEn": "I like movie."
+  },
+  {
+    "ko": "드라마",
+    "rom": "deurama",
+    "en": "TV drama",
+    "cat": "hobby",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 드라마를 좋아해요.",
+    "exEn": "I like TV drama."
+  },
+  {
+    "ko": "노래",
+    "rom": "norae",
+    "en": "song",
+    "cat": "hobby",
+    "usage": "Noun (ends in vowel): pairs with 는 (topic), 가 (subject), and 를 (object).",
+    "ex": "저는 노래를 좋아해요.",
+    "exEn": "I like song."
+  },
+  {
+    "ko": "운동",
+    "rom": "undong",
+    "en": "exercise, sports",
+    "cat": "hobby",
+    "usage": "Noun (ends in consonant): pairs with 은 (topic), 이 (subject), and 을 (object).",
+    "ex": "저는 운동을 좋아해요.",
+    "exEn": "I like exercise."
+  }
+]
