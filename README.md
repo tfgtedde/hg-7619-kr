@@ -1,27 +1,22 @@
-# Hangul & Svenska Quest (1,000 Korean + 1,000 Swedish Words)
+# Hangul & Svenska Quest (Multi-Platform + Cloud Sync)
 
-A mobile-first bilingual language learning web app designed for iPhone Home Screen installation via GitHub Pages. Switch anytime between **Korean (한국어)** and **Swedish (Svenska)** in the **Profile** tab.
+A responsive Progressive Web App (iPhone, Android, iPad, Mac, Windows) with 1,000 Korean words, 1,000 Swedish words, keyboard shortcuts, offline caching, and Firebase account login (Google + Email/Password).
 
-## Project Structure
+## Enable Free Cloud Login & Cross-Device Sync (Firebase Spark Plan)
 
+1. Go to [console.firebase.google.com](https://console.firebase.google.com) and create a new project (Spark free tier, no credit card needed).
+2. Register a **Web app** (`</>`) inside Project Overview and copy the `firebaseConfig` object into `firebase-config.js` in this repo.
+3. Open **Authentication → Sign-in method** and enable both **Email/Password** and **Google**.
+4. Open **Authentication → Settings → Authorized domains** and add your GitHub Pages domain (`tfgtedde.github.io`).
+5. Open **Firestore Database → Create database** (Production mode) and set **Rules** to:
+
+```text
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+  }
+}
 ```
-.
-├── index.html               # Main app shell
-├── styles.css               # iOS-friendly mobile styling
-├── app.js                   # Bilingual game engine & grammar trainer
-├── manifest.json            # Home Screen web app manifest
-├── icon-180.png             # iPhone Home Screen icon
-├── icon-512.png             # High-res app icon
-├── .nojekyll                # Fast GitHub Pages deployment
-└── vocab/
-    ├── nouns.json           # 500 Korean nouns
-    ├── verbs.json           # 300 Korean verbs
-    ├── adjectives.json      # 200 Korean adjectives
-    ├── sv-nouns.json        # 500 Swedish nouns
-    ├── sv-verbs.json        # 300 Swedish verbs
-    └── sv-adjectives.json   # 200 Swedish adjectives
-```
-
-## Editing Vocabulary on GitHub
-
-Open any JSON file inside `vocab/` directly on GitHub and click the pencil icon to add, edit, or remove words.

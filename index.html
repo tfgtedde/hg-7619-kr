@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Hangul Quest" />
   <meta name="theme-color" content="#F5F7FB" />
-  <title>Hangul & Svenska Quest — 1,000 Words</title>
+  <title>Hangul & Svenska Quest</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="apple-touch-icon" href="./icon-180.png" />
   <link rel="icon" type="image/png" href="./icon-180.png" />
@@ -24,17 +24,45 @@
         <button id="romToggleBtn" class="rom-pill active" type="button">ROM ON</button>
         <div class="stat-pill"><span class="stat-icon">🔥</span><span id="streakCount">1</span></div>
         <div class="stat-pill"><span class="stat-icon">⚡</span><span id="xpCount">0</span></div>
+        <button id="accountTopBtn" class="account-pill" type="button" aria-label="Account">Sign In</button>
       </div>
     </header>
 
-    <main id="mainContent" class="main-content">
-      <div class="loading-state">
-        <div class="spinner"></div>
-        <p>Loading 1,000 words...</p>
-      </div>
-    </main>
+    <div class="workspace">
+      <aside class="sidebar-nav" aria-label="Desktop navigation">
+        <button class="side-item active" data-tab="learn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+          <span>Learn</span>
+        </button>
+        <button class="side-item" data-tab="review" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
+          <span>Review</span>
+        </button>
+        <button class="side-item" data-tab="vault" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+          <span>Word Vault</span>
+        </button>
+        <button class="side-item" data-tab="profile" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+          <span>Profile & Sync</span>
+        </button>
+        <div class="sidebar-shortcuts">
+          <div class="shortcut-title">Keyboard Shortcuts</div>
+          <div class="shortcut-row"><span>1–4</span><span>Choose answer</span></div>
+          <div class="shortcut-row"><span>Enter</span><span>Continue</span></div>
+          <div class="shortcut-row"><span>R</span><span>Replay audio</span></div>
+        </div>
+      </aside>
 
-    <nav class="bottom-nav" aria-label="Main navigation">
+      <main id="mainContent" class="main-content">
+        <div class="loading-state">
+          <div class="spinner"></div>
+          <p>Loading 1,000 words...</p>
+        </div>
+      </main>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Mobile navigation">
       <button class="nav-item active" data-tab="learn" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
         <span>Learn</span>
@@ -58,6 +86,6 @@
   <div id="modalOverlay" class="modal-overlay hidden" aria-hidden="true"></div>
   <div id="toast" class="toast hidden"></div>
 
-  <script src="./app.js"></script>
+  <script type="module" src="./app.js"></script>
 </body>
 </html>

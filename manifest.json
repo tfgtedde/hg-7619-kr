@@ -1,7 +1,7 @@
 {
   "name": "Hangul & Svenska Quest",
   "short_name": "Hangul Quest",
-  "description": "1,000 Korean & 1,000 Swedish everyday words learning game with conjugations, inflections, listening, speaking, and sentence building.",
+  "description": "Multi-platform Korean & Swedish language learning game with cloud account sync, 2,000 everyday words, grammar drills, and speaking practice.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#F5F7FB",
@@ -10,12 +10,14 @@
     {
       "src": "./icon-180.png",
       "sizes": "180x180",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
       "src": "./icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
