@@ -83,7 +83,8 @@ function emptyLangBucket() {
     mastery: {},
     completedLevels: {},
     customWords: [],
-    chapterPage: 0
+    chapterPage: 0,
+    resetAt: 0
   };
 }
 
@@ -407,6 +408,15 @@ function exportPersistableState() {
 function mergeLangBucket(localB, cloudB, preferCloudPrefs) {
   const l = { ...emptyLangBucket(), ...(localB || {}) };
   const c = { ...emptyLangBucket(), ...(cloudB || {}) };
+  const lReset = l.resetAt || 0;
+  const cReset = c.resetAt || 0;
+
+  if (cReset > lReset) {
+    return { ...c, resetAt: cReset };
+  }
+  if (lReset > cReset) {
+    return { ...l, resetAt: lReset };
+  }
 
   const mastery = { ...c.mastery };
   Object.entries(l.mastery || {}).forEach(([k, lv]) => {
@@ -440,7 +450,8 @@ function mergeLangBucket(localB, cloudB, preferCloudPrefs) {
     mastery,
     completedLevels,
     customWords,
-    chapterPage: preferCloudPrefs ? (c.chapterPage || 0) : (l.chapterPage || 0)
+    chapterPage: preferCloudPrefs ? (c.chapterPage || 0) : (l.chapterPage || 0),
+    resetAt: Math.max(lReset, cReset)
   };
 }
 
@@ -539,7 +550,7 @@ async function pushToCloud() {
       ...payload,
       email: state.cloud.user.email || '',
       displayName: state.cloud.user.displayName || ''
-    }, { merge: true });
+    });
     state.cloud.status = 'synced';
     state.cloud.lastSyncedAt = Date.now();
     updateTopbar();
@@ -1409,15 +1420,25 @@ function renderProfile(container) {
     }
   });
 
-  container.querySelector('#resetProgressBtn').addEventListener('click', () => {
+  container.querySelector('#resetProgressBtn').addEventListener('click', async () => {
     if (confirm(`Reset all ${cfgLang.name} XP and word mastery?`)) {
+      const now = Date.now();
       state.langData[state.lang] = {
         ...emptyLangBucket(),
         pace: b.pace,
-        customWords: b.customWords
+        customWords: b.customWords,
+        resetAt: now
       };
-      saveState();
-      render();
+      state.updatedAt = now;
+      clearTimeout(syncTimer);
+      saveLocalOnly();
+      if (state.cloud.user && fb) {
+        state.cloud.status = 'syncing';
+        render();
+        await pushToCloud();
+      } else {
+        render();
+      }
       showToast(`${cfgLang.name} progress reset`);
     }
   });
